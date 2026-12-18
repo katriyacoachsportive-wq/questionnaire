@@ -185,7 +185,7 @@
   @media (prefers-reduced-motion:reduce){ul.vie li,.vie-apres{transition:none}ul.vie li:hover,.vie-apres:hover{transform:none}}
   .gains .bulle-aide{margin-top:0;margin-bottom:6px}
   .carte + .citation,.choisi + .citation{margin-top:34px}
-.photo-k{margin:18px 0 26px}.photo-k img{display:block;width:100%;height:auto;border-radius:14px}.photo-k figcaption{font-size:13px;color:var(--doux);margin-top:6px;text-align:center}
+.photo-k{margin:18px 0 26px}.photo-k img{display:block;width:100%;height:auto;border-radius:14px}.portrait-k{max-width:340px;margin:30px auto}.photo-k figcaption{font-size:13px;color:var(--doux);margin-top:6px;text-align:center}
   .gains + *{margin-top:44px !important} /* 18/12 : plus d'air après les encadrés blancs (demandé par Katriya) */
   .g-titre{display:block}
   .g-tag{display:inline-block;font-family:Montserrat,sans-serif;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#2E9E5B;border:1px solid #2E9E5B;border-radius:999px;padding:1px 9px;margin-bottom:6px}
@@ -1933,6 +1933,11 @@ function texteEchange() {
 
 function blocCTA(principal) {
   // principal = true : bouton final ; false : premier bouton
+  // 18/12 : portrait de Katriya juste avant le cadeau / le bouton final (la touche humaine)
+  if (principal) return `<figure class="photo-k portrait-k"><img src="photos/portrait-katriya.jpg" alt="Katriya Gautier, souriante, en garde dans une salle de boxe thaï" loading="lazy" width="650" height="860"></figure>` + blocCTA2(principal);
+  return blocCTA2(principal);
+}
+function blocCTA2(principal) {
   if (S.nantes === "non") return principal ? blocLoin() + blocCoinRouge() : "";
   // Pendant l'offre de Noël : aucun bouton d'appel de 20 min, ni en haut ni sous le cadeau (ça ferait trop réfléchir avant l'achat, décidé le 14/12).
   // L'appel a lieu après l'achat : Katriya contacte la personne pour organiser la 1re séance.
