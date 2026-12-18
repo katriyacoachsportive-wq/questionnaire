@@ -185,7 +185,7 @@
   @media (prefers-reduced-motion:reduce){ul.vie li,.vie-apres{transition:none}ul.vie li:hover,.vie-apres:hover{transform:none}}
   .gains .bulle-aide{margin-top:0;margin-bottom:6px}
   .carte + .citation,.choisi + .citation{margin-top:34px}
-.photo-k{margin:18px 0 26px}.photo-k img{display:block;width:100%;height:auto;border-radius:14px}.portrait-k{max-width:340px;margin:30px auto}.photo-k figcaption{font-size:13px;color:var(--doux);margin-top:6px;text-align:center}
+.photo-k{margin:18px 0 26px}.photo-k img{display:block;width:100%;height:auto;border-radius:14px}.portrait-k{max-width:340px;margin:30px auto}.photo-k figcaption{font-size:12px;font-style:italic;line-height:1.45;color:var(--doux);margin-top:6px;text-align:center}.photo-k figcaption a{color:inherit;text-decoration:underline}
   .gains + *{margin-top:44px !important} /* 18/12 : plus d'air après les encadrés blancs (demandé par Katriya) */
   .g-titre{display:block}
   .g-tag{display:inline-block;font-family:Montserrat,sans-serif;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#2E9E5B;border:1px solid #2E9E5B;border-radius:999px;padding:1px 9px;margin-bottom:6px}
@@ -1931,10 +1931,11 @@ function texteEchange() {
     <p style="margin-bottom:14px">Pas de pression, pas d'engagement. Juste un premier échange.</p>`;
 }
 
+const PORTRAIT_K = () => `<figure class="photo-k portrait-k"><img src="photos/portrait-katriya.jpg" alt="Katriya Gautier, souriante, en garde dans une salle de boxe thaï" loading="lazy" width="650" height="860"><figcaption>Photo : <a href="https://www.instagram.com/tiffy.jeenno/" target="_blank" rel="noopener">@tiffy.jeenno</a> · <a href="https://unrealgymthailand.com/muay-thai" target="_blank" rel="noopener">imuaythai Unreal</a>, Sukhumvit 24, Bangkok</figcaption></figure>`;
 function blocCTA(principal) {
   // principal = true : bouton final ; false : premier bouton
   // 18/12 : portrait de Katriya juste avant le cadeau / le bouton final (la touche humaine)
-  if (principal) return `<figure class="photo-k portrait-k"><img src="photos/portrait-katriya.jpg" alt="Katriya Gautier, souriante, en garde dans une salle de boxe thaï" loading="lazy" width="650" height="860"></figure>` + blocCTA2(principal);
+  if (principal) return PORTRAIT_K() + blocCTA2(principal);
   return blocCTA2(principal);
 }
 function blocCTA2(principal) {
@@ -2023,6 +2024,7 @@ function rendreResultat() {
       h += `<div class="carte"><p>C'est un vrai choix, et il est courageux. Ton médecin peut t'orienter vers un·e psy. Et tu peux aussi faire les deux, quand tu te sentiras prêt·e : ma porte est ouverte.</p></div>`;
       /* Être écouté·e : d'abord le téléphone, même pendant l'offre de Noël, décidé le 18/12 */
       /* et l'offre de Noël en dessous, pour qu'elle puisse en profiter aussi (18/12) */
+      h += PORTRAIT_K(); // 18/12 : le portrait aussi ici (demandé par Katriya)
       h += S.nantes === "non" ? blocLoin() : texteEchange() + boutonAppel() + (OFFRE_ACTIVE ? `<div style="margin-top:22px">${blocOffreNantes()}</div>` : "");
       h += `<p class="citation" style="margin-top:26px">${esc(NOTE_POSITIVE)}</p>`;
     } else {
@@ -2041,7 +2043,7 @@ function rendreResultat() {
 
   if (t === "book") {
     h += blocCTA(false);
-    h += `<div class="sep"></div><p>${esc(p.finalite)}</p>` + (S.profil === "decide" ? `<figure class="photo-k"><img src="photos/paos.jpg" alt="Katriya en plein coup de genou aux paos, dans un camp de boxe thaï en Thaïlande" loading="lazy" width="1013" height="760"><figcaption>Aux paos, en Thaïlande.</figcaption></figure>` : "") + blocCourbe() + blocGains(p) + blocPreuve(p) + blocConfort() + blocCTA(true);
+    h += `<div class="sep"></div><p>${esc(p.finalite)}</p>` + (S.profil === "decide" ? `<figure class="photo-k"><img src="photos/paos.jpg" alt="Katriya en plein coup de genou aux paos, dans un camp de boxe thaï en Thaïlande" loading="lazy" width="1013" height="760"><figcaption>Aux paos à Pattaya, au <a href="https://www.siamfightmag.com/en/petchrungruang-gym-2/" target="_blank" rel="noopener">Petchrungruang Gym</a> (Petchrungruang Muaythai), avec mon coach Kru Nu.</figcaption></figure>` : "") + blocCourbe() + blocGains(p) + blocPreuve(p) + blocConfort() + blocCTA(true);
   } else if (t === "energie") {
     h += `<div class="carte" id="plustard"><p>Ce n'est peut-être pas le moment, et c'est OK.</p>
       ${S.porte === 4 ? "<p>Tu sais où me trouver quand ça le sera. Et si tu veux en parler quand même : 20 minutes au téléphone, sans engagement.</p>" : `<p><b>Mais si tu es épuisé·e et que tu en as marre de cette situation, c'est justement le bon moment pour en parler.</b> 20 minutes au téléphone, sans engagement : tu me racontes, et on voit ensemble.</p>`}
