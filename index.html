@@ -73,6 +73,30 @@
   .mention a{color:var(--doux)}
   .carte{background:transparent;border:1px solid #3D362F;border-radius:16px;padding:20px 22px;margin:22px 0}
   .carte.rouge{border:2px solid var(--texte)}
+  /* 19/12 : bloc énergie (partenariat Nutripure) */
+  .energie .oui-non{display:flex;gap:12px;margin-top:14px}.energie .oui-non .btn{flex:1;padding:12px 14px;font-size:15px}.energie .copier-code{padding:10px 20px;font-size:15px}
+  @media (max-width:520px){.energie .oui-non{flex-direction:column}}
+  .energie .oui-non .btn.choisi-btn{background:var(--rouge);border-color:var(--rouge)}
+  .energie .mieux{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 16px}.energie .mieux .btn{padding:10px 16px;font-size:15px}
+  .carte.energie .mieux .btn.choisi-btn{background:var(--rouge);border-color:var(--rouge);color:#F5EFE6}
+  .energie .voir-reco{padding:12px 22px;font-size:16px}.energie .voir-reco[disabled]{transform:none!important;box-shadow:none!important}.energie .voir-reco[disabled]::after{animation:none!important}.energie .petit{font-size:14px;color:#4A433C}
+  .carte.energie{background:var(--texte);border-color:var(--texte);color:#0D0D0D}
+  .energie p,.energie .citation{color:#0D0D0D}.energie .mention{color:#4A433C}
+  .energie a{color:#0D0D0D;text-decoration:underline;font-weight:600}
+  .energie .btn.ghost{color:#0D0D0D;border-color:#0D0D0D}.energie .btn.ghost.choisi-btn{color:#F5EFE6}
+  .carte.energie .trio span{border-color:#0D0D0D;color:#0D0D0D}
+  .energie .trio{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+  .energie .trio span{font-family:Montserrat,sans-serif;font-weight:700;border:1px solid var(--texte);border-radius:999px;padding:8px 16px;opacity:0;transform:translateY(8px);transition:opacity .7s ease,transform .7s ease}
+  .energie .vu .trio span{opacity:1;transform:none}.energie .vu .trio span:nth-child(2){transition-delay:.5s}.energie .vu .trio span:nth-child(3){transition-delay:1s}
+  .heure .heure-btns{display:flex;gap:12px}.heure .heure-btns .btn{flex:1;padding:12px 18px;font-size:16px}.heure .heure-btns .btn.choisi-btn{background:var(--rouge);border-color:var(--rouge)}.heure .heure-oui .btn{margin-top:6px}
+  .energie-tete{display:flex;align-items:center;gap:14px;margin-bottom:10px}.energie-tete img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--rouge);flex:none}.energie-tete .citation{margin:0}
+  .energie .rouge-txt{color:var(--rouge);font-weight:700}
+  .energie .pour-toi{border-left:3px solid var(--rouge);padding:4px 0 4px 14px;font-weight:600;margin-top:-6px}
+  .energie-rep .fondu{opacity:0;transition:opacity .8s ease}.energie-rep.vu .fondu{opacity:1}.energie .voir-pack{color:#F5EFE6;text-decoration:none;padding:12px 26px}.energie-rep h3:first-child{margin-top:22px}
+  .energie .vit-d{border-left:3px solid var(--rouge);padding:2px 0 2px 16px;margin:22px 0}
+  .energie-non{opacity:0;transition:opacity .7s ease}.energie-non.vu{opacity:1}
+  .energie .suite{opacity:0;transition:opacity .9s ease 1.4s}.energie .vu .suite{opacity:1}
+  @media (prefers-reduced-motion:reduce){.energie .trio span,.energie .suite{transition:none}}
   .carte.cadeau{border:2px solid var(--texte);background:transparent}
   .carte.cadeau.noel{background:#0F3D2E;border-color:#1F6B4F}
   .carte.cadeau.noel .zone{margin-top:-6px;opacity:.85}
@@ -866,7 +890,7 @@ function entete(sc) {
           <ul class="rassure">
             <li>Il n'y a pas de bonne ou de mauvaise réponse. Tu coches ce qui te parle le plus.</li>
             <li>C'est moi, Katriya, qui lis chaque réponse. Tes réponses restent entre nous.</li>
-            <li>À la fin, tu auras ton profil, et 3 choses à faire dès ce soir.</li>
+            <li>À la fin, tu auras ton profil, et mes conseils pour toi.</li>
           </ul>`;
   }
   const pct = Math.round((sc.num - 1) / TOTAL * 100);
@@ -1845,6 +1869,21 @@ function blocGains(p) {
   </div>`;
 }
 
+OUTILS.decide_sansheure = { "0": { "ecrit": true } };
+function blocHeure(n) {
+  return `<div class="carte heure"><p class="citation" style="margin:0 0 14px">Est-ce que tu as 1 heure dans ta semaine à bloquer ?</p>
+    <div class="oui-non heure-btns"><button type="button" class="btn ghost" onclick="repondreHeure2(this,true)">Oui</button><button type="button" class="btn ghost" onclick="repondreHeure2(this,false)">Non</button></div>
+    <div class="heure-oui" hidden><p style="margin-top:16px">Cette heure, elle peut devenir ton moment à toi. ${OFFRE_ACTIVE ? "Et en ce moment, j'ai un cadeau pour toi." : "Si tu veux, on en parle 20 minutes, pour voir comment on l'utiliserait ensemble."}</p>
+      ${OFFRE_ACTIVE
+        ? `<a class="btn reserver large" href="#${S.nantes === "non" ? "visio" : "cadeau-noel"}" onclick="document.getElementById('${S.nantes === "non" ? "visio" : "cadeau-noel"}').scrollIntoView({behavior:'smooth',block:'center'});return false">${S.nantes === "non" ? "🎁 Voir ma visio offerte" : "🎁 Voir mon cadeau : 5 séances avec moi"}</a>`
+        : `<a class="btn reserver large" href="${lienCalendly()}" target="_blank" rel="noopener">Réserver mon appel de 20 minutes</a>`}</div>
+    <p class="heure-non" hidden style="margin-top:16px">D'accord. Alors on ne force rien. Garde quand même les ${n} conseils en dessous, ils sont pour toi.</p></div>`;
+}
+function repondreHeure2(b, oui) {
+  const c = b.closest(".heure");
+  c.querySelectorAll(".heure-btns .btn").forEach(x => x.classList.toggle("choisi-btn", x === b));
+  c.querySelector(".heure-oui").hidden = !oui; c.querySelector(".heure-non").hidden = oui;
+}
 function repondreHeure(b, oui) {
   const box = b.closest(".oui-non"), p = box.querySelector(".rep");
   box.querySelectorAll("button").forEach(x => x.disabled = true); b.classList.add("choisi");
@@ -2032,6 +2071,7 @@ function rendreResultat() {
         <p>Le jour où tu sentiras l'envie revenir, même un peu, ma porte sera ouverte.</p></div>`;
       h += `<p class="citation">${esc(NOTE_POSITIVE)}</p>`;
     }
+    if (t === "avancer" && S.vivre !== "deja") h += blocEnergie(); // 19/12 : pas dans « écoute » ni « force »
     // pas de doublon : « ecoute » → seulement le 3114 ; dernier cas → la carte dit déjà tout
     if (t === "ecoute") h += soinP3(true); else if (t !== "ecoute" && h.indexOf('tel:3114') === -1) h += soinP3();
     app.innerHTML = h; brancherBoutons(); return;
@@ -2039,7 +2079,10 @@ function rendreResultat() {
 
   /* ----- Portes 1 et 2 ----- */
   h += paras(p.portrait);
-  h += `<h3>3 choses à faire dès ce soir</h3>` + listeActions(p.actions, S.profil) + blocSecondaire() + blocCorps() + blocSante();
+  // 19/12 : « 3 choses à faire dès ce soir » remplacé par la question de l'heure (texte de Katriya). Profil 14 : sa 1re action était déjà cette question.
+  const sansHeure = S.profil === "decide";
+  const acts = sansHeure ? p.actions.slice(1) : p.actions;
+  h += blocHeure(acts.length) + `<h3>Mes conseils pour toi</h3>` + listeActions(acts, sansHeure ? "decide_sansheure" : S.profil) + blocSecondaire() + blocCorps() + blocSante();
 
   if (t === "book") {
     h += blocCTA(false);
@@ -2055,6 +2098,7 @@ function rendreResultat() {
     h += `<div class="carte"><p>Merci pour ta franchise. En 4 séances, on ne fait pas de miracle : pour progresser vraiment, il faut de la régularité. Le jour où tu pourras t'engager sur une séance par semaine pendant au moins 3 mois, ma porte est ouverte.</p></div>
       <p class="citation">${esc(NOTE_POSITIVE)}</p>`;
   }
+  if (S.vivre !== "deja") h += blocEnergie(); // 19/12 : bloc énergie Nutripure, tout à la fin
   // Porte 3 : soinP3() le dit déjà. Portes 1 et 2 : rappel doux si « Ça m'est déjà arrivé ».
   if (S.vivre === "deja") h += `<p class="soin">Tu m'as dit qu'il t'est déjà arrivé de ne plus avoir envie de vivre. Si un jour ça revient, tu n'as pas à rester seul·e avec ça : appelle le <a href="tel:3114">3114</a>. C'est gratuit, anonyme, 24h/24, 7j/7. En cas d'urgence vitale : 15 ou 112.</p>`;
   app.innerHTML = h; brancherBoutons();
@@ -2085,8 +2129,94 @@ function ongletCadeau() {
 }
 
 function remplacer(id, html) { const el = document.getElementById(id); if (el) el.innerHTML = html; }
+// 19/12 : partenariat Nutripure, texte de Katriya (phrases santé autorisées en Europe). Disparaît après le 15/01/2027.
+const NUTRI_10 = MAINTENANT <= new Date("2027-01-15T23:59:59+01:00"); // 19/12 : -10 % jusqu'au 15/01, puis -5 % (le bloc reste)
+const NUTRI_ACTIF = true;
+// 19/12 : vitamine D, texte de Katriya, avant Nutripure dans les deux réponses
+const VITAMINE_D = `<div class="vit-d">
+        <p><b>D'abord, un truc que je recommande fortement, et ce n'est pas chez Nutripure.</b></p>
+        <p>Fais vérifier ta vitamine D avec une prise de sang, en en parlant à ton <span class="rouge-txt">médecin</span>. La vitamine D contribue au fonctionnement normal du système immunitaire, des muscles et des os. Et en décembre, je connais trop de gens en carence, preuves du laboratoire à l'appui.</p>
+        <p>Si tu es en carence, je préfère que tu prennes l'ampoule en pharmacie, sur ordonnance. Elle est beaucoup plus dosée que ce qu'on trouve en complément, et c'est ton <span class="rouge-txt">médecin</span> qui décidera de la dose.</p>
+        <p>Ce n'est pas une obligation, c'est une forte recommandation. Et si ton taux est bon, tant mieux, tu n'as pas besoin d'ampoule.</p>
+      </div>`;
+function blocEnergie() {
+  if (!NUTRI_ACTIF) return "";
+  return `<div class="carte energie" id="energie">
+    <div class="energie-tete"><img src="katriya.jpg?v=2" alt="Katriya" width="52" height="52"><p class="citation">Une dernière question avant de partir.</p></div>
+    <p style="margin-bottom:4px">En ce moment, qu'est-ce que tu ressens ?</p>
+    <p class="petit" style="margin-top:0">Coche une ou plusieurs réponses.</p>
+    <div class="mieux">${["Je me sens fatigué·e, en baisse d'énergie","Je dors mal","J'ai du mal à me concentrer"].map(x => `<button type="button" class="btn ghost" data-mieux="${x}">${x}</button>`).join("")}<button type="button" class="btn ghost forme" data-mieux="forme">Je me sens en forme</button></div>
+    <button type="button" class="btn reserver voir-reco">Voir ma recommandation</button>
+    <div class="energie-rep" hidden><div class="fondu">
+      <h3>Mes recommandations personnelles</h3>
+      <p class="miroir" hidden></p>
+      <p>Bon, je te dis ce que moi je fais.</p>
+      <p>Déjà, un truc important : <b>fais vérifier ta vitamine D.</b> Une prise de sang, tu en parles à ton <span class="rouge-txt">médecin</span>. En décembre, je connais trop de gens en carence, avec les résultats du labo à l'appui. Et si tu es en carence, prends l'ampoule en pharmacie, sur ordonnance. Elle est beaucoup plus dosée. Je préfère ça, plutôt que tu achètes un complément. Si ton taux est bon, tant mieux, tu n'as besoin de rien. Ce n'est pas une obligation, c'est une forte recommandation.</p>
+      <p>Après, moi, au quotidien, je prends du <b>magnésium</b>. Le stress, le sport, ça en consomme beaucoup, et ça m'aide pour la fatigue et les nerfs.</p>
+      <p class="pour-toi" data-pour="mag" hidden></p>
+      <p>L'hiver, je prends aussi des <b>multivitamines</b>. Moins de soleil, moins de fruits frais, on le sent.</p>
+      <p>Et des <b>oméga 3</b>, parce que je ne mange pas assez de poisson. C'est cher, et les gros poissons comme le thon, ils concentrent du mercure. En gélule, c'est plus simple pour moi.</p>
+      <p class="pour-toi" data-pour="omega" hidden></p>
+      <p>Ça fait plus de 10 ans que je consomme ça, surtout depuis que j'ai rencontré la boxe thaï. J'ai 35 ans, je continue toujours, et je ne me suis jamais sentie aussi en forme de ma vie.</p>
+      <p>Ce ne sont pas des produits miracles. Ça ne remplace ni une bonne alimentation, ni le sommeil, ni la récupération. Et toujours sur l'avis d'un <span class="rouge-txt">médecin</span>, bien entendu.</p>
+      <p>Si tu ne sais pas par où commencer, je te recommande le Pack les Incontournables de Nutripure. Tu sais que je suis exigeante, je privilégie toujours la qualité à la quantité.</p>
+      <p>Je te le dis franchement : j'ai un partenariat avec Nutripure, et un code. Mais surtout, je prenais ces compléments bien avant.</p>
+      <p>Avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %." : "-5 % sur ta première commande."} Le code s'applique une fois ton compte créé.</p>
+      <p><button type="button" class="btn ghost copier-code">Copier mon code</button></p>
+      <p><a class="btn reserver voir-pack" href="https://www.nutripure.fr/fr/sante/29-pack-incontournables.html" target="_blank" rel="noopener">Voir le pack que je prends</a></p>
+      <p>C'est l'occasion de rebooster ton énergie pour préparer le printemps.</p>
+      <p><b>Les compléments, c'est le carburant. Mais le moteur, c'est ce que tu fais de ton corps chaque semaine.</b></p>
+      <p class="mention" style="margin-top:20px">Collaboration commerciale avec Nutripure</p>
+    </div></div>
+    <div class="energie-non" hidden>
+      <p style="margin-top:18px"><b>Tu te sens en pleine forme ? Parfait. Garde ça précieusement.</b></p>
+      <p>Je ne vais pas te vendre un complément pour régler un problème que tu n'as pas.</p>
+      <p>La seule question à te poser, c'est : est-ce que tu veux entretenir ce que tu as ? Parce que l'énergie, ça se protège avant de la perdre, pas après.</p>
+      <p>Moi, même en forme, je continue le magnésium le soir pour la récupération, les oméga 3 parce que je ne mange pas assez de poissons gras, et les multivitamines en hiver quand les apports baissent. Pas pour aller mieux. Pour rester comme je suis.</p>
+      ${VITAMINE_D}
+      <p>Si un jour tu sens une baisse, tu sauras où me trouver. Et si tu veux entretenir dès maintenant, c'est le même <a href="https://www.nutripure.fr/fr/sante/29-pack-incontournables.html" target="_blank" rel="noopener">pack</a>, avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %." : "-5 % sur ta première commande."}</p>
+      <p><button type="button" class="btn ghost copier-code">Copier mon code</button></p>
+      <p class="mention">Partenariat commercial avec Nutripure. Demande conseil à un professionnel de santé avant de commencer, surtout si tu suis un traitement ou si tu as un problème de santé.</p>
+    </div>
+  </div>`;
+}
+function brancherEnergie() {
+  const c = document.getElementById("energie"); if (!c) return;
+  // 19/12 : choix multiples (structure Nutripure). Quelle que soit la réponse → la recommandation.
+  // Seul cas à part : « Rien, je me sens en forme » → le texte « entretenir ».
+  const choix = [...c.querySelectorAll("[data-mieux]")], voir = c.querySelector(".voir-reco");
+  choix.forEach(b => b.addEventListener("click", () => {
+    const forme = b.dataset.mieux === "forme";
+    if (!b.classList.contains("choisi-btn")) choix.forEach(x => { if ((x.dataset.mieux === "forme") !== forme) x.classList.remove("choisi-btn"); });
+    b.classList.toggle("choisi-btn");
+  }));
+  voir.addEventListener("click", () => {
+    const rep = c.querySelector(".energie-rep");
+    const non = c.querySelector(".energie-non");
+    // 19/12 : on renvoie à la personne ce qu'elle a coché, et un mot « pour toi » sous le bon complément
+    const coche = v => !!c.querySelector(`[data-mieux="${v}"].choisi-btn`);
+    const fat = coche("Je me sens fatigué·e, en baisse d'énergie"), dort = coche("Je dors mal"), conc = coche("J'ai du mal à me concentrer");
+    const dits = [fat && "tu te sens fatigué·e, en baisse d'énergie", dort && "tu dors mal", conc && "tu as du mal à te concentrer"].filter(Boolean);
+    const mir = c.querySelector(".miroir");
+    mir.hidden = !dits.length;
+    if (dits.length) mir.innerHTML = `<b>Tu m'as dit ${dits.length > 1 ? dits.slice(0, -1).map(x => "que " + x).join(", ") + " et que " + dits[dits.length - 1] : "que " + dits[0]}. Je connais.</b>`;
+    const pm = c.querySelector('[data-pour="mag"]'), po = c.querySelector('[data-pour="omega"]');
+    const lm = [fat && "Toi qui te sens fatigué·e : le magnésium contribue à réduire la fatigue.", dort && "Toi qui dors mal : moi, je le prends le soir."].filter(Boolean);
+    pm.hidden = !lm.length; pm.innerHTML = lm.join("<br>");
+    po.hidden = !conc; po.innerHTML = conc ? "Toi qui as du mal à te concentrer : les oméga 3 du poisson contribuent au bon fonctionnement du cerveau." : "";
+    if (!c.querySelector('[data-mieux="forme"].choisi-btn')) { non.hidden = true; non.classList.remove("vu"); rep.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => rep.classList.add("vu"))); }
+    else { rep.hidden = true; rep.classList.remove("vu"); non.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => non.classList.add("vu"))); }
+  });
+  c.querySelectorAll(".copier-code").forEach(cp => cp.addEventListener("click", () => {
+    const ok = () => { cp.textContent = "Code copié ✓"; setTimeout(() => cp.textContent = "Copier mon code", 2500); };
+    if (navigator.clipboard) navigator.clipboard.writeText("KATRIYA44").then(ok, () => { prompt("Ton code :", "KATRIYA44"); });
+    else prompt("Ton code :", "KATRIYA44");
+  }));
+}
+
 function brancherBoutons() {
   ongletCadeau();
+  brancherEnergie();
   document.querySelectorAll(".a-bulle").forEach(li => li.addEventListener("click", () => {
     if (matchMedia("(hover:hover)").matches) return; // à la souris, le survol suffit
     const deja = li.classList.contains("ouverte");
