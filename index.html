@@ -894,7 +894,7 @@ const SCREENS = [
     opts: () => [{v:"oui",label:"Oui, par un·e psy ou un médecin"},{v:"non",label:"Pas pour l'instant"},{v:"nsp",label:"Je préfère ne pas répondre"}] },
   { id: "santeLibre", num: 6, type: "text", show: santeCoche, q: "Si tu veux, dis-m'en plus.", aide: "Facultatif.", facultatif: true },
   { id: "gants", num: 7, type: "single", q: "Tu as déjà mis des gants ?",
-    opts: () => [{v:"jamais",label:"Jamais"},{v:"peu",label:"Un peu"},{v:"annees",label:"J'en fais depuis des années"}] },
+    opts: () => [{v:"jamais",label:"Jamais"},{v:"peu",label:"Un peu"},{v:"longtemps",label:"J'en ai fait, il y a longtemps"},{v:"annees",label:"J'en fais depuis des années"}] },
   { id: "engagement", num: 7, type: "single", show: () => S.gants === "annees",
     q: "Pour progresser avec moi, tu es prêt·e à t'engager sur quoi ?",
     opts: () => [{v:"rare",label:"Une séance de temps en temps, quand je peux"},{v:"regulier",label:"Une séance par semaine pendant au moins 3 mois, en plus de mes entraînements en club"}] },
