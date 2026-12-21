@@ -350,6 +350,9 @@
   .puce.aucune{grid-column:1/-1;font-weight:400}
   .puce.on{background:var(--rouge);border-color:var(--rouge)}
   .corps-merci{color:var(--doux);font-style:italic;margin:10px 0 0}
+  .corps-consent{display:flex;gap:6px;align-items:flex-start;margin:16px 0 0;font-size:11px;line-height:1.4;color:var(--doux);opacity:.75;cursor:pointer}
+  body.revu .corps-consent{display:none}
+  .corps-consent input{width:13px;height:13px;margin:1px 0 0;flex:none;accent-color:currentColor}
   @media (max-width:560px){.corps-zone{flex-direction:column}.silhouette{width:120px}.puces{width:100%}}
   .outil.souffle .ecran{margin-top:14px;border:2px solid var(--rouge);border-radius:16px;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
   .outil.souffle .ecran[hidden]{display:none}
@@ -1221,6 +1224,7 @@ function typeResultat() {
 }
 function tags(evt) {
   const t = [];
+  if (evt === "zones") return t; // 21/12 : simple mise à jour du champ, aucun tag (sinon Newsletter pourrait relancer l'email récap)
   // Séquence de la porte : seulement avec la case emails cochée. Porte 3 : seulement « D'avancer ».
   // Et jamais pour les personnes à plus de 30 min de Vertou (décidé le 11/12). Le Coin Rouge, lui, est pour tout le monde (14/12).
   if (S.consentEmails && S.nantes !== "non" && (S.porte !== 3 || S.flamme === "avancer")) t.push({1:"Q · porte tête",2:"Q · porte corps",3:"Q · porte épreuve",4:"Q · porte décision"}[S.porte]);
@@ -1278,8 +1282,14 @@ function envoyer(evt) {
   // Résumé lisible avant l'appel (champ Systeme.io « fiche_questionnaire »)
   // Date et heure de Paris du questionnaire, en 1re ligne de la fiche Systeme.io (16/12)
   const ici = new Date(), fr = o => ici.toLocaleString("fr-FR", Object.assign({ timeZone: "Europe/Paris" }, o));
-  d.date_paris = fr({ day: "2-digit", month: "2-digit", year: "numeric" }) + " à " + fr({ hour: "2-digit", minute: "2-digit" }).replace(":", "h");
-  const L = [["Rempli le", d.date_paris], ...(S.fait || []).map(x => ["Conseil fait (" + x.quoi + ")", x.quand]), ["Profil", d.profil_principal + (d.profil_secondaire ? " (+ " + d.profil_secondaire + ")" : "")], ["Où en est la personne", d.flamme], ["Depuis combien de temps", d.duree], ["Déjà essayé", d.deja_essaye], ["Ce qui l'a arrêté·e", d.ce_qui_a_arrete], ["Gants", d.gants], ["Engagement", d.engagement], ["Objectif à 16 semaines", d.objectif_16_semaines], ["Pourquoi maintenant", d.pourquoi_maintenant], ["À moins de 30 min de Vertou", d.pres_de_nantes], ["Ville", d.ville], ["Santé", d.sante], ["Santé physique", d.sante_physique], ["Santé mentale", d.sante_mentale], ["Précisions santé", d.precisions_sante], ["Besoins de confort", d.besoins_confort], ["Précisions confort", d.confort_precisions], ["Ville", d.ville]];
+  // 21/12 : date figée au 1er envoi (les envois suivants, conseil fait ou zones, gardent la date du questionnaire)
+  S.dateRempli = S.dateRempli || fr({ day: "2-digit", month: "2-digit", year: "numeric" }) + " à " + fr({ hour: "2-digit", minute: "2-digit" }).replace(":", "h");
+  d.date_paris = S.dateRempli;
+  // 21/12 : zones du corps, seulement avec la case dédiée cochée (données de santé). Phrase entière dans le champ :
+  // l'email affiche {zones_corps} tel quel, et rien du tout quand le champ est vide.
+  const zonesNoms = (S.zones || []).filter(k => k !== "aucune").map(k => (ZONES.find(z => z[0] === k) || [, k])[1].toLowerCase());
+  d.zones_corps = S.consentZones && zonesNoms.length ? "Les zones où tu ressentais des tensions : " + zonesNoms.join(", ") + "." : "";
+  const L = [["Rempli le", d.date_paris], ["Zones du corps", S.consentZones ? zonesNoms.join(", ") : ""], ...(S.fait || []).map(x => ["Conseil fait (" + x.quoi + ")", x.quand]), ["Profil", d.profil_principal + (d.profil_secondaire ? " (+ " + d.profil_secondaire + ")" : "")], ["Où en est la personne", d.flamme], ["Depuis combien de temps", d.duree], ["Déjà essayé", d.deja_essaye], ["Ce qui l'a arrêté·e", d.ce_qui_a_arrete], ["Gants", d.gants], ["Engagement", d.engagement], ["Objectif à 16 semaines", d.objectif_16_semaines], ["Pourquoi maintenant", d.pourquoi_maintenant], ["À moins de 30 min de Vertou", d.pres_de_nantes], ["Ville", d.ville], ["Santé", d.sante], ["Santé physique", d.sante_physique], ["Santé mentale", d.sante_mentale], ["Précisions santé", d.precisions_sante], ["Besoins de confort", d.besoins_confort], ["Précisions confort", d.confort_precisions], ["Ville", d.ville]];
   d.fiche = L.filter(([, v]) => v).map(([k, v]) => k + " : " + v).join("\n");
   // Systeme.io refuse tout champ de plus de 255 caractères (et alors rien n'est enregistré) :
   // la fiche est découpée ligne par ligne en 4 champs au maximum, et chaque valeur est plafonnée.
@@ -1291,7 +1301,7 @@ function envoyer(evt) {
   });
   const ficheSlugs = ["fiche_questionnaire", "fiche_2", "fiche_3", "fiche_4"];
   // Corps prêts à l'emploi pour l'API Systeme.io (Make les transmet tels quels : pas d'échappement à gérer)
-  const F = [["first_name", d.prenom], ["surname", d.nom], ["phone_number", d.telephone], ["city", d.ville], ["profil", d.profil_principal], ["phrase_email", d.phrase_email], ...(CFG.champLienResultat ? [["lien_resultat", d.lien_resultat]] : []),
+  const F = [["first_name", d.prenom], ["surname", d.nom], ["phone_number", d.telephone], ["city", d.ville], ["profil", d.profil_principal], ["phrase_email", d.phrase_email], ...(CFG.champLienResultat ? [["lien_resultat", d.lien_resultat], ["date_questionnaire", d.date_paris], ["zones_corps", d.zones_corps || (evt === "zones" ? " " : "")]] : []),
              ...ficheSlugs.map((s, i) => [s, i < 3 ? morceaux[i] : morceaux.slice(3).join("\n")])]
     .filter(([, v]) => v).map(([slug, value]) => ({ slug, value: cap(String(value)) }));
   d.sio_create = JSON.stringify({ email: d.email, locale: "fr", fields: F });
@@ -1596,7 +1606,8 @@ function blocCorps() {
   return `<div class="carte bloc-corps"><h3>Où ressens-tu des tensions ?</h3>
     <p class="petit">Tu peux sélectionner plusieurs zones.</p>
     <div class="corps-zone">${corps}<div class="puces">${puces}</div></div>
-    <p class="corps-merci"${S.zones.length ? "" : " hidden"}>Tu viens d'écouter ton corps. Rien de plus à faire : juste le remarquer.</p></div>`;
+    <p class="corps-merci"${S.zones.length ? "" : " hidden"}>Tu viens d'écouter ton corps. Rien de plus à faire : juste le remarquer.</p>
+    <label class="corps-consent"><input type="checkbox" id="cZones"${S.consentZones ? " checked" : ""} onchange="S.consentZones=this.checked;envoyerZones()"> J'accepte que Katriya reçoive les zones que j'ai cochées, et qu'elles apparaissent dans mon email récapitulatif. Facultatif.</label></div>`; // 21/12 : case RGPD (données de santé), en tout petit en bas (Katriya). Pas encore d'envoi.
 }
 document.addEventListener("click", e => {
   const z = e.target.closest && e.target.closest("[data-zone]"); if (!z) return;
@@ -1608,7 +1619,16 @@ document.addEventListener("click", e => {
   box.querySelectorAll("[data-zone]").forEach(x => { const a = S.zones.includes(x.dataset.zone); x.classList.toggle("on", a); if (x.tagName === "BUTTON") x.setAttribute("aria-pressed", a); });
   if (z.tagName !== "BUTTON") pop(); // les boutons ont déjà leur pop
   box.querySelector(".corps-merci").hidden = !S.zones.length;
+  if (S.consentZones) envoyerZones(); // case déjà cochée : on renvoie la nouvelle liste
 });
+// 21/12 : renvoie les zones à Systeme.io (case cochée, ou décochée pour les effacer). Regroupe les clics (1,5 s).
+let minuteurZones = null, zonesEnvoyees = false;
+function envoyerZones() {
+  if (!S.email || S.revu) return;
+  if (!S.consentZones && !zonesEnvoyees) return; // jamais partagées : rien à effacer
+  clearTimeout(minuteurZones);
+  minuteurZones = setTimeout(() => { zonesEnvoyees = !!S.consentZones; envoyer("zones"); }, 1500);
+}
 function blocSante() {
   let h = "";
   if (S.santePhys === "attention" || S.santePhys === "soin")
