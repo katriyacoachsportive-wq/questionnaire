@@ -894,7 +894,7 @@ const SCREENS = [
     opts: () => [{v:"oui",label:"Oui, par un·e psy ou un médecin"},{v:"non",label:"Pas pour l'instant"},{v:"nsp",label:"Je préfère ne pas répondre"}] },
   { id: "santeLibre", num: 6, type: "text", show: santeCoche, q: "Si tu veux, dis-m'en plus.", aide: "Facultatif.", facultatif: true },
   { id: "gants", num: 7, type: "single", q: "Tu as déjà mis des gants ?",
-    opts: () => [{v:"jamais",label:"Jamais"},{v:"peu",label:"Un peu"},{v:"longtemps",label:"J'en ai fait, il y a longtemps"},{v:"annees",label:"J'en fais depuis des années"}] },
+    opts: () => [{v:"jamais",label:"Jamais"},{v:"peu",label:"Un peu"},{v:"longtemps",label:"Oui, il y a longtemps"},{v:"annees",label:"Oui, et je pratique toujours"}] },
   { id: "engagement", num: 7, type: "single", show: () => S.gants === "annees",
     q: "Pour progresser avec moi, tu es prêt·e à t'engager sur quoi ?",
     opts: () => [{v:"rare",label:"Une séance de temps en temps, quand je peux"},{v:"regulier",label:"Une séance par semaine pendant au moins 3 mois, en plus de mes entraînements en club"}] },
@@ -911,7 +911,8 @@ const SCREENS = [
       {v:"seul",label:"Je ne veux pas rester comme ça, mais seul·e, je n'y arrive pas."},
       {v:"energie",label:"Pour l'instant, je n'ai pas l'énergie de changer quoi que ce soit."}
     ] },
-  { id: "nantes", num: 11, type: "single", show: isBook, q: "Tu habites à moins de 30 minutes de Vertou, près de Nantes (44) ?", aide: "Mes séances se font en présentiel uniquement, chez toi ou dans un parc, à 30 minutes maximum de Vertou, près de Nantes (44).",
+  { id: "nantes", num: 11, type: "single", // 21/12 : posée à TOUT le monde (Katriya) : près de Vertou → présentiel, ailleurs → en ligne
+    q: "Tu habites à moins de 30 minutes de Vertou, près de Nantes (44) ?", aide: "Mes séances se font en présentiel uniquement, chez toi ou dans un parc, à 30 minutes maximum de Vertou, près de Nantes (44).",
     opts: () => [{v:"oui",label:"Oui, à 30 minutes ou moins"},{v:"non",label:"Non, plus loin"}] },
   { id: "confort", num: 12, type: "multi", show: isBook,
     q: "Pour que tu sois à l'aise avec moi, y a-t-il quelque chose que je devrais savoir ?", aide: "Plusieurs réponses possibles. Tu peux aussi passer.", facultatif: true, libre: true,
@@ -1601,7 +1602,7 @@ function blocCorps() {
     <path d="M60 92 Q100 80 140 92 L133 206 Q100 216 67 206 Z"/>
     <path class="membre" d="M62 96 L46 160 L40 232"/><path class="membre" d="M138 96 L154 160 L160 232"/>
     <path class="membre jambe" d="M84 206 L85 302 L86 384"/><path class="membre jambe" d="M116 206 L115 302 L114 384"/></g>`;
-  const corps = `<div class="deux-corps">${["Devant", "Dos"].map((lab, v) => `<figure><svg class="silhouette" viewBox="0 0 200 410" role="img" aria-label="Silhouette, ${lab.toLowerCase()} : touche une zone pour la marquer">${dessin}${v === 1 ? `<path d="M100 92 L100 205" stroke="rgba(245,239,230,.25)" stroke-width="2" fill="none"/>` : ""}${points(v)}</svg><figcaption>${lab}</figcaption></figure>`).join("")}</div>`;
+  const corps = `<div class="deux-corps">${["De face", "De dos"].map((lab, v) => `<figure><svg class="silhouette" viewBox="0 0 200 410" role="img" aria-label="Silhouette, ${lab.toLowerCase()} : touche une zone pour la marquer">${dessin}${v === 1 ? `<path d="M100 92 L100 205" stroke="rgba(245,239,230,.25)" stroke-width="2" fill="none"/>` : ""}${points(v)}</svg><figcaption>${lab}</figcaption></figure>`).join("")}</div>`;
   const puces = [...ZONES, ["aucune", "Je ne sais pas / Je ne ressens pas de tension particulière"]].map(([k, nom]) => `<button type="button" class="puce${on(k)}${k === "aucune" ? " aucune" : ""}" data-zone="${k}" aria-pressed="${S.zones.includes(k)}">${nom}${PRECISIONS[k] ? `<small>(${PRECISIONS[k]})</small>` : ""}</button>`).join("");
   return `<div class="carte bloc-corps"><h3>Où ressens-tu des tensions ?</h3>
     <p class="petit">Tu peux sélectionner plusieurs zones.</p>
