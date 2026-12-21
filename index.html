@@ -2682,10 +2682,11 @@ function brancherBoutons() {
 }
 
 // 21/12 : « Revoir mon résultat » (demande de Marie). Le lien ne contient que le profil et les choix du questionnaire :
-// ni prénom, ni email, ni santé, ni zones, ni réponse sur l'envie de vivre.
+// ni prénom, ni email, ni santé, ni réponse sur l'envie de vivre. Les zones du corps seulement si la case dédiée est cochée (Katriya, 21/12).
 const CLES_LIEN = ["porte", "profil", "second", "flamme", "nantes", "engagement", "duree", "gants", "essaye"];
 function lienResultat() {
   const o = {}; CLES_LIEN.forEach(k => { if (S[k] !== undefined && S[k] !== "") o[k] = S[k]; });
+  if (S.consentZones && (S.zones || []).length) o.zones = S.zones;
   const r = btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
   return location.origin + location.pathname + "?r=" + r;
 }
@@ -2695,6 +2696,7 @@ function ouvrirRevu() {
     const o = JSON.parse(decodeURIComponent(escape(atob(r.replace(/-/g, "+").replace(/_/g, "/")))));
     if (!o.profil || !P[o.profil]) return false;
     CLES_LIEN.forEach(k => { if (o[k] !== undefined) S[k] = o[k]; });
+    if (Array.isArray(o.zones)) S.zones = o.zones.filter(z => ZONES.some(x => x[0] === z));
     S.porte = P[S.profil].porte; S.prenom = ""; S.email = ""; S.revu = true;
     document.body.classList.add("revu");
     rendreResultat(); return true;
