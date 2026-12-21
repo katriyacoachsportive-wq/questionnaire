@@ -209,6 +209,8 @@
   @media (prefers-reduced-motion:reduce){ul.vie li,.vie-apres{transition:none}ul.vie li:hover,.vie-apres:hover{transform:none}}
   .gains .bulle-aide{margin-top:0;margin-bottom:6px}
   .carte + .citation,.choisi + .citation{margin-top:34px}
+.duo-doux{display:flex;gap:22px;align-items:center;margin:26px 0 8px}.duo-doux>figure{flex:0 0 40%;margin:0;max-width:none}.duo-doux>div>.citation:first-child{margin-top:0!important}@media (max-width:560px){.duo-doux{display:block}.duo-doux>figure{max-width:300px;margin:0 auto 18px}}
+.schema-dist{display:block;width:100%;max-width:520px;margin:14px auto 10px;font-family:Poppins,sans-serif}.schema-dist .sd-t{fill:#EAE8E3;font:700 11px Montserrat,sans-serif;text-anchor:middle}.schema-dist .sd-s{fill:#EAE8E3;fill-opacity:.8;font-size:10px;text-anchor:middle}.schema-dist .sd-l{fill:#EAE8E3;fill-opacity:.8;font-size:10px}.schema-dist .sd-b{fill:#CD3223;stroke:#0D0D0D;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:sdPop .45s ease-out both}.schema-dist .sd-fin{stroke:#EAE8E3;stroke-width:2.5}.schema-dist .sd-bilan{fill:#FF2200;stroke:#EAE8E3;stroke-width:2}.schema-dist .sd-halo{opacity:.85;animation:sdHalo 1.6s ease-in-out infinite}@keyframes sdHalo{50%{opacity:.35}}.schema-dist .sd-dep{fill:#0D0D0D;stroke:#EAE8E3;stroke-width:1.5}@keyframes sdPop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}.schema-dist .sd-dur{fill-opacity:.55;font-size:9.5px}.schema-dist .sd-fil{stroke:#CD3223;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1 6}.schema-dist .sd-filt{fill-opacity:.9;font-style:italic}@media (max-width:560px){.schema-dist{width:calc(100% + 24px);max-width:none;margin-left:-12px;margin-right:-12px}.schema-dist .sd-s,.schema-dist .sd-l{font-size:11px}.schema-dist .sd-dur{font-size:10.5px}.schema-dist .sd-t{font-size:11.5px}}/* Style néon, tous profils */body.res-neon{background-image:radial-gradient(ellipse 28% 40% at 0% 40%,rgba(205,50,35,.16),transparent 70%),radial-gradient(ellipse 28% 40% at 100% 68%,rgba(205,50,35,.13),transparent 70%);background-attachment:fixed}#app .carte{position:relative}#app .carte:not(.energie):not(.noel)::after{content:"";position:absolute;left:-1px;top:18px;bottom:18px;width:3px;border-radius:3px;background:#CD3223;opacity:.35;transition:opacity .8s ease,box-shadow .8s ease,background .8s ease}#app .carte.neon-vu::after{opacity:1;background:#FF2200;box-shadow:0 0 10px rgba(255,34,0,.7)}#app .carte.neon-vu:not(.rouge):not(.cadeau){border-color:rgba(205,50,35,.4);box-shadow:0 0 28px -12px rgba(205,50,35,.5);transition:border-color .8s ease,box-shadow .8s ease,opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}#app .neon-pret{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1),border-color .8s ease,box-shadow .8s ease}#app .neon-pret.neon-vu{opacity:1;transform:none}#app .photo-k img{border:2px solid rgba(255,34,0,.75);transition:transform .35s cubic-bezier(.22,1,.36,1)}#app .photo-k.neon-vu img{animation:resRespire 4.5s ease-in-out .8s infinite}#app .photo-k img:hover{transform:translateY(-3px)}@keyframes resRespire{0%,100%{box-shadow:0 0 14px rgba(255,34,0,.28),0 0 40px rgba(205,50,35,.16)}50%{box-shadow:0 0 22px rgba(255,34,0,.45),0 0 60px rgba(205,50,35,.24)}}/* Porte 3 : on se calme. Bleu marine, lueurs fixes, pas de mélodie. */body.porte3.res-neon{background-image:radial-gradient(ellipse 28% 40% at 0% 40%,rgba(43,74,122,.2),transparent 70%),radial-gradient(ellipse 28% 40% at 100% 68%,rgba(43,74,122,.15),transparent 70%)}body.porte3 #app .carte:not(.energie):not(.noel)::after{background:#3E6396}body.porte3 #app .carte.neon-vu::after{background:#5B82BF;box-shadow:0 0 8px rgba(91,130,191,.55)}body.porte3 #app .carte.neon-vu:not(.rouge):not(.cadeau){border-color:rgba(62,99,150,.45);box-shadow:0 0 24px -12px rgba(62,99,150,.55)}body.porte3 #app .photo-k img{border-color:rgba(91,130,191,.7);box-shadow:0 0 18px rgba(43,74,122,.45)}body.porte3 #app .photo-k.neon-vu img{animation:none}body.porte3 .vie-ic{color:#2B4A7A}body.porte3 .vie-apres,body.porte3 ul.vie li:active,body.porte3 .vie-apres:active{border-color:#3E6396}@media (hover:hover){body.porte3 ul.vie li:hover,body.porte3 .vie-apres:hover{border-color:#3E6396;box-shadow:0 0 0 1px rgba(62,99,150,.25),0 10px 26px rgba(62,99,150,.18)}}body.porte3 .gains .g.fort .g-liste li::before{background:#3E6396}body.porte3 .gains .g.fort .bulle{border-left-color:#3E6396}body.porte3 .gains .g.fort .bulle::before{color:#3E6396}body.porte3 .g-tag{color:#8FB0E0;border-color:#5B82BF}body.porte3 .g-ic{color:#8FB0E0}body.porte3 .gains.long .g.fort .g-liste.vue li:hover,body.porte3 .gains.long .g.fort .g-liste.vue li.ouverte,body.porte3 .gains.long .g.fort .g-liste.vue li:focus-visible{border-color:#5B82BF;box-shadow:0 12px 28px rgba(0,0,0,.6),0 0 0 1px rgba(91,130,191,.4)}body.porte3 .ol-point.bilan{animation:none}body.porte3 .ol-point.visio{background:#2B4A7A}body.porte3 .ol-rempli{background:linear-gradient(90deg,rgba(234,232,227,.7),rgba(62,99,150,.8) 22%)}body.porte3 .ol-etape.ol-chaud{background:rgba(43,74,122,.18);border-color:rgba(62,99,150,.35)}body.porte3 .ol-etape.allume{border-color:rgba(62,99,150,.5)}body.porte3 .ol-etape:hover,body.porte3 .ol-etape:focus-visible{background:rgba(43,74,122,.25);border-color:#5B82BF;box-shadow:none}body.porte3 .ol-pilier::before,body.porte3 .ol-pilier:hover::before{background:#3E6396;box-shadow:none}body.porte3 .ol-pointilles{background-image:radial-gradient(circle,#5B82BF 1.4px,transparent 1.8px);animation:none}body.porte3 .ol-legende .l-visio{background:#2B4A7A}body.porte3 .ol-legende .l-bilan{box-shadow:none}@media (prefers-reduced-motion:reduce){#app .neon-pret{opacity:1;transform:none;transition:none}#app .photo-k.neon-vu img{animation:none}}#distance.ol{position:relative}.ol-son{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;border:1px solid rgba(234,232,227,.16);background:#1A1A1A;color:#B9B5AE;font:500 11.5px Poppins,sans-serif;cursor:pointer}.ol-son:hover,.ol-son:focus-visible,.ol-son[aria-pressed="true"]{border-color:#CD3223;color:#EAE8E3;outline:none}.ol-son svg{width:13px;height:13px}.ol-titre{padding-right:84px}.ol-accroche{margin:10px 0 0}.ol-accroche p{margin:0;font-size:1.05em}.ol-doux{color:#B9B5AE}.ol-promesse{font-family:Montserrat,sans-serif;font-weight:700;color:#fff;background:linear-gradient(#FF2200,#FF2200) 0 100%/0% 2px no-repeat;padding-bottom:3px;transition:background-size 1s cubic-bezier(.22,1,.36,1) .3s}.ol-accroche.vu .ol-promesse{background-size:100% 2px}.ol-intro{margin:22px 0 10px;color:#B9B5AE;font-size:.92em}.ol-frise{background:#141414;border:1px solid #2E2E2E;border-radius:16px;padding:14px 10px 16px}.ol-etapes{position:relative;display:grid;grid-template-columns:16fr 21.33fr 42.67fr 20fr;gap:5px}@media (max-width:480px){#distance.ol{padding:18px 12px}#distance .ol-frise{padding-left:6px;padding-right:6px}.ol-etapes{grid-template-columns:minmax(0,.85fr) minmax(0,1.05fr) minmax(0,1.45fr) minmax(0,.85fr);gap:4px}.ol-etape{padding:10px 2px 8px}.ol-nom{font-size:10px}}.ol-etape{min-height:128px;border-radius:11px;padding:10px 3px 8px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;background:rgba(234,232,227,.035);border:1px solid rgba(234,232,227,.07);cursor:pointer;transition:background .35s,border-color .35s,transform .3s cubic-bezier(.22,1,.36,1),box-shadow .35s}.ol-etape.ol-chaud{background:rgba(205,50,35,.13);border-color:rgba(205,50,35,.3)}.ol-nom{font:700 clamp(10px,2.6vw,12.5px)/1.2 Montserrat,sans-serif;color:#EAE8E3}.ol-duree{font-size:clamp(9.5px,2.3vw,11px);color:#8F8A83;transition:color .35s}.ol-etape.allume{border-color:rgba(205,50,35,.45)}.ol-etape.allume .ol-duree{color:#B9B5AE}.ol-etape:hover,.ol-etape:focus-visible{outline:none;transform:translateY(-3px);background:rgba(205,50,35,.18);border-color:#CD3223;box-shadow:0 10px 26px -12px rgba(205,50,35,.6)}.ol-piste{position:absolute;left:0;right:0;top:52%;height:28px;transform:translateY(-50%);pointer-events:none}.ol-rail,.ol-rempli{position:absolute;top:50%;height:2px;transform:translateY(-50%);border-radius:2px}.ol-rail{left:8%;right:4%;background:rgba(234,232,227,.16)}.ol-rempli{left:8%;width:0;background:linear-gradient(90deg,rgba(234,232,227,.7),rgba(205,50,35,.75) 22%,rgba(205,50,35,.75));transition:width 1.8s cubic-bezier(.4,0,.2,1)}.ol-frise.vu .ol-rempli{width:88%}.ol-point{position:absolute;top:50%;transform:translate(-50%,-50%) scale(.3);opacity:0;border-radius:50%;transition:opacity .3s,transform .45s cubic-bezier(.34,1.56,.64,1)}.ol-frise.vu .ol-point{opacity:1;transform:translate(-50%,-50%) scale(1)}.ol-point.depart{width:14px;height:14px;background:#1A1A1A;border:2.5px solid #EAE8E3}.ol-point.visio{width:12px;height:12px;background:#CD3223;border:2px solid #EAE8E3;box-shadow:0 0 0 2px #141414}.ol-point.bilan{width:17px;height:17px;background:#FF2200;border:2.5px solid #EAE8E3;animation:olHalo 2.8s ease-in-out infinite}.ol-point.final{width:25px;height:25px;border-width:3px}@keyframes olHalo{0%,100%{box-shadow:0 0 0 0 rgba(255,34,0,.45),0 0 12px rgba(255,34,0,.55)}50%{box-shadow:0 0 0 7px rgba(255,34,0,0),0 0 22px rgba(255,34,0,.85)}}.ol-etiq{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:5px;white-space:nowrap;font:700 clamp(9.5px,2.3vw,11px) Montserrat,sans-serif;color:#fff}.ol-point.final .ol-etiq{left:auto;right:-6px;transform:none;margin-top:7px}.ol-fil{margin:20px 6px 0}.ol-pointilles{height:3px;background:radial-gradient(circle,#CD3223 1.4px,transparent 1.8px) 0 0/9px 3px repeat-x;animation:olMarche 2s linear infinite}@keyframes olMarche{to{background-position:18px 0}}.ol-fil p{margin:8px 0 0;text-align:center;font-size:.82em;font-style:italic}.ol-legende{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:12px;font-size:.75em;color:#B9B5AE}.ol-legende span{display:flex;align-items:center;gap:6px}.ol-legende i{display:inline-block;border-radius:50%}.ol-legende .l-visio{width:10px;height:10px;background:#CD3223;border:2px solid #EAE8E3}.ol-legende .l-bilan{width:12px;height:12px;background:#FF2200;border:2px solid #EAE8E3;box-shadow:0 0 8px rgba(255,34,0,.7)}.ol-legende .l-fil{width:22px;height:3px;border-radius:0}.ol-legende b{color:#EAE8E3}.ol-piliers{margin:26px 0 6px;display:grid;gap:20px}.ol-pilier{position:relative;padding-left:18px;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s cubic-bezier(.22,1,.36,1)}.ol-pilier.vu{opacity:1;transform:none}.ol-pilier::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:3px;border-radius:3px;background:#CD3223;transition:width .25s,background .25s,box-shadow .25s}.ol-pilier:hover::before{width:5px;background:#FF2200;box-shadow:0 0 12px rgba(255,34,0,.55)}.ol-pilier b{display:block;font-family:Montserrat,sans-serif;margin-bottom:3px}.ol-places{font-size:1.05em}.ol-places b{color:#FF2200!important}.ol-cta{box-shadow:0 12px 30px -10px rgba(205,50,35,.75);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}.ol-cta:hover,.ol-cta:focus-visible{transform:translateY(-3px);box-shadow:0 18px 36px -8px rgba(255,34,0,.6),0 0 0 3px rgba(255,34,0,.18)}.ol-revele{opacity:0;transform:translateY(14px);transition:opacity .65s,transform .65s cubic-bezier(.22,1,.36,1)}.ol-revele.vu{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){.ol *{animation:none!important;transition:none!important}.ol-revele,.ol-pilier{opacity:1;transform:none}.ol-rempli{width:88%}.ol-point{opacity:1;transform:translate(-50%,-50%)}.ol-promesse{background-size:100% 2px}}.dist-fin{border-top:1px solid #2E2E2E;margin-top:18px;padding-top:14px}.dist-fin b{color:#CD3223;font-family:Montserrat,sans-serif}.dist-petit{font-size:.85em;opacity:.75}.dist-petit a{color:#EAE8E3;text-decoration:underline;text-decoration-color:#CD3223;text-underline-offset:3px}.bonne-nouvelle b{color:#FF2200;font-family:Montserrat,sans-serif}.dist-accroche{font-size:1.05em;line-height:1.5;margin:10px 0 4px}.dist-accroche b{color:#EAE8E3;font-family:Montserrat,sans-serif}.dist-intro{margin:14px 0 0;opacity:.8;font-size:.92em}.dist-pilier{border-left:3px solid #CD3223;padding:2px 0 2px 14px;margin:16px 0}.dist-pilier b{display:block;font-family:Montserrat,sans-serif;margin-bottom:3px}@media (prefers-reduced-motion:reduce){.schema-dist .sd-b,.schema-dist .sd-halo{animation:none}}
 .photo-k{margin:18px 0 26px}.photo-k img{display:block;width:100%;height:auto;border-radius:14px}.portrait-k{max-width:340px;margin:30px auto}.photo-k figcaption{font-size:12px;font-style:italic;line-height:1.45;color:var(--doux);margin-top:6px;text-align:center}.photo-k figcaption a{color:inherit;text-decoration:underline}
   .gains + *{margin-top:44px !important} /* 18/12 : plus d'air après les encadrés blancs (demandé par Katriya) */
   .g-titre{display:block}
@@ -311,6 +313,11 @@
   .btn-outil b{color:var(--rouge);font-weight:700}
   .outil.agenda{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
   .lien-ics{color:var(--doux);font-size:14px;padding-left:4px}
+  .outil.fait{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  .outil.fait label{display:flex;align-items:center;gap:8px;border:1px solid #3D362F;border-radius:999px;padding:8px 16px;cursor:pointer;font-size:15px;font-weight:600}
+  .outil.fait input{width:20px;height:20px;accent-color:#2EA44F;margin:0;cursor:pointer}
+  .outil.fait label:has(input:checked){border-color:#2EA44F;color:#7DD89A}
+  .outil.fait .quand{font-size:14px;color:#7DD89A}
   .outil.coches{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   .outil.coches label{display:flex;align-items:center;gap:8px;border:1px solid #3D362F;border-radius:999px;padding:8px 14px;cursor:pointer;font-size:15px}
   .outil.coches input{width:20px;height:20px;accent-color:#2EA44F;margin:0;cursor:pointer}
@@ -327,14 +334,15 @@
   ol.actions .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:var(--rouge);color:#F5EFE6;display:flex;align-items:center;justify-content:center;font-size:26px;padding-left:4px}
   ol.actions .encadre{margin-top:14px;border-left:3px solid var(--rouge);background:rgba(245,239,230,.05);border-radius:0 12px 12px 0;padding:12px 14px}
   .bloc-corps h3{margin-top:0}
-  .corps-zone{display:flex;gap:22px;align-items:center;margin:14px 0 6px}
-  .silhouette{flex:none;width:150px;height:auto}
+  .corps-zone{display:flex;flex-direction:column;gap:18px;align-items:center;margin:14px 0 6px}.corps-zone .puces{width:100%}
+  .deux-corps{display:flex;gap:10px;flex:none}.deux-corps figure{margin:0;text-align:center}.deux-corps figcaption{font-size:13px;color:var(--doux);margin-top:4px}
+  .silhouette{flex:none;width:140px;height:auto}
   .silhouette .corps>*{fill:rgba(245,239,230,.08);stroke:var(--doux);stroke-width:2}
   .silhouette .membre{fill:none;stroke:rgba(245,239,230,.22);stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
   .silhouette .jambe{stroke-width:20}
   .silhouette .zone{fill:transparent;stroke:var(--rouge);stroke-width:1.5;stroke-dasharray:3 3;cursor:pointer;transition:fill .2s}
   .silhouette .zone:hover{fill:rgba(193,39,45,.3)}
-  .silhouette .zone.on{fill:var(--rouge);fill-opacity:.85;stroke-dasharray:none}
+  .silhouette .zone.on{fill:var(--rouge);fill-opacity:1;stroke:#F5EFE6;stroke-width:2;stroke-dasharray:none}
   .puces{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .puce{background:transparent;color:var(--texte);border:1.5px solid rgba(245,239,230,.25);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;font-weight:600;text-align:left;cursor:pointer}
   .puce small{display:block;font-weight:400;font-size:12px;color:var(--doux);margin-top:2px}
@@ -342,7 +350,7 @@
   .puce.aucune{grid-column:1/-1;font-weight:400}
   .puce.on{background:var(--rouge);border-color:var(--rouge)}
   .corps-merci{color:var(--doux);font-style:italic;margin:10px 0 0}
-  @media (max-width:560px){.corps-zone{flex-direction:column}.silhouette{width:130px}.puces{width:100%}}
+  @media (max-width:560px){.corps-zone{flex-direction:column}.silhouette{width:120px}.puces{width:100%}}
   .outil.souffle .ecran{margin-top:14px;border:2px solid var(--rouge);border-radius:16px;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
   .outil.souffle .ecran[hidden]{display:none}
   .outil.souffle .rond{width:120px;height:120px;border-radius:50%;background:var(--rouge);opacity:.85;transform:scale(.45);transition:transform 4s ease-in-out;margin-bottom:8px}
@@ -358,9 +366,27 @@
   .outil.rounds .phase{font-family:Montserrat,sans-serif;font-weight:700;font-size:20px}
   .outil.rounds .temps{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(56px,16vw,80px);line-height:1;font-variant-numeric:tabular-nums}
   .outil.rounds .rnd{font-size:15px}
+  .outil.rounds .choix{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+  .outil.rounds .choix[hidden]{display:none}
+  /* 19/12 : l'alerte du 4e tour : arrivée qui claque, puis néon rouge qui pulse en relief */
+  .outil.rounds .ecran.bonus{border-color:#FF2200;background:radial-gradient(ellipse at 50% 0%,rgba(255,34,0,.22),rgba(13,13,13,0) 70%);animation:bonus-arrivee .45s cubic-bezier(.2,1.6,.4,1) both,bonus-neon .9s ease-in-out .45s infinite}
+  .outil.rounds .ecran.bonus .phase{font-size:24px;color:#EAE8E3;text-shadow:0 0 6px #FF2200,0 0 18px #FF2200,0 2px 0 #6B1E2E;animation:bonus-texte .9s ease-in-out .45s infinite}
+  .outil.rounds .ecran.bonus .temps{text-shadow:0 3px 0 #6B1E2E,0 0 22px rgba(255,34,0,.55)}
+  .outil.rounds .ecran.bonus .btn-choix.oui{box-shadow:0 0 0 0 rgba(255,34,0,.7);animation:bonus-bouton .9s ease-out .45s infinite}
+  @keyframes bonus-arrivee{0%{transform:perspective(700px) rotateX(25deg) scale(.85);opacity:0}55%{transform:perspective(700px) rotateX(0) scale(1.03);opacity:1}75%{transform:translateX(-4px)}90%{transform:translateX(4px)}100%{transform:none}}
+  @keyframes bonus-neon{0%,100%{box-shadow:0 0 6px #FF2200,0 0 22px rgba(255,34,0,.35),0 10px 0 -4px #6B1E2E,inset 0 0 14px rgba(255,34,0,.25);}50%{box-shadow:0 0 16px #FF2200,0 0 60px rgba(255,34,0,.65),0 14px 0 -4px #6B1E2E,inset 0 0 30px rgba(255,34,0,.45)}}
+  @keyframes bonus-texte{0%,100%{opacity:1}50%{opacity:.75}}
+  @keyframes bonus-bouton{0%{box-shadow:0 0 0 0 rgba(255,34,0,.7)}100%{box-shadow:0 0 0 16px rgba(255,34,0,0)}}
+  @media (prefers-reduced-motion:reduce){.outil.rounds .ecran.bonus,.outil.rounds .ecran.bonus .phase,.outil.rounds .ecran.bonus .btn-choix.oui{animation:none}}
+  .outil.rounds .btn-choix{font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;border-radius:999px;padding:12px 20px;cursor:pointer;border:2px solid var(--rouge);background:transparent;color:inherit}
+  .outil.rounds .btn-choix.oui{background:var(--rouge);color:#EAE8E3}
+  /* 19/12 : dessin animé « 3 colonnes » (profil 6, conseil 2) */
+  ol.actions .anim-col{max-width:420px;margin:12px 0 4px}ol.actions .anim-col svg{display:block;width:100%;height:auto}.anim-col path{fill:none;stroke:#0D0D0D;stroke-width:2;stroke-linecap:round}.anim-col text{font:600 9px Poppins,sans-serif;fill:#CD3223}@keyframes ac0{0%,10%{stroke-dashoffset:252}17%,100%{stroke-dashoffset:0}}.anim-col .t0{stroke-dasharray:252;stroke-dashoffset:252;animation:ac0 10s linear infinite}@keyframes ac1{0%,18%{stroke-dashoffset:164}25%,100%{stroke-dashoffset:0}}.anim-col .t1{stroke-dasharray:164;stroke-dashoffset:164;animation:ac1 10s linear infinite}@keyframes ac2{0%,26%{stroke-dashoffset:164}33%,100%{stroke-dashoffset:0}}.anim-col .t2{stroke-dasharray:164;stroke-dashoffset:164;animation:ac2 10s linear infinite}@keyframes ac3{0%,36.0%{stroke-dashoffset:80}38.7%,100%{stroke-dashoffset:0}}.anim-col .t3{stroke-dasharray:80;stroke-dashoffset:80;animation:ac3 10s linear infinite}@keyframes ac4{0%,38.7%{stroke-dashoffset:66}41.3%,100%{stroke-dashoffset:0}}.anim-col .t4{stroke-dasharray:66;stroke-dashoffset:66;animation:ac4 10s linear infinite}@keyframes ac5{0%,41.3%{stroke-dashoffset:54}44.0%,100%{stroke-dashoffset:0}}.anim-col .t5{stroke-dasharray:54;stroke-dashoffset:54;animation:ac5 10s linear infinite}@keyframes ac6{0%,50.0%{stroke-dashoffset:80}52.7%,100%{stroke-dashoffset:0}}.anim-col .t6{stroke-dasharray:80;stroke-dashoffset:80;animation:ac6 10s linear infinite}@keyframes ac7{0%,52.7%{stroke-dashoffset:66}55.3%,100%{stroke-dashoffset:0}}.anim-col .t7{stroke-dasharray:66;stroke-dashoffset:66;animation:ac7 10s linear infinite}@keyframes ac8{0%,55.3%{stroke-dashoffset:54}58.0%,100%{stroke-dashoffset:0}}.anim-col .t8{stroke-dasharray:54;stroke-dashoffset:54;animation:ac8 10s linear infinite}@keyframes ac9{0%,64.0%{stroke-dashoffset:80}66.7%,100%{stroke-dashoffset:0}}.anim-col .t9{stroke-dasharray:80;stroke-dashoffset:80;animation:ac9 10s linear infinite}@keyframes ac10{0%,66.7%{stroke-dashoffset:66}69.3%,100%{stroke-dashoffset:0}}.anim-col .t10{stroke-dasharray:66;stroke-dashoffset:66;animation:ac10 10s linear infinite}@keyframes ac11{0%,69.3%{stroke-dashoffset:54}72.0%,100%{stroke-dashoffset:0}}.anim-col .t11{stroke-dasharray:54;stroke-dashoffset:54;animation:ac11 10s linear infinite}@keyframes at0{0%,34%{opacity:0}37%,100%{opacity:1}}.anim-col .x0{opacity:0;animation:at0 10s linear infinite}@keyframes at1{0%,48%{opacity:0}51%,100%{opacity:1}}.anim-col .x1{opacity:0;animation:at1 10s linear infinite}@keyframes at2{0%,62%{opacity:0}65%,100%{opacity:1}}.anim-col .x2{opacity:0;animation:at2 10s linear infinite}@keyframes acPen{0%{transform:translate(300px,230px)}8%{transform:translate(40px,58px)}10%{transform:translate(34px,58px)}17%{transform:translate(286px,58px)}18%{transform:translate(120px,34px)}25%{transform:translate(120px,198px)}26%{transform:translate(200px,34px)}33%{transform:translate(200px,198px)}34%{transform:translate(40px,46px)}36.0%{transform:translate(40px,76px)}37%{transform:translate(90px,46px)}38.7%{transform:translate(40px,92px)}38.7%{transform:translate(112px,76px)}41.3%{transform:translate(40px,108px)}41.3%{transform:translate(98px,92px)}44.0%{transform:translate(86px,108px)}48%{transform:translate(126px,46px)}50.0%{transform:translate(126px,76px)}51%{transform:translate(186px,46px)}52.7%{transform:translate(126px,92px)}52.7%{transform:translate(198px,76px)}55.3%{transform:translate(126px,108px)}55.3%{transform:translate(184px,92px)}58.0%{transform:translate(172px,108px)}62%{transform:translate(206px,46px)}64.0%{transform:translate(206px,76px)}65%{transform:translate(266px,46px)}66.7%{transform:translate(206px,92px)}66.7%{transform:translate(278px,76px)}69.3%{transform:translate(206px,108px)}69.3%{transform:translate(264px,92px)}72.0%{transform:translate(252px,108px)}80%{transform:translate(250px,150px)}92%{transform:translate(250px,150px)}100%{transform:translate(300px,230px)}}.anim-col .stylo{animation:acPen 10s linear infinite}@keyframes acFeuille{0%{opacity:0;transform:translateY(8px)}6%,90%{opacity:1;transform:none}97%,100%{opacity:0}}.anim-col .scene{animation:acFeuille 10s ease-out infinite}@media (prefers-reduced-motion:reduce){.anim-col *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}.anim-col .stylo{display:none}}
+  ol.actions .mc-anim{margin:12px 0 4px;max-width:420px}ol.actions .mc-anim{display:grid;grid-template-columns:1fr 1fr;gap:10px}ol.actions .mc-anim figure{margin:0}ol.actions .mc-anim figure.large,ol.actions .mc-anim .petit{grid-column:1/-1}ol.actions .mc-anim video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--rouge);border-radius:14px;background:#000}ol.actions .mc-anim .large video{aspect-ratio:16/9}ol.actions .mc-anim figcaption{font-size:13px;font-weight:600;margin-top:4px}ol.actions .mc-anim .petit{margin:6px 0 0;font-size:13px;color:var(--doux)}
   ol.actions .avec-video{display:flex;gap:18px;align-items:flex-start}
   ol.actions .avec-video>span{flex:1}
   ol.actions .avec-video .vid{flex:none;position:relative;display:block;width:170px}
+  ol.actions .btn-plein{display:block;width:100%;margin-top:6px;padding:7px 10px;border-radius:999px;border:1px solid #CD3223;background:transparent;color:#EAE8E3;font:600 13px Poppins,sans-serif;cursor:pointer}
   ol.actions .avec-video video{display:block;width:100%;aspect-ratio:480/864;border-radius:14px;border:2px solid var(--rouge);object-fit:cover;background:#000}
   ol.actions .decompte{position:absolute;top:8px;right:8px;background:var(--rouge);color:#F5EFE6;font-family:Montserrat,sans-serif;font-weight:700;font-size:15px;line-height:1;padding:6px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
   @media (max-width:600px){ol.actions .avec-video{flex-direction:column}ol.actions .avec-video .vid{width:min(240px,100%);align-self:center}}
@@ -393,12 +419,42 @@
   .pied p{margin:0 0 6px}
   .pied .urgence{font-size:11px;display:none}
   body.porte3 .pied .urgence{display:block}
+  /* 21/12 : porte 3 en bleu marine aussi pour les titres, la phrase de sécurité, le bonus et les sons (Katriya) */
+  body.porte3 #app h3{color:#8FB0E0}
+  .apres-actions{margin:6px 0 18px}
+  body.revu #btnCR,body.revu #btnPT{display:none} /* page rouverte depuis l'email : pas d'inscription sans email */
+  /* 21/12 : un peu d'air entre le titre bleu/rouge et les conseils, et entre le titre d'un conseil et son texte (Katriya) */
+  h3 + ol.actions{margin-top:16px}
+  ol.actions > li > b:first-child,ol.actions > li > .avec-video > span > b:first-child{display:block;margin-bottom:6px}
+  ol.actions > li > b:first-child + br,ol.actions > li > .avec-video > span > b:first-child + br{display:none}
+  body.porte3 .apres-actions{color:#8FB0E0}
+  body.porte3 .bonus{border-color:#3E6396}
+  body.porte3 .sons a{border-color:#5B82BF}
+  body.porte3 .sons a:hover{background:#2B4A7A}
+  /* 21/12 : bloc « Ce que tu gagnes » d'après l'aperçu de Katriya : bulle sombre à filet néon (plus d'encart crème), accents rouges au lieu du vert */
+  .gains .bulle{background:linear-gradient(90deg,rgba(185,43,39,.22) 0%,#241413 38%,#1A1312 100%);color:#fff;border:1px solid rgba(255,59,47,.32)}
+  .gains .g.fort .bulle,.gains .g.perte .bulle{border-left:4px solid #FF2200}
+  .gains .g.fort .bulle::before{color:#FF2200}
+  .gains .g.fort{box-shadow:0 0 0 1px rgba(185,43,39,.14),0 18px 42px -18px rgba(0,0,0,.85),0 0 28px -14px rgba(255,59,47,.35)}
+  .gains .g.fort .g-liste li::before{background:#B92B27}
+  .gains .g-tag{color:#EAE8E3;border-color:rgba(255,59,47,.35);background:rgba(185,43,39,.2);border-radius:6px}
+  .gains .g-ic{color:#FF2200}
+  .gains.long .g.fort .g-liste.vue li:hover,.gains.long .g.fort .g-liste.vue li.ouverte,.gains.long .g.fort .g-liste.vue li:focus-visible{border-color:rgba(255,59,47,.45);box-shadow:0 14px 28px -14px rgba(0,0,0,.85),0 0 18px -8px rgba(255,59,47,.35)}
+  body.porte3 .gains .bulle{background:linear-gradient(90deg,rgba(43,74,122,.35) 0%,#17202E 38%,#141A24 100%);border-color:rgba(91,130,191,.35)}
+  body.porte3 .gains .g.fort .bulle{border-left:4px solid #5B82BF}
+  body.porte3 .gains .g.fort .bulle::before{color:#8FB0E0}
+  body.porte3 .gains .g.fort{border-color:#3E6396;box-shadow:none}
+  body.porte3 .gains .g.fort .g-liste li::before{background:#3E6396}
+  body.porte3 .gains .g-tag{color:#8FB0E0;border-color:#5B82BF;background:rgba(43,74,122,.25)}
+  body.porte3 .gains .g-ic{color:#8FB0E0}
+  body.porte3 .gains .g.fort .g-lab{color:#8FB0E0}
+  body.porte3 .gains.long .g.fort .g-liste.vue li:hover,body.porte3 .gains.long .g.fort .g-liste.vue li.ouverte,body.porte3 .gains.long .g.fort .g-liste.vue li:focus-visible{border-color:#5B82BF;box-shadow:0 12px 28px rgba(0,0,0,.6),0 0 0 1px rgba(91,130,191,.4)}
   body.deja3114 .pied .urgence{display:none}
 </style>
 </head>
 <body>
 <header class="identite">
-  <img class="photo" src="katriya.jpg?v=2" alt="Katriya Gautier" onerror="this.outerHTML='<div class=&quot;initiale&quot; aria-hidden=&quot;true&quot;>K</div>'">
+  <a href="https://www.instagram.com/katriya.coachsportive/" target="_blank" rel="noopener" aria-label="Mon Instagram"><img class="photo" src="katriya.jpg?v=2" alt="Katriya Gautier" onerror="this.outerHTML='<div class=&quot;initiale&quot; aria-hidden=&quot;true&quot;>K</div>'"></a>
   <div>
     <div class="nom-coach">Katriya Gautier - Coach de vie par la boxe thaï</div>
     <div class="moi-lis">Je suis Katriya. Je lis chaque réponse moi-même.</div>
@@ -416,9 +472,17 @@
    ========================================================= */
 const CFG = {
   calendly: "https://calendly.com/katriya-coachsportive/20min",
+  // Coaching EN LIGNE : coller ici le lien du futur rendez-vous Calendly « en ligne » (vide = le lien 20 min actuel)
+  calendlyEnLigne: "",
+  // 21/12 : dans le Rdv 20 min, la question « Tu veux un coaching en présentiel ou en ligne ? » est la 4e question perso (après téléphone, « qu'est-ce qui te pousse », « tu habites où »).
+  // Le questionnaire coche la bonne réponse. Si Katriya change l'ordre des questions dans Calendly, changer ce numéro. Les réponses doivent rester écrites au mot près.
+  calendlyQuestionLieu: 4,
+  calendlyRepPresentiel: "En présentiel (à 30 minutes maximum de Vertou)",
+  calendlyRepEnLigne: "En ligne",
   paiement5: "https://buy.stripe.com/9B6bJ31NxbgTfrj1QUgrS1n", // Stripe : 5 séances 375 €, code NOEL -25 % pré-rempli (valable jusqu'au 31/12 23:59)
   visioCadeau: "https://calendar.app.google/VNGRUY8ykk2sbpWu5", // page Google Agenda : du 26/12 au 9/01 (lun-ven 8h-17h, sam 12h-15h, pas le 1/01), max 2 par jour. Le total de 4 n'est PAS bloqué par Google : fermer la page à la 4e réservation.
-  webhook: "https://hook.eu2.make.com/n10hzsxcbsvxt8eib9cbvornwu0tmq36",            // URL du scénario Make (à coller quand il existe)
+  webhook: "https://hook.eu2.make.com/n10hzsxcbsvxt8eib9cbvornwu0tmq36",
+  champLienResultat: true, // 21/12 : champ « Lien résultat » (lien_resultat) créé dans Systeme.io. Email récap = workflow « Q · Récap résultat (tout le monde) » : tag Newsletter ajouté → 2 min → si le lien contient ?r= → email (plus de tag dédié : abonnement limité à 10 tags)
   mentions: "https://www.katriyagautier.fr/mentions-legales",
   email: "katriya.coachsportive@gmail.com",
   // Cadeau de Noël (bandeau renommé le 16/12, avant : calendrier de l'Avent)
@@ -444,12 +508,11 @@ const P = {
     porte: 1, nom: "Le cerveau qui brasse",
     choix: "Ça part dans tous les sens, je stresse, j'angoisse… et à la fin, soit je ne fais rien, soit je ne ressens plus rien.",
     portrait: [
-      "Au cours des derniers mois, combien de pistes ta tête a-t-elle ouvertes ? Combien en as-tu menées jusqu'au bout ?",
-      "Ta tête ne s'arrête jamais. Elle part sur trois, quatre, dix pistes à la fois. Elle analyse, elle compare, elle prévoit, elle s'inquiète… et à la fin, soit tu es vidé·e, soit tu ne fais rien. Parfois, c'est pire : à force de trop-plein, d'un coup, tu ne ressens plus rien. Tout se passe là-haut. Rien ne descend dans le corps.",
+      "Ta tête ne s'arrête jamais. Elle part sur trois, quatre, dix pensées à la fois. Elle analyse, elle compare, elle prévoit, elle s'inquiète… et à la fin, soit tu es vidé·e, soit tu ne fais rien. Parfois, c'est pire : à force de trop-plein, d'un coup, tu ne ressens plus rien. Tout se passe là-haut. Rien ne descend dans le corps.",
       "Le problème n'est pas que tu manques d'idées. C'est que tu en as trop."
     ],
     actions: [
-      "<b>Occupe ton corps 6 minutes.</b> Avant de fermer cette page : en position de gainage sur les mains, ramène un genou vers ta poitrine, puis alterne rapidement, en gardant le buste stable (ça s'appelle le mountain climber). Fais-en 20. Relève-toi, envoie 20 coups de poing dans le vide, puis fais 20 squats. 4 tours. Ne réfléchis pas au programme : il est là. Concentre-toi seulement sur ta respiration. À ton rythme.",
+      "<b>Occupe ton corps pour cet instant.</b> Avant de fermer cette page : en position de gainage sur les mains, ramène un genou vers ta poitrine, puis alterne rapidement, en gardant le buste stable (ça s'appelle le mountain climber). Fais-en 20. Relève-toi, envoie 20 coups de poing dans le vide, puis fais 20 squats. 4 tours. Ne réfléchis pas au programme : il est là. Concentre-toi seulement sur ta respiration. À ton rythme.",
 
       "<b>Expire plus long que tu n'inspires.</b> Quand ta tête repart, inspire 4 secondes, expire 6 secondes, 5 fois. Ton corps reçoit le signal de ralentir avant que ta tête ne le décide.",
       "<b>Bloque un rendez-vous avec toi-même.</b> Une heure précise dans ton agenda cette semaine, même 10 minutes. Pas « quand j'aurai le temps » : une heure. Ta tête négocie avec les intentions, pas avec les rendez-vous."
@@ -469,7 +532,7 @@ const P = {
       "Alors écoute bien : ce que tu ressens est réel. Mais ce dont tu as peur, ça, ce n'est pas réel. Ne laisse pas l'imaginaire prendre le dessus sur la réalité. La réalité, c'est que tu es capable."
     ],
     actions: [
-      "<b>Commence pas prêt·e.</b> Avant de fermer cette page, debout : 5 montées de genoux de chaque côté, 5 coups de poing de chaque côté dans le vide, puis 5 pompes au sol. 5 fois. Pas d'échauffement parfait, pas de tenue. Juste 5 tours.",
+      "<b>Commence pas prêt·e.</b> Avant de fermer cette page, debout. Lance le minuteur, il te guide, non-stop :<br>• 20 secondes de montées de genoux, puis 15 secondes de récupération.<br>• 20 secondes de coups de poing dans le vide, puis 15 secondes de récupération.<br>• 20 secondes de pompes au sol (sur les genoux si besoin), puis 10 secondes de récupération.<br>Pas d'échauffement parfait, pas de tenue. Juste 2 tours.",
       "<b>Écris ta peur, pas ta condition.</b> Sur un vrai papier, avec un vrai stylo. Pas ton téléphone. Écris la date, puis complète « Ce qui me fait peur, c'est… ». Relis-la à voix haute.",
       "<b>Fixe une date, pas une condition.</b> Une date dans les 7 jours, avec une heure, dans ton agenda."
     ],
@@ -495,7 +558,8 @@ const P = {
       "<b>Fais une chose qui ne sert à rien, mais qui te fait du bien.</b><br>Dessine. Colorie. Joue. Lis un livre. 10 minutes. Juste pour toi. Pas pour être productif·ve. Pas pour être un bon parent, un·e bon·ne collègue, un·e bon·ne ami·e. Juste pour toi. C'est ça, qui est non négociable.<span class=\"escalier-fin\" style=\"color:inherit\">Et si l'envie te prend, cap ou pas cap de faire 10 secondes de gainage&nbsp;?</span>",
       "<b>Dis-le à voix haute.</b> Annonce à un proche : « Tel jour à telle heure, je ne suis pas disponible. » Le dire rend le rendez-vous réel."
     ],
-    finalite: "Tu tiens tout le monde debout. Mais qui te tient, toi ? Si tu t'oublies, tout ce que tu portes finit par vaciller. Les tiens, tes collègues, ton équipe ressentent ton énergie : ta fatigue comme ta joie. Prendre soin de toi, ce n'est pas les abandonner. C'est leur offrir le meilleur de toi : un parent présent, un·e partenaire bien dans sa peau, un·e collègue agréable, un·e dirigeant·e responsable. Quelqu'un dont on est fier·e. 1 séance de 60 minutes par semaine, rien que pour toi, pendant 16 semaines. Ton corps travaille, ta tête se pose, et tu te rapproches de ce qui te fait vibrer. Puis tu rentres chez toi plus présent·e, plus léger·e, avec de l'énergie à partager. Si toi aussi tu veux tenir longtemps, et tenir bien, tu es au bon endroit.",
+    finalite: "", // 19/12 : remplacé par le texte de Katriya (finaliteParas), l'ancien était culpabilisant
+    finaliteParas: ["<b>{debut}tu tiens tout le monde debout. Mais qui te tient, toi ?</b>", "Tu es présent·e pour les autres, tu anticipes, tu aides, tu assumes. Tu trouves du temps pour leurs besoins, leurs projets, leurs difficultés.", "Mais quand il s'agit de toi, tu repousses. À demain, à la semaine prochaine, quand tu auras moins de choses à gérer.", "Et si, pour une fois, tu arrêtais de te mettre en dernier ?", "Prendre soin de toi, ce n'est pas abandonner les autres. C'est reconnaître que tes besoins, tes envies et ton équilibre comptent aussi.", "Pendant 16 semaines, tu t'accordes 60 minutes par semaine, rien que pour toi.", "Ton corps se remet en mouvement, ton mental apprend à retrouver du calme et tu recommences progressivement à faire de la place à ce qui compte vraiment pour toi.", "L'objectif n'est pas de devenir quelqu'un d'autre, ni de répondre à davantage d'attentes.", "C'est de retrouver ta place, de reprendre confiance en toi et de ne plus avoir besoin de t'oublier pour faire exister les autres.", "<b>Parce que toi aussi, tu mérites d'être une priorité dans ta propre vie.</b>"],
     cle: "Tu ne vaux pas seulement par ce que tu donnes.",
     competence: "Tu sais protéger ton temps sans te justifier.",
     plusJamais: "T'excuser de prendre une heure pour toi."
@@ -513,10 +577,11 @@ const P = {
       // 16/12 : texte de Katriya (la règle des 2 jours est seulement dans le conseil 2)
       "<b>Ne commence pas fort. Commence petit.</b><br>Ton problème, ce n\'est pas que tu lâches. C\'est que tu commences trop fort. 1h, tous les jours, pendant une semaine. Et après, tu es fatigué·e. Tu lâches. Cette fois, tu fais l\'inverse. Tu commences petit. 1 pompe. 2 minutes. Pas 1h. Pas tous les jours à fond. Petit. C\'est petit qui dure. C\'est fort qui lâche.",
       // 16/12 : texte de Katriya
-      "<b>Fais 1 pompe par jour. C'est tout.</b><br>Pas 50. Pas 10. 1. Avant de fermer cette page, décide : « Tous les jours, je fais 1 pompe. » Si tu en as envie, tu en fais plus. Si tu n\'en as pas envie, tu en fais 1. C\'est tout. Et si tu ne la fais pas un jour, c\'est pas grave. Tu reprends le lendemain. Tu ne sautes juste pas 2 jours de suite. C\'est ça, la règle.",
+      "<b>Fais 1 pompe par jour. C'est tout.</b><br><i>Si c'est trop dur pour l'instant, fais-la sur les genoux : ça compte aussi.</i><br>Pas 50. Pas 10. 1. Avant de fermer cette page, décide : « Tous les jours, je fais 1 pompe. » Si tu en as envie, tu en fais plus. Si tu n\'en as pas envie, tu en fais 1. C\'est tout. Et si tu ne la fais pas un jour, c\'est pas grave. Tu reprends le lendemain. Tu ne sautes juste pas 2 jours de suite. C\'est ça, la règle.",
       "<b>Trouve quelqu'un qui t'attend.</b> Donne ton jour et ton heure à un proche, et demande-lui de te demander si c'est fait."
     ],
-    finalite: "En boxe thaï, on ne compte pas les chutes. On compte les fois où on se relève. Séance après séance, tu apprends à tenir, même les jours sans envie. Et cette régularité demeure, bien après la séance : elle t'habite. Tu vas au bout de tes projets, tu gardes une habitude plus de trois semaines, tu te fais confiance quand tu te promets quelque chose. Si toi aussi tu veux enfin aller au bout, tu es au bon endroit.",
+    finalite: "", // 19/12 : remplacé par le texte de Katriya (finaliteParas)
+    finaliteParas: ["<b>Au cours des derniers mois, combien de fois as-tu décidé de reprendre les choses en main, {prenom} ? Et combien de fois as-tu fini par abandonner lorsque l'enthousiasme du départ s'est dissipé ?</b>", "Et si le problème n'était pas ton manque de volonté, mais le fait que tu comptes toujours sur ta motivation pour avancer ?", "Au début, tout semble possible. Tu es déterminé·e, tu te fixes des objectifs, tu te promets de tenir cette fois-ci.", "Puis le quotidien reprend sa place. La fatigue arrive, les imprévus s'accumulent et les bonnes résolutions passent au second plan.", "Mais tes tentatives précédentes ne prouvent pas que tu es incapable de persévérer.", "Peut-être que tu as simplement appris à démarrer, sans avoir construit ce qui te permettrait de continuer.", "La motivation, c'est l'allumette du barbecue. Elle permet d'allumer le feu, mais elle ne suffit pas à l'entretenir. Ce qui permet au feu de durer, c'est ce que tu construis autour.", "<b>Jusqu'ici, tu as peut-être multiplié les allumettes. Maintenant, il est temps de construire ton feu, {prenom}.</b>", "Pendant 16 semaines, tu ne seras plus uniquement dans les bonnes résolutions. Tu vas construire des repères, installer des habitudes adaptées à ton quotidien et apprendre à reprendre le mouvement même lorsque l'envie n'est plus au rendez-vous.", "L'objectif n'est pas de ne jamais décrocher.", "C'est de ne plus abandonner dès que tu décroches."],
     cle: "Ce n'est presque jamais la volonté. C'est l'absence de cadre.",
     competence: "Tu sais tenir, même les jours sans envie.",
     plusJamais: "Craquer des allumettes sans charbon."
@@ -524,14 +589,10 @@ const P = {
   lasse: {
     porte: 2, nom: "Le lassé de la salle",
     choix: "Je m'entraîne seul·e, mais j'ai fait le tour : c'est toujours pareil.",
-    portrait: [
-      "Au cours des derniers mois, quand as-tu appris quelque chose de nouveau avec ton corps ? Tu cherches vraiment plus d'effort… ou quelque chose qui te réveille ?",
-      "Peut-être que tu cours, que tu fais ta séance à la salle ou chez toi, et que tu t'en sors très bien seul·e. Peut-être que tu as suivi des tutos pendant des mois, et que tu ne sais plus quoi ajouter. Peut-être que tu as connu un club où personne ne te regardait.",
-      "Ce que tu ressens est réel. Tu n'as pas besoin d'un groupe, et personne ne te demande d'en rejoindre un. Mais certaines choses ne s'apprennent pas seul·e. La boxe thaï en fait partie : il faut quelqu'un qui tient les paos, qui corrige ton geste, qui te surprend.",
-      "Faire la même séance chaque semaine, c'est comme relire le même livre. Tu connais déjà la fin."
-    ],
+    portrait: [], // 19/12 : remplacé par le texte de Katriya (portraitHtml)
+    portraitHtml: ["Au cours des derniers mois, qu'est-ce qui t'a réellement donné le sentiment de découvrir quelque chose, de progresser ou de te dépasser dans ta pratique sportive ?", "Tu cherches vraiment à faire plus… ou simplement à retrouver le plaisir de découvrir, d'apprendre et de ressentir de nouvelles sensations ?", "Peut-être que tu cours toujours les mêmes parcours, que tu reproduis les mêmes exercices à la maison devant des vidéos, que tu retournes à la salle sans trop savoir comment faire évoluer tes séances. Peut-être que tu pratiques régulièrement, mais qu'il te manque un nouvel objectif, un regard extérieur ou simplement quelque chose qui casse la routine.", "Ce que tu ressens est légitime, {prenom}. Tu n'as pas forcément besoin d'un groupe, ni de changer complètement tes habitudes. Tu peux aimer ton indépendance tout en ayant envie d'être accompagné·e pour aller plus loin.", "C'est justement ce que peut t'apporter une nouvelle discipline comme la boxe thaïlandaise : apprendre des gestes, développer ta coordination, travailler avec les paos, relever de nouveaux défis et découvrir des capacités que tu n'exploitais peut-être pas encore.", "<b>Répéter pour progresser, c'est utile. Répéter sans jamais rien découvrir, c'est une autre histoire.</b>", "Et si tu retrouvais simplement le plaisir de ne pas savoir exactement ce que tu vas apprendre à la prochaine séance ?"],
     actions: [
-      "<b>Avant de fermer cette page : 4 tours.</b><br>• 20 enchaînements de 2 coups de poing droits, dans le vide. Tu es droitier·e : gauche, puis droite. Tu es gaucher·e : droite, puis gauche. Les 2 coups = 1. Pendant qu'une main frappe, l'autre reste contre ton visage pour le protéger.<br>• Puis 20 secondes de gainage.<br>Un geste nouveau, un rythme, et ta tête qui compte. C'est ça qui te manque.",
+      "<b>Avant de fermer cette page : 4 tours.</b><br>Lance le minuteur, il te guide.<br>• 20 secondes de gainage, puis 10 secondes de récupération.<br>• 20 secondes de coups de poing droits, dans le vide, en alternant. Tu es droitier·e : gauche, puis droite. Tu es gaucher·e : droite, puis gauche. Pendant qu'une main frappe, l'autre reste contre ton visage pour le protéger. Puis 10 secondes de récupération.<br>Un geste nouveau, un rythme, et ta tête qui compte. C'est ça qui te manque.",
       "<b>À ta prochaine séance :</b> garde un seul exercice habituel. Tous les autres, remplace-les par des exercices que tu n'as jamais faits.",
       "<b>Compare :</b> après ta séance habituelle, puis après la nouvelle, note sur un papier, avec un stylo, la date et l'énergie que tu as dans la tête, de 1 à 10. Pas dans les jambes : dans la tête."
     ],
@@ -544,16 +605,12 @@ const P = {
   coach: {
     porte: 2, nom: "Le passionné mal accompagné",
     choix: "J'aimais mon sport. Mais le coach, ou l'ambiance, ne me correspondait plus.",
-    portrait: [
-      "Tu te souviens de la dernière fois où tu es sorti·e d'un entraînement en te disant : « J'ai été vu·e » ?",
-      "Tu aimais ton sport. Vraiment. Tu y allais avec envie, tu progressais. Et puis quelque chose s'est cassé. Un coach qui ne te regardait plus, qui ne s'adaptait pas, qui parlait toujours aux mêmes. Une ambiance qui ne te ressemblait plus. Alors un jour, tu n'y es plus allé·e.",
-      "Ce que tu ressens est réel. Ce n'est pas ton sport que tu as quitté, c'est la façon dont on t'y accompagnait. Et l'envie, elle, est toujours là. Elle attend juste la bonne personne.",
-      "Tu n'as pas perdu l'envie. Tu as perdu la bonne personne pour la porter."
-    ],
+    portrait: [], // 19/12 : remplacé par le texte de Katriya (portraitHtml)
+    portraitHtml: ["Tu te souviens de la dernière fois où tu as eu le sentiment que ton coach s'intéressait vraiment à toi, à ta progression et à ce que tu voulais accomplir ?", "Tu aimais ton sport. Tu avais envie d'y aller, de progresser, de te dépasser. Et puis, petit à petit, le plaisir a diminué.", "Peut-être que tu ne te sentais plus vraiment considéré·e, que ton coach ne prenait plus le temps de s'adapter à toi. Peut-être que l'ambiance avait changé, que tu ne retrouvais plus ta place dans le groupe ou que tu avais simplement l'impression de ne plus être à ta place.", "Alors tu as fini par prendre tes distances, voire par arrêter complètement.", "Ce que tu ressens est légitime, {prenom}. Et si tu n'avais pas perdu l'envie de faire du sport, mais simplement le plaisir de le pratiquer dans ces conditions ?", "Tu n'as pas besoin de retrouver un environnement compétitif, de te comparer aux autres ou de devoir faire tes preuves.", "Tu as le droit d'être accompagné·e avec attention, de progresser à ton rythme, de poser des questions et de retrouver le plaisir de pratiquer.", "Avec un accompagnement individuel, chaque séance est construite autour de toi : tes objectifs, ton niveau, tes sensations et ta progression.", "<b>Tu n'as pas besoin de retrouver ton ancien club. Tu as besoin de retrouver le plaisir d'être à ta place dans ta pratique sportive.</b>"],
     actions: [
       // 16/12 : texte de Katriya
       "<b>Avant de fermer cette page : refais 3 gestes.</b><br>Remets-toi debout et refais, dans le vide, 3 gestes de ton ancien sport, ceux que tu aimais le plus. Lentement, puis plus vite. Juste pour sentir que ton corps s\'en souvient. Il s\'en souvient. C\'est pas perdu.",
-      "<b>Ce soir, sur une feuille : ce que tu aimais, ce qui t\'a fait partir.</b><br>Avec un vrai stylo. Écris la date en haut, puis d\'un côté ce que tu aimais dans ton sport, de l\'autre ce qui t\'a fait partir. Tu sauras exactement ce que tu cherches. Tu ne chercheras plus « un sport ». Tu chercheras « ce que j\'aimais, sans ce qui m\'a fait partir ».",
+      "<b>Ce soir, prends une feuille et fais le point sur ce que tu recherches vraiment.</b>{anim-colonnes}Avec un vrai stylo, trace trois colonnes.<br><br>D\'un côté : ce que tu aimais dans ton sport. Le plaisir de progresser, l\'ambiance, le dépassement de soi, les nouvelles découvertes…<br><br>Au milieu : ce qui t\'a fait partir. Le manque d\'écoute, un accompagnement qui ne te correspondait plus, une ambiance dans laquelle tu ne te sentais plus à ta place, l\'impression de ne plus progresser…<br><br>Et enfin : ce que tu aimerais retrouver aujourd\'hui.<br><br>Peut-être te sentir écouté·e, avoir un accompagnement adapté à tes besoins, progresser à ton rythme, pouvoir t\'exprimer librement ou simplement retrouver le plaisir de pratiquer sans avoir à faire tes preuves.<br><br>Ne cherche pas la réponse parfaite. Note ce qui résonne vraiment avec ton expérience.<br><br><b>Tu ne cherches plus simplement un sport ou un nouveau coach. Tu identifies les conditions dans lesquelles tu as envie de pratiquer et de t\'épanouir.</b>", // 19/12 : texte de Katriya
       "<b>Cette semaine : pose-toi une question.</b><br>« Qu\'est-ce qu\'un bon coach aurait fait différemment avec moi ? » Ta réponse, c\'est ce que tu as le droit d\'attendre. Garde-la. C\'est ta boussole. La prochaine fois, tu sauras si c\'est le bon coach, ou pas."
     ],
     finalite: "Avec moi, pas de groupe où tu te perds. C'est toi et moi, une heure par semaine, chez toi ou dans un parc. Je m'adapte à ton corps, à ton rythme, à ton histoire. Je te regarde, je te corrige, je t'encourage. Tu retrouves le plaisir de t'entraîner, et la fierté de progresser avec quelqu'un qui croit en toi.",
@@ -564,18 +621,13 @@ const P = {
   agenda: {
     porte: 2, nom: "L'agenda plein",
     choix: "Le temps : les horaires ne collent pas avec ma vie.",
-    portrait: [
-      "Au cours des derniers mois, combien de fois ton heure de sport a sauté pour une réunion, un client, une urgence ? Et combien de fois ta réunion a sauté pour ton heure de sport ?",
-      "Et si le problème n'était pas le manque de temps… mais l'organisation ? Ton travail, tu le prévois des semaines à l'avance. Ton heure à toi, elle, n'est jamais prévue. Alors c'est la seule de ton agenda qui se négocie.",
-      "Le temps ne se trouve pas. Il s'organise.",
-      "Ce que tu ressens est réel. Ton temps est précieux. Raison de plus pour qu'il compte. Le temps, c'est comme l'argent : si tu ne mets pas ta part de côté en premier, tout part dans le reste.",
-      "On a tous les mêmes 24 heures. J'accompagne un chef d'entreprise qui a des salariés, un artisan qui gère deux sociétés, un dentiste qui a quatre enfants. Ils travaillent beaucoup, et après le travail, ils sont là pour leur famille, pour leurs enfants. Et malgré tout, ils ont trouvé du temps pour eux. Leur point commun : un créneau fixe, chaque semaine, très tôt le matin ou tard le soir. Pas négociable. Un mercredi, 8 h, et c'est tout."
-    ],
+    portrait: [], // 19/12 : remplacé par le texte de Katriya (portraitHtml)
+    portraitHtml: ["Au cours des derniers mois, combien de fois as-tu repoussé ton temps personnel parce qu'une réunion, un client, une urgence ou une obligation familiale s'est ajoutée à ton agenda ?", "Et combien de fois as-tu réellement protégé un créneau qui t'était réservé ?", "Et si le problème n'était pas uniquement le manque de temps, mais aussi la place que tu accordes à tes propres besoins dans ton organisation ?", "Tes rendez-vous professionnels, tes obligations et tes engagements trouvent leur place dans ton agenda. Mais ton temps personnel reste souvent celui qu'on déplace dès qu'autre chose arrive.", "Le travail attend rarement que tu sois disponible. Les sollicitations continuent. Et si tu attends d'avoir une semaine parfaitement calme pour prendre soin de toi, tu risques d'attendre longtemps.", "<b>Le temps ne se trouve pas. Il s'organise.</b>", "Ton temps est précieux, {prenom}. Raison de plus pour qu'il compte aussi dans ton agenda.", "J'accompagne notamment un chef d'entreprise avec des salariés, un artisan qui gère deux sociétés et une psychiatre avec trois enfants. Leurs quotidiens sont différents, leurs contraintes aussi. Pourtant, ils ont chacun trouvé une organisation qui leur permet de garder un rendez-vous régulier avec eux-mêmes.", "Leur point commun ? Ils ont cessé de compter uniquement sur les disponibilités de dernière minute. Ils ont construit un créneau adapté à leur réalité et appris à lui donner une vraie place.", "Tu n'as pas besoin de bouleverser toute ta vie pour recommencer à prendre soin de toi. Tu as besoin de trouver un fonctionnement réaliste, qui respecte tes contraintes sans t'effacer systématiquement.", "<b>Et si, cette fois, tu réservais une place dans ton agenda à la personne que tu oublies le plus souvent : toi ?</b>"],
     actions: [
       "<b>Avant de fermer cette page : fais ton prévisionnel.</b> Ouvre ton agenda et bloque une heure, à la même heure, sur les 4 prochaines semaines. Traite-la comme un rendez-vous avec ton meilleur client.",
       "<b>Prépare ta réponse.</b> La prochaine fois qu'on te propose une réunion sur ce créneau, tu dis « je suis pris·e ». C'est vrai.",
       // 16/12 : vidéo d'étirement de Katriya (sans son), à droite sur ordinateur, dessous sur téléphone
-      "<span class=\"avec-video\"><span><b>Demain matin, avant de regarder ton téléphone : 1 min 37 avec moi.</b><br>Pas 15 minutes. Juste le temps de t\'étirer. Fais les mouvements avec moi, en même temps que la vidéo.</span><span class=\"vid\"><video src=\"videos/profil7-etirement.mp4\" poster=\"videos/profil7-etirement.jpg\" autoplay muted loop playsinline preload=\"metadata\" aria-label=\"Katriya fait les étirements du matin\"></video><span class=\"decompte\" aria-hidden=\"true\">1:37</span></span></span>"
+      "<span class=\"avec-video\"><span><b>Demain matin, avant de regarder ton téléphone : 1 min 37 avec moi.</b><br>Pas 15 minutes. Juste le temps de t\'étirer. Fais les mouvements avec moi, en même temps que la vidéo.</span><span class=\"vid\"><video src=\"videos/profil7-etirement.mp4\" poster=\"videos/profil7-etirement.jpg\" autoplay muted loop playsinline preload=\"metadata\" aria-label=\"Katriya fait les étirements du matin\"></video><span class=\"decompte\" aria-hidden=\"true\">1:37</span><button type=\"button\" class=\"btn-plein\">⛶ Agrandir</button></span></span>" // 19/12 : bouton plein écran (Katriya)
     ],
     finalite: "En privé, la séance se cale sur ta vie : tôt le matin, tard le soir, toujours le même jour. Ce rendez-vous ne saute pas, parce que quelqu'un t'attend. Et cet équilibre demeure, bien après la séance : il t'habite. Tu as plus d'énergie au travail, plus de présence avec tes enfants, et la fierté de tenir une promesse faite à toi-même. Si toi aussi tu veux enfin un créneau qui t'appartient, tu es au bon endroit.",
     cle: "Le temps ne se trouve pas. Il s'organise.",
@@ -585,15 +637,10 @@ const P = {
   cocotte: {
     porte: 2, nom: "La cocotte-minute",
     choix: "Un endroit pour me défouler, sortir ce que j'ai dedans.",
-    portrait: [
-      "Ce qui s'accumule en toi, ça sort où aujourd'hui ? Quand ça monte, tu le sens où : la mâchoire, les épaules, le ventre ?",
-      "Peut-être que c'est de la colère. Peut-être que c'est du stress. Ou peut-être juste trop d'énergie : trop de travail, trop d'idées, trop de choses à la fois, et jamais d'endroit pour poser tout ça.",
-      "Et si la vraie peur, c'était que ça finisse par exploser au mauvais endroit, sur la mauvaise personne ?",
-      "Ce que tu ressens est réel. Ta colère, ta pression, ton énergie n'ont rien de mauvais. Elles ont juste besoin d'une direction. Une cocotte-minute, si tu bloques la soupape, elle explose. Si tu l'ouvres, elle siffle… et elle cuit ce qu'il y a dedans.",
-      "Ici, tu n'as pas besoin de dire que ça va. Tu arrives comme tu es. Si tu veux en parler, on en parle. Sinon, on tape."
-    ],
+    portrait: [], // 19/12 : remplacé par le texte de Katriya (portraitHtml)
+    portraitHtml: ["Quand la pression monte, qu'est-ce que tu remarques en premier ? Des tensions dans le corps, des pensées qui s'accélèrent, une agitation, une envie de bouger ou simplement le besoin de couper avec tout ce qui t'entoure ?", "Peut-être du stress, de la colère, de la frustration ou une accumulation de fatigue. Ou peut-être simplement beaucoup trop d'énergie, trop de travail, trop d'idées et trop de choses à gérer en même temps.", "Et si tu avais simplement besoin d'un espace où tu n'as plus à tout contenir, tout gérer ou répondre aux attentes des autres ?", "Ce que tu ressens est légitime, {prenom}. Ce que tu ressens, toutes ces émotions ne font pas de toi quelqu'un de mauvais. L'enjeu n'est pas de tout retenir, ni de tout laisser exploser. C'est d'apprendre à reconnaître ce qui se passe en toi et à trouver comment le canaliser.", "La boxe thaïlandaise peut devenir cet espace : tu mobilises ton corps, tu travailles ta respiration, ta coordination, tes enchaînements. Tu sors de tes automatismes et tu apprends progressivement à mieux gérer ton énergie.", "<b>Ici, tu n'as pas besoin de faire semblant que tout va bien. Tu arrives comme tu es, {prenom}. Si tu veux parler, on prend le temps. Si tu préfères bouger, on met le corps en mouvement. Sans jugement, sans obligation de te justifier.</b>"],
     actions: [
-      "<b>Avant de fermer cette page :</b> 3 rounds d'une minute. Debout, tu frappes dans le vide, des coups droits, le plus fort possible. 30 secondes de repos entre chaque round.",
+      "<b>Avant de fermer cette page :</b> 3 tours, non-stop. Lance le minuteur, il te guide.<br>• 30 secondes de coups de poing droits dans le vide, en alternant, le plus fort possible. Puis 15 secondes de récupération.<br>• 30 secondes de burpees. Puis 15 secondes de récupération.",
       "<b>Juste après : prends un papier et un stylo.</b><br>Pas ton téléphone. Un vrai papier, un vrai stylo. Écris la date, puis une phrase sur ce que tu viens de sortir. Une date : une phrase. Juste une. Écrire à la main, c'est déjà reprendre les choses en main.",
       "<b>Cette semaine :</b> quand ça monte, note sur un papier la date et où tu le sens (la mâchoire, les épaules, le ventre). C'est ton signal pour ouvrir la soupape avant que ça explose."
     ],
@@ -605,11 +652,8 @@ const P = {
   cache: {
     porte: 2, nom: "Celui qui se cache",
     choix: "J'ai peur d'être jugé·e, alors je m'entraîne quand il n'y a personne… ou je n'y vais pas.",
-    portrait: [
-      "Au cours des derniers mois, combien de fois as-tu choisi ton horaire, ta tenue, ta place dans la salle… pour qu'on ne te remarque pas ? Et combien de séances as-tu évitées pour ça ?",
-      "Peut-être que tu penses ne pas avoir le niveau, et que tu as peur d'être le ou la plus nul·le du cours. Peut-être que tu as peur que les anciens jugent les nouveaux. Peut-être que c'est ton corps que tu caches, parce qu'il n'est pas encore comme tu le voudrais.",
-      "Ce que tu ressens est réel. Mais ce dont tu as peur, ça, ce n'est pas réel : à la salle, la plupart des gens pensent à eux, pas à toi. Et tu n'as pas besoin d'être prêt·e pour commencer. On ne va pas chez le coiffeur avec les cheveux déjà coupés."
-    ],
+    portrait: [], // 19/12 : remplacé par le texte de Katriya (portraitHtml)
+    portraitHtml: ["Au cours des derniers mois, combien de fois as-tu choisi ton horaire, ta tenue ou ta place dans la salle pour éviter qu'on te remarque ? Et combien de séances as-tu finalement évitées à cause de cette appréhension ?", "Peut-être que tu penses ne pas avoir le niveau et que tu as peur d'être la personne qui réussit moins bien que les autres.", "Peut-être que tu crains de ne pas comprendre les consignes, de mal réaliser un mouvement ou de te sentir observé·e pendant un exercice.", "Peut-être aussi que tu n'es pas à l'aise avec ton image et que tu redoutes le regard des autres sur ton corps.", "Ce que tu ressens est réel. Mais as-tu la certitude que les autres te jugent autant que tu le crains ?", "À la salle, beaucoup de personnes sont concentrées sur leur propre entraînement, leurs mouvements et leurs objectifs. Et même si quelqu'un te regarde, cela ne signifie pas nécessairement qu'il te juge.", "Tu n'as pas besoin d'avoir le niveau, de maîtriser les mouvements ou de te sentir parfaitement à l'aise pour commencer.", "<b>On ne va pas chez le coiffeur avec les cheveux déjà coupés.</b>", "C'est justement en pratiquant que tu apprends, que tu progresses et que tu prends progressivement confiance.", "Et surtout, {prenom}, tu as le droit de débuter, de faire des erreurs, de poser des questions et d'apprendre à ton rythme."],
     actions: [
       // 16/12 : texte de Katriya (2 colonnes, 3 situations) + dessin de la feuille (OUTILS.cache)
       "<b>Avant de fermer cette page : prends une feuille, fais 2 colonnes.</b><br>À gauche, tu écris « Ce que j'ai peur qu'on pense ».<br>À droite, tu écris « Ce que je désire, moi ».<br>Et tu fais ça pour 3 situations.<span class=\"escalier\"><b>Situation 1 : Le regard des autres.</b> À la salle, prise de parole.<br>À gauche, 3 peurs : « On va me regarder. On va se moquer. On va voir que je ne sais pas faire. »<br>À droite, 3 désirs : « Je veux être tranquille. Je veux qu'on me laisse faire. Je veux me sentir à ma place. »</span><span class=\"escalier\"><b>Situation 2 : Le regard de tes proches.</b> Amis, famille.<br>À gauche, 3 peurs : « Ils vont me dire que je perds mon temps. Ils vont me dire que c'est pas pour moi. Ils vont se moquer, gentiment, mais ça va me faire mal. »<br>À droite, 3 désirs : « Je veux faire ça pour moi, même s'ils ne comprennent pas. Je veux garder mon cap, même s'ils ne sont pas d'accord. Je veux me sentir libre, même s'ils ne m'encouragent pas. »</span><span class=\"escalier\"><b>Situation 3 : Ton propre regard.</b> Toi, face à toi.<br>À gauche, 3 peurs : « Je me trouve nul·le. Je me trouve trop gros·se, trop vieux·vieille, pas capable. Je me dis que je ne vais jamais y arriver. »<br>À droite, 3 désirs : « Je veux me regarder avec douceur. Je veux me dire c'est bien, tu as essayé. Je veux être fier·e de moi, même si c'est pas parfait. »</span>Voilà. Pour chaque situation, 3 peurs à gauche, 3 désirs à droite. C'est tout. Tu n'as pas besoin d'écrire un roman. 3 peurs, 3 désirs. Pour 3 situations. C'est guidé. Tu sais quoi faire.",
@@ -624,17 +668,13 @@ const P = {
   coeur: {
     porte: 3, nom: "Le cœur cassé",
     choix: "Une rupture, un divorce.",
-    portrait: [
-      "Une rupture, ça fait mal. Tu as donné des années, du temps, de l'énergie, de l'amour. Et aujourd'hui, tu as l'impression qu'on t'a enlevé un bout de toi. Tu as perdu tes repères. Parfois, tu ne sais même plus ce que tu aimes.",
-      "C'est humain, et tu as le droit de le vivre.",
-      "Dans un couple, on est trois : toi, l'autre, et le couple. À force de donner, tu t'es peut-être oublié·e. Pourtant, ce qui s'est effondré, c'est le couple. Pas toi.",
-      "Je sais, aujourd'hui, ça paraît impossible. Mais le but, ce n'est pas de retrouver quelqu'un. C'est de te retrouver, toi."
-    ],
+    portrait: [], // 19/12 : remplacé par le texte de Katriya (portraitHtml)
+    portraitHtml: ["Une séparation peut bouleverser bien plus qu'une relation. C'est parfois une vie à réorganiser, des habitudes à reconstruire, des projets à revoir. Tu peux avoir l'impression de ne plus vraiment savoir où tu en es, ni même ce qui te fait du bien aujourd'hui.", "C'est humain. Et tu as le droit de prendre le temps de vivre ce changement.", "Dans un couple, il y a trois personnes : toi, {prenom}, l'autre et le couple. À force de construire à deux, tu as peut-être mis certaines de tes envies, de tes projets ou de tes besoins de côté.", "Mais ce qui s'est terminé, c'est une relation. Pas ta valeur. Pas ton identité. Et certainement pas ta capacité à construire une nouvelle étape de ta vie.", "Tu n'as pas besoin de retrouver quelqu'un immédiatement. Tu peux commencer par te retrouver, toi. Redécouvrir ce que tu aimes, ce qui te fait du bien et ce que tu as envie de faire pour la suite.", "{offre}Et si tu n'as pas envie de parler de ce que tu traverses pendant une séance, tu n'y es pas obligé·e. Tu peux arriver comme tu es. Certains jours, tu auras envie d'échanger. D'autres, tu préféreras simplement bouger, apprendre et te concentrer sur l'instant présent.", "{offre}La boxe thaïlandaise peut devenir un nouveau point d'ancrage dans ton quotidien. Tu apprends des mouvements, tu travailles ta coordination, tu développes tes capacités et tu te fixes des objectifs concrets.", "{offre}Petit à petit, tu accumules des expériences qui te rappellent quelque chose d'essentiel : tu es encore capable d'apprendre, de progresser, de prendre des décisions et de construire des choses pour toi.", "{offre}Pendant 16 semaines, tu t'accordes un rendez-vous régulier avec toi-même. Pas pour effacer ton passé, ni pour faire comme si rien ne s'était passé.", "{offre}Mais pour recommencer à avancer, retrouver confiance en tes capacités et redonner une place à la personne que tu es, indépendamment de cette relation.", "<b>Cette fois, {prenom}, le prochain chapitre de ta vie peut aussi être construit autour de toi.</b>"],
     actions: [
       // 16/12 : circuit en escalier (texte de Katriya), à la place de « pousse fort dans le sol 10 secondes »
       "<b>Quand ça tourne en boucle, ou que tu as envie d'écrire à ton ex : pose ton téléphone dans une autre pièce, et fais le circuit en escalier.</b> Pour occuper ton esprit. Pas une balade. Un circuit. Tu montes, puis tu descends. À ton rythme." + "<span class=\"escalier\"><b>Tu montes :</b><br>1 pompe, 1 squat, 10 secondes de gainage.<br>2 pompes, 2 squats, 20 secondes de gainage.<br>3 pompes, 3 squats, 30 secondes de gainage.<br>4 pompes, 4 squats, 40 secondes de gainage.<br>5 pompes, 5 squats, 50 secondes de gainage.</span>" + "<span class=\"escalier\"><b>Tu restes à 5, une fois :</b><br>5 pompes, 5 squats, 50 secondes de gainage.</span>" + "<span class=\"escalier\"><b>Tu descends :</b><br>4 pompes, 4 squats, 40 secondes de gainage.<br>3 pompes, 3 squats, 30 secondes de gainage.<br>2 pompes, 2 squats, 20 secondes de gainage.<br>1 pompe, 1 squat, 10 secondes de gainage.</span>" + "Voilà. Pendant tout ce temps, ton cerveau a été occupé à compter. Il n'a pas ruminé. Il a compté. « 1, 2, 3, 4, 5… 5, 4, 3, 2, 1. » C'est ça, la diversion." + "<span class=\"escalier-fin\">Si tu es trop fatigué·e, tu t'arrêtes à 3, et tu redescends. C'est à ton rythme. C'est pas une performance.</span>",
       // 16/12 : à faire MAINTENANT (demande de Katriya), avec une feuille d'exemple (OUTILS.coeur)
-      "<b>Avant de fermer cette page : prends une feuille et un stylo.</b><br>Pas ton téléphone. Écris la date, puis 3 choses que tu aimes faire, toi. Pas ce que l'autre aimait. Ce que toi, tu aimes.<br>Si rien ne vient, aide-toi de ces débuts de phrase :<br>• J'aime faire… (une activité : dessiner, cuisiner, danser)<br>• J'avais oublié que j'aimais… (une habitude : un café en terrasse, lire le soir)<br>• J'aime écouter… (une musique, un artiste)<br>• J'aime aller… (en forêt, au bord de la mer, au marché)",
+      "<b>Avant de fermer cette page : prends une feuille et un stylo.</b><br>Pas ton téléphone.{feuille}Écris la date, puis 3 choses que tu aimes faire, toi. Pas ce que l'autre aimait. Ce que toi, tu aimes.<br>Si rien ne vient, aide-toi de ces débuts de phrase :<br>• J'aime faire… (une activité : dessiner, cuisiner, danser)<br>• J'avais oublié que j'aimais… (une habitude : un café en terrasse, lire le soir)<br>• J'aime écouter… (une musique, un artiste)<br>• J'aime aller… (en forêt, au bord de la mer, au marché)",
       "<b>Fais-toi une promesse : cette semaine, un moment rien que pour toi.</b><br>Même 15 minutes de marche. Choisis le jour et l'heure, maintenant, et mets-le dans ton agenda. Une promesse à toi-même, ça se tient comme une promesse à quelqu'un d'autre."
     ],
     finalite: "Pendant une séance, tu penses à ta respiration, à ton mouvement. Pas au passé : au présent. Après, les souvenirs reviendront, et c'est normal. Mais séance après séance, tu reconstruis tes repères. Et ces repères demeurent, bien après la séance : ils t'habitent. Tu retrouves le goût des choses, tu sais de nouveau ce que tu aimes, tu te sens une personne entière, même seul·e.",
@@ -647,27 +687,48 @@ const P = {
     portrait: [
       "Perdre son travail, ou craquer à force de tout lui donner, ça fait mal. Tu y as mis des années, de l'énergie, une partie de toi. Et aujourd'hui, tu ne sais plus très bien qui tu es sans ton titre, ton rythme, tes collègues.",
       "C'est humain, et tu as le droit de le vivre.",
-      "Mais ton travail n'est pas ta personnalité. Tes tâches au travail ne définissent pas qui tu es. En dehors de ton monde professionnel, tu es quelqu'un d'autre. Tu es quelqu'un, tout court. Tu n'as pas besoin de ton travail pour être quelqu'un.",
+      "Mais ton travail n'est pas ta personnalité{prenom}. Tes tâches au travail ne définissent pas qui tu es. En dehors de ton monde professionnel, tu es quelqu'un d'autre. Tu es quelqu'un, tout court. Tu n'as pas besoin de ton travail pour être quelqu'un.",
       "Le prochain poste viendra. Pour l'instant, le but, c'est de te retrouver, toi."
     ],
     apresBloc: "Si tu sors d'un burn-out, parles-en aussi à ton médecin. On adaptera la séance à ton énergie.",
-    actions: [ // texte de Katriya, 17/12
-      "<b>Avant de fermer cette page : 3 respirations, si c'est ok pour toi.</b><br>Une main sur le ventre, inspire sur 4 temps, expire sur 6. Trois fois. Yeux ouverts si tu préfères. Si te concentrer sur ta respiration te stresse, arrête : sens juste tes pieds bien au sol, 10 secondes. C'est pareil, ça t'ancre.",
-      "<b>Cette semaine : 1 chose, pas 3, qui n'a rien à voir avec ton travail.</b><br>Sur un papier, écris 1 chose que tu as déjà faite dans ta vie, même mal, même il y a longtemps, et qui n'a rien à voir avec ton travail. Faire un gâteau raté. Réparer un vélo. Chanter faux sous la douche. Une seule. Si rien ne vient, écris : « Aujourd'hui, rien ne vient, et c'est normal, je suis fatigué·e. » Ça compte aussi.",
-      "<b>Chaque jour : un petit repère, pas une obligation.</b><br>Choisis un repère tout petit, à peu près à la même heure, pas à la minute près. Ouvrir les volets et rester 1 minute à la lumière. Te faire un thé et le boire assis·e, sans téléphone. 10 squats doux dans ta cuisine en comptant. Si tu le rates un jour, c'est pas grave. Tu reprends le lendemain. Le repère, il est là pour te tenir, pas pour te juger."
+    actions: [ // texte de Katriya, 17/12, réordonné et allégé le 21/12 (respirer, repère, trace)
+      "<b>Avant de fermer cette page : respire avec moi.</b><br>Appuie sur play. 3 inspirations, 3 expirations, c'est tout. Si te concentrer sur ta respiration te stresse, arrête : sens juste tes pieds bien au sol, 10 secondes. C'est pareil, ça t'ancre.",
+      "<b>Chaque jour : un petit repère, pas une obligation.</b><br>Choisis un repère tout petit, à peu près à la même heure, pas à la minute près. Ouvrir les volets et rester 1 minute à la lumière. Te faire un thé et le boire assis·e, sans téléphone. Et si tu en as envie, 10 squats doux dans ta cuisine, en comptant. Si tu le rates un jour, c'est pas grave. Tu reprends le lendemain. Le repère, il est là pour te tenir, pas pour te juger.",
+      "<b>Cette semaine : une petite trace, en dehors du travail.</b><br>Prends un papier. Écris un mot qui n'a rien à voir avec ton travail. Ou fais un gribouillage. Ou rien du tout. Si rien ne vient, écris : « Aujourd'hui, rien ne vient, et c'est normal, je suis fatigué·e. » Ça compte aussi."
     ],
+    // 21/12 : fin de page pour les personnes LOIN (texte de Katriya, mot pour mot)
+    finLoin: [
+      "Le premier échange, on fait ce dont tu as besoin : tu poses ce qui s'est passé, sans te forcer à faire du sport en ligne avec moi.",
+      "Je ne suis ni psy, ni médecin, ni un proche. Je parle comme toi, sans grands mots. À distance, tu n'es pas observé·e : tu n'as pas besoin de faire semblant d'aller bien, ni de protéger qui que ce soit. Si tu es déjà suivi·e par un·e psy, c'est parfait : lui ou elle s'occupe de la tête, moi du cadre et du mouvement.",
+      "Tu n'as pas à faire ton premier pas seul·e."
+    ],
+    echangeLoin: [
+      "Tu me racontes ce que tu traverses, fatigue pro, licenciement, rupture conventionnelle, et ce que tu aimerais voir changer. Je t'explique comment je travaille et on regarde ensemble si mon accompagnement en ligne peut correspondre à tes besoins.",
+      "Pas de pression, pas d'engagement, pas de séance imposée. Juste un premier échange."
+    ],
+    apresActions: "Si cette fatigue dure, ou si elle t'écrase, parles-en à ton médecin généraliste ou à la médecine du travail. Tu n'as pas à porter ça seul·e.",
     finalite: "En boxe thaï, personne ne te demande ton CV. Chaque séance te rappelle ce que ton corps et ta tête savent encore faire : tenir ta garde, donner des coups de poing, encaisser, apprendre des techniques, progresser. Tu retrouves un cadre, un rythme, des petites victoires à toi. Et cette confiance demeure, bien après la séance : elle t'habite. Tu abordes un entretien la tête lucide, sans fléchir. Tu dis honnêtement ce que tu veux, et tu poses tes limites. Tu oses une reconversion, tu oses mettre les points sur les i. Tu n'es plus soumis·e : tu es qui tu es, sans te mettre au placard.",
     competence: "Tu sais dire ce que tu veux, et poser tes limites.",
     plusJamais: "Te mettre au placard."
   },
   perte: {
+    // 21/12 : fin de page pour les personnes LOIN (texte de Katriya pour le travail, adapté à la perte, validé)
+    finLoin: [
+      "Le premier échange, on fait ce dont tu as besoin : tu poses ce qui s'est passé, sans te forcer à faire du sport en ligne avec moi.",
+      "Je ne suis ni psy, ni médecin, ni un proche. Je parle comme toi, sans grands mots. À distance, tu n'es pas observé·e : tu n'as pas besoin de faire semblant d'aller bien, ni de protéger qui que ce soit. Si tu es déjà suivi·e par un·e psy, c'est parfait : lui ou elle s'occupe de la tête, moi du cadre et du mouvement.",
+      "Tu n'as pas à faire ton premier pas seul·e."
+    ],
+    echangeLoin: [
+      "Tu me racontes ce que tu traverses : la perte, le manque, ce qui a changé depuis… et ce que tu aimerais voir changer. Je t'explique comment je travaille et on regarde ensemble si mon accompagnement en ligne peut correspondre à tes besoins.",
+      "Pas de pression, pas d'engagement, pas de séance imposée. Juste un premier échange."
+    ],
     porte: 3, nom: "La perte",
     choix: "La perte de quelqu'un (une personne, un animal).",
     portrait: [
       "Perdre quelqu'un, ça prend toute la place. Dans ta tête, dans tes journées. Manger, dormir, faire des choses pour toi : tout devient lourd. Et parfois, tu as l'impression que la douleur ne partira jamais.",
       "C'est humain, et tu as le droit de le vivre.",
       "Le deuil prendra le temps qu'il prendra. Personne ne peut te presser. Mais en attendant, tu as le droit de continuer à vivre, même si pour l'instant, tu as l'impression de survivre.",
-      "Aller mieux, ce n'est pas oublier. C'est apprendre à rester debout avec."
+      "Aller mieux, ce n'est pas oublier. C'est apprendre à rester debout, avec ce manque."
     ],
     actions: [
       // texte de Katriya, 17/12
@@ -675,7 +736,7 @@ const P = {
       "<b>Te créer un petit cocon, sans te couper du monde.</b><br>Une boisson chaude, chocolat chaud, infusion, ce que tu aimes. Une couette agréable, un doudou si tu en as un, du temps avec ton animal si tu en as un, une série qui ne demande pas de réfléchir. Te faire à manger un truc simple, si tu peux. Sortir marcher seulement si tu le sens : parfois ça fait du bien, parfois ça fait ruminer et pleurer. Les deux sont normaux, tu peux rentrer quand tu veux.",
       "<b>Ne pas rester seul·e avec ça.</b><br><span class=\"voix-guide\"><span class=\"voix-titre\">🔈 Un message de ma part :</span><audio controls preload=\"none\" src=\"audios/profil12-presence.mp3\"></audio></span>Si tu veux être entouré·e par des personnes qui comprennent ce que tu traverses, tu peux chercher une association près de chez toi dans l'annuaire d'Empreintes : <a href=\"https://www.empreintes-asso.com\" target=\"_blank\" rel=\"noopener\">empreintes-asso.com</a><br>Et si te déplacer, c'est trop pour le moment, JALMALV propose aussi des <a href=\"https://www.jalmalv-federation.fr\" target=\"_blank\" rel=\"noopener\">groupes de parole en visio</a> pour les personnes en deuil, en petit groupe, sans pression.<br><small class=\"petit-info\">Pour t'inscrire : <a href=\"mailto:groupevisiodeuil@gmail.com\">groupevisiodeuil@gmail.com</a> ou <a href=\"tel:+33610175305\">06 10 17 53 05</a></small>Tu n'as rien à prouver là-bas. Juste le droit d'être comme tu es ce jour-là."
     ],
-    finalite: "Pendant une heure, tu bouges, tu respires, tu sens que tu es vivant·e. Pas pour effacer : pour tenir. Et cette force demeure, bien après la séance : elle t'habite. Tu retrouves un peu d'énergie pour tes proches, et tu t'autorises des moments plus légers, sans culpabilité.",
+    finalite: "Pendant une heure, tu bouges, tu respires, tu sens que tu es vivant·e. Le but n'étant pas que tu t'effaces, c'est pour que tu te maintiennes, debout. Et cette force demeure, bien après la séance : elle t'habite. Tu retrouves un peu d'énergie pour tes proches, et tu t'autorises des moments plus légers, sans culpabilité.",
     competence: "Tu sais accueillir une vague d'émotion sans qu'elle t'emporte.",
     plusJamais: "Porter ça seul·e."
   },
@@ -701,6 +762,9 @@ const P = {
 };
 // 18/12 : profil 14, porte 4 « Tout va bien. Je veux juste prendre soin de moi. » Aucune douleur inventée.
 P.decide = {"porte": 4, "nom": "Celui qui a déjà décidé", "choix": "Tout va bien. Je veux juste prendre soin de moi.", "portrait": ["Ta vie fonctionne. Ton travail, ta famille, ton organisation : tu tiens tout ça, et plutôt bien. Et tu sais, au fond de toi, que le sport t'aide. Tu le sais.", "Tu as peut-être déjà ton petit footing, un peu de renforcement à côté. Peut-être que tu as connu un club où tu faisais des mouvements sans comprendre pourquoi. Ce que tu veux maintenant, ce n'est pas un truc en plus quand il reste du temps. C'est une vraie place pour le sport dans ta semaine.", "Je ne vais pas créer ton déclic : tu l'as déjà. Mon rôle, c'est le cadre, l'expertise et les ajustements. Des séances qui ont du sens, des mouvements que tu comprends, un rythme qui est le tien. Et au fil du temps, des repères et des astuces pour que tu deviennes de plus en plus autonome."], "actions": ["<b>Est-ce que tu as 1 heure dans ta semaine à bloquer ?</b>", "<b>Ce soir, sur une feuille : ton objectif dans 4 mois.</b><br>Avec un vrai stylo. Écris la date en haut, puis une seule phrase : ce que tu veux être capable de faire dans 4 mois. Pas « être en forme ». Quelque chose de précis, que tu pourras vérifier.", "<b>À ta prochaine séance, demande-toi : « Ça sert à quoi ? »</b><br>Pour chaque exercice que tu fais. Si tu ne sais pas répondre, c'est exactement ce qu'on travaillera ensemble : des mouvements que tu comprends."], "finalite": "En boxe thaï, chaque mouvement a une raison : les appuis, le souffle, la coordination, la garde. Tu ne fais plus des exercices pour faire des exercices : tu sais ce que chacun vient nourrir. Séance après séance, tu progresses à ton rythme, dans un cadre qui s'adapte à ta vie, et pas l'inverse. Et ce que tu apprends demeure, bien après la séance : tu deviens de plus en plus autonome. Si toi aussi tu veux faire une vraie place au sport dans ta vie, tu es au bon endroit.", "cle": "Tu n'as pas besoin d'attendre que quelque chose n'aille plus pour décider de prendre soin de toi.", "competence": "Tu sais ce que chaque exercice vient nourrir, et tu sais t'entraîner seul·e.", "plusJamais": "Faire des mouvements sans comprendre pourquoi."};
+
+// 21/12 : Celui qui a déjà décidé : portrait réécrit par Katriya (mot pour mot), pour tout le monde, près et loin
+P.decide.portraitLoinHtml = ["<span class=\"citation\" style=\"display:block;margin-top:8px\">Tu n'as pas besoin d'un déclic. Tu as déjà envie d'avancer.</span>", "Dans ta vie, beaucoup de choses sont déjà en place. Tu travailles, tu as tes habitudes, tes projets, tes activités.", "Tu pratiques peut-être déjà du sport. Un footing, du renforcement, de la boxe de temps en temps… Tu n'attends pas qu'on te convainque de bouger.", "Mais tu sens qu'il te manque quelque chose.", "Pas forcément plus de séances. Plutôt un cadre, une direction, quelqu'un qui sait où t'emmener et qui puisse t'aider à comprendre ce que tu fais.", "Parce que faire du sport et construire une véritable progression, ce n'est pas tout à fait la même chose.", "<b>C'est là que j'interviens.</b>", "Mon travail, ce n'est pas de te donner une liste d'exercices et de te souhaiter bon courage.", "C'est de construire avec toi un accompagnement qui a du sens : des mouvements que tu comprends, une progression adaptée à tes capacités, un rythme compatible avec ton quotidien.", "Tu me partages ton travail, tes ressentis, tes difficultés. J'observe, je corrige, je t'explique et on ajuste.", "Et progressivement, tu ne fais plus simplement les exercices parce que je te les ai donnés. Tu comprends ce que tu fais, ce dont tu as besoin et comment continuer à avancer par toi-même."];
 const PORTE_PROFILS = { 1: ["cerveau","attend","passe","elan"], 2: ["lasse","coach","agenda","cocotte","cache"], 3: ["coeur","travail","perte","general"], 4: ["decide"] };
 
 const VECU = {
@@ -740,16 +804,26 @@ function carteHistoire(p) {
   return `<div class="carte histoire"><p class="petit" style="margin-bottom:6px">Mon histoire</p>${voix}${ps.map((x, n) => `<p>${n === 0 ? "« " : ""}${esc(x)}${n === ps.length - 1 ? " »" : ""}</p>`).join("")}<p class="signature">Katriya Gautier</p></div>`;
 }
 
+const FORCE_CONSEIL = { coeur: 1 }; // 19/12 : le conseil gardé pour « plus la force », par profil
+const UNE_CHOSE_DOUCE = "Aujourd'hui, si tu peux, une seule chose : envoie un message à quelqu'un en qui tu as confiance. Juste « je ne vais pas très bien ». Tu n'as pas à en dire plus.";
 const BLOC_P3 = [
   "Peut-être que tu as peur de craquer pendant une séance. De laisser sortir la colère ou les larmes devant quelqu'un que tu ne connais pas. C'est normal, et ici, tu en as le droit. Je ne suis pas là pour juger.",
   "On ne cache pas une émotion, on la traverse. Pleurer autant de fois qu'il le faut, c'est OK. Et quand ta tête tourne en rond, ton corps peut t'aider à en sortir, au moins pour une heure.",
   "Bouger, quand tout est lourd, ça sert à deux choses. D'abord, ne pas rester seul·e avec ça. Ensuite, te concentrer sur ta force plutôt que sur ta douleur. Pour te rappeler que tu es capable, et que tu as encore des ressources."
 ];
+// 21/12 : porte 3, personnes loin : texte de Katriya à la place de « peur de craquer » et « On ne cache pas une émotion » (le 1er en gras)
+const BLOC_P3_LOIN = [
+  "Peut-être que certains jours, tu auras besoin de faire une pause. D'autres jours, tu auras simplement envie de te défouler, de te concentrer sur tes mouvements et de penser à autre chose. Tu n'as pas besoin de faire semblant que tout va bien. Ici, tu peux avancer à ton rythme, sans jugement.",
+  "On ne te demande pas de mettre tes émotions de côté pour faire du sport. Tu peux avoir des jours avec et des jours sans. Et parfois, simplement prendre le temps de bouger, de retrouver des sensations et de te concentrer sur ton corps peut déjà faire du bien.",
+  BLOC_P3[2]
+];
 const PORTE_OUVERTE = [
   "La première séance, on fait ce dont tu as besoin. Bouger. Parler. Ou juste être là, sans rien dire.",
   "Je ne suis ni psy, ni médecin, ni un proche. Je parle comme toi, sans grands mots. Ici, tu n'es pas observé·e : on fait les choses côte à côte. Tu n'as pas besoin de faire semblant d'aller bien, ni de protéger qui que ce soit. Parfois, c'est plus facile de poser sa fatigue devant quelqu'un comme ça."
 ];
-const NOTE_POSITIVE = "C'est OK de prendre ton temps. Mais ne doute jamais de toi : tu as les ressources pour t'en sortir. Tu vas y arriver.";
+const NOTE_POSITIVE = "C'est OK de prendre ton temps. Ne doute jamais de toi, tu as les ressources pour t'en sortir. Tu vas y arriver.";
+// 19/12 (retour de test) : le prénom rend le message plus personnel
+const notePositive = () => (S.prenom || "").trim() ? NOTE_POSITIVE.replace("Ne doute jamais", S.prenom.trim() + ", ne doute jamais") : NOTE_POSITIVE;
 
 
 /* =========================================================
@@ -773,7 +847,7 @@ const SCREENS = [
     opts: () => [
       { v: 1, html: "<span class='porte'>« Je sais que je devrais… mais. »<small>Je sais ce qui me ferait du bien. Et pourtant, je ne le fais pas.</small></span>" },
       { v: 2, html: "<span class='porte'>« J'ai envie de bouger autrement. »<small>Ce que je fais (ou faisais) ne me suffit plus.</small></span>" },
-      { v: 3, html: "<span class='porte'>« Je vis (ou je sors d')une période difficile. »<small>Une rupture, mon travail, une perte…</small></span>" },
+      { v: 3, html: "<span class='porte'>« Je vis une période difficile, ou j'en sors. »<small>Une rupture, mon travail, une perte…</small></span>" },
       { v: 4, html: "<span class='porte'>« Tout va bien. Je veux juste prendre soin de moi. »<small>Ma vie fonctionne. Je veux faire une vraie place au sport, avec un coach qui s'adapte à moi.</small></span>" } // 18/12 : porte 4, profil 14
     ] },
   { id: "profil", num: 2, type: "single", show: () => { if (S.porte === 4) { S.profil = "decide"; S.second = ""; return false; } return true; },
@@ -799,6 +873,7 @@ const SCREENS = [
       {v:"vie",label:"La vie a pris le dessus : travail, famille, déménagement…"},
       {v:"hauteur",label:"J'ai eu peur de ne pas être à la hauteur"},
       {v:"doute",label:"J'ai douté que ça marche pour moi"},
+      ...((S.essaye || []).includes("coach") ? [{v:"pasmoi",label:"Le coach ou le cours collectif ne me correspondait pas"}] : []),
       {v:"argent",label:"J'ai eu du mal à dépenser pour moi"},
       {v:"jamais",label:"Rien, je n'ai jamais vraiment commencé",seul:true}].filter(o => !(rienEssaye() && o.v === "jamais") || ((S.arrete = (S.arrete || []).filter(x => x !== "jamais")), false)) },
   { id: "santeType", num: 6, type: "multi", show: santeCoche, q: "C'était plutôt…", aide: "Tu réponds seulement si tu le souhaites. Plusieurs réponses possibles.", facultatif: true,
@@ -1169,10 +1244,11 @@ const PHRASE_EMAIL = {
   cache: "Tu as le droit de prendre ta place. Même en bougeant.",
   coeur: "Ce qui s'est effondré, c'est le couple. Pas toi.",
   travail: "Ton travail n'est pas ta personnalité. Tu es quelqu'un, tout court.",
-  perte: "Aller mieux, ce n'est pas oublier. C'est apprendre à rester debout avec.",
+  perte: "Aller mieux, ce n'est pas oublier. C'est apprendre à rester debout, avec ce manque.",
   general: "Ce que tu traverses est lourd, et c'est humain. Tu as le droit de le vivre."
 };
 function envoyer(evt) {
+  if (S.revu) return; // page rouverte depuis l'email : on n'envoie rien (pas d'email dans le lien)
   const lab = (id, v) => { const sc = SCREENS.find(s => s.id === id); const o = sc && val(sc.opts).find(o => o.v === v); return o ? (o.label || "") : (v ?? ""); };
   const labs = (id) => (S[id] || []).map(v => lab(id, v)).join(" ; ");
   const d = {
@@ -1186,6 +1262,7 @@ function envoyer(evt) {
     objectif_16_semaines: S.objectif || "", pourquoi_maintenant: S.pourquoi || "",
     pres_de_nantes: S.nantes ? lab("nantes", S.nantes) : ""
   };
+  d.lien_resultat = lienResultat(); // 21/12 : bouton « Revoir mon résultat » dans l'email 1
   d.ville = S.ville || ""; // 16/12 : demandée aussi dans le questionnaire quand la personne est à 30 min de Vertou
   if (evt === "visio") { d.nom = S.nom || ""; d.telephone = S.tel || ""; }
   if (S.consentSante) {
@@ -1202,7 +1279,7 @@ function envoyer(evt) {
   // Date et heure de Paris du questionnaire, en 1re ligne de la fiche Systeme.io (16/12)
   const ici = new Date(), fr = o => ici.toLocaleString("fr-FR", Object.assign({ timeZone: "Europe/Paris" }, o));
   d.date_paris = fr({ day: "2-digit", month: "2-digit", year: "numeric" }) + " à " + fr({ hour: "2-digit", minute: "2-digit" }).replace(":", "h");
-  const L = [["Rempli le", d.date_paris], ["Profil", d.profil_principal + (d.profil_secondaire ? " (+ " + d.profil_secondaire + ")" : "")], ["Où en est la personne", d.flamme], ["Depuis combien de temps", d.duree], ["Déjà essayé", d.deja_essaye], ["Ce qui l'a arrêté·e", d.ce_qui_a_arrete], ["Gants", d.gants], ["Engagement", d.engagement], ["Objectif à 16 semaines", d.objectif_16_semaines], ["Pourquoi maintenant", d.pourquoi_maintenant], ["À moins de 30 min de Vertou", d.pres_de_nantes], ["Ville", d.ville], ["Santé", d.sante], ["Santé physique", d.sante_physique], ["Santé mentale", d.sante_mentale], ["Précisions santé", d.precisions_sante], ["Besoins de confort", d.besoins_confort], ["Précisions confort", d.confort_precisions], ["Ville", d.ville]];
+  const L = [["Rempli le", d.date_paris], ...(S.fait || []).map(x => ["Conseil fait (" + x.quoi + ")", x.quand]), ["Profil", d.profil_principal + (d.profil_secondaire ? " (+ " + d.profil_secondaire + ")" : "")], ["Où en est la personne", d.flamme], ["Depuis combien de temps", d.duree], ["Déjà essayé", d.deja_essaye], ["Ce qui l'a arrêté·e", d.ce_qui_a_arrete], ["Gants", d.gants], ["Engagement", d.engagement], ["Objectif à 16 semaines", d.objectif_16_semaines], ["Pourquoi maintenant", d.pourquoi_maintenant], ["À moins de 30 min de Vertou", d.pres_de_nantes], ["Ville", d.ville], ["Santé", d.sante], ["Santé physique", d.sante_physique], ["Santé mentale", d.sante_mentale], ["Précisions santé", d.precisions_sante], ["Besoins de confort", d.besoins_confort], ["Précisions confort", d.confort_precisions], ["Ville", d.ville]];
   d.fiche = L.filter(([, v]) => v).map(([k, v]) => k + " : " + v).join("\n");
   // Systeme.io refuse tout champ de plus de 255 caractères (et alors rien n'est enregistré) :
   // la fiche est découpée ligne par ligne en 4 champs au maximum, et chaque valeur est plafonnée.
@@ -1214,7 +1291,7 @@ function envoyer(evt) {
   });
   const ficheSlugs = ["fiche_questionnaire", "fiche_2", "fiche_3", "fiche_4"];
   // Corps prêts à l'emploi pour l'API Systeme.io (Make les transmet tels quels : pas d'échappement à gérer)
-  const F = [["first_name", d.prenom], ["surname", d.nom], ["phone_number", d.telephone], ["city", d.ville], ["profil", d.profil_principal], ["phrase_email", d.phrase_email],
+  const F = [["first_name", d.prenom], ["surname", d.nom], ["phone_number", d.telephone], ["city", d.ville], ["profil", d.profil_principal], ["phrase_email", d.phrase_email], ...(CFG.champLienResultat ? [["lien_resultat", d.lien_resultat]] : []),
              ...ficheSlugs.map((s, i) => [s, i < 3 ? morceaux[i] : morceaux.slice(3).join("\n")])]
     .filter(([, v]) => v).map(([slug, value]) => ({ slug, value: cap(String(value)) }));
   d.sio_create = JSON.stringify({ email: d.email, locale: "fr", fields: F });
@@ -1250,26 +1327,47 @@ document.addEventListener("timeupdate", e => {
 }, true);
 // 16/12 : outils sous les conseils à faire MAINTENANT (minuteur, rounds, coches, agenda). Clé = profil, puis n° du conseil (0 = conseil 1).
 const OUTILS = {
-  cerveau: { 0: { minuteur: 360, coches: 4, mot: "Tour" }, 1: { souffle: { inspire: 4, expire: 6, n: 5 } } }, // 17/12 : respiration guidée + coche
-  attend:  { 0: { coches: 5, mot: "Tour" }, 1: { ecrit: true } },
-  passe:   { 0: { minuteur: 600, agenda: { titre: "10 min pour moi", min: 10, heure: 20, details: "10 minutes rien que pour toi. Téléphone dans une autre pièce. Bouger, marcher, respirer. Pas ranger." } } },
-  elan:    { 1: { coches: 7, mot: "Jour", garde: "fb-elan-jours" } },
-  lasse:   { 0: { minuteur: 20, coches: 4, mot: "Tour" }, 2: { ecrit: true } },
+  cerveau: { 0: { videos: [["mountain-climber", "1. 20 mountain climbers", "Mountain climber : les mains sous les épaules, le buste stable. Un genou vers la poitrine, puis l'autre, vite."], ["coups-de-poing", "2. 20 coups de poing"], ["squats", "3. 20 squats"]], coches: 4, mot: "Tour" }, 1: { souffle: { inspire: 4, expire: 6, n: 5 } } }, // 17/12 : respiration guidée + coche
+  attend:  { 0: { videos: [["montees-genoux-v2", "20 secondes de montées de genoux"], ["coups-de-poing", "20 secondes de coups de poing"], ["pompes-foret", "20 secondes de pompes (sur les genoux si besoin)"]], circuit: { tours: 2, etapes: [["Montées de genoux !", 20, "effort"], ["Récupère.", 15, "repos"], ["Coups de poing !", 20, "effort"], ["Récupère.", 15, "repos"], ["Pompes !", 20, "effort"], ["Récupère.", 10, "repos"]], bonus: { repos: 30, question: "Je te challenge un peu : tu te sens de faire le 3ᵉ tour ?", oui: "Oui, c'est parti 🔥", non: "Je m'arrête là" } }, fait: "le circuit genoux + coups de poing + pompes", faitChoix: ["J'ai réussi à faire 1 tour", "J'ai réussi à faire 2 tours", "J'ai réussi à faire 3 tours"] }, 1: { ecrit: true } },
+  passe:   { 0: { agenda: { titre: "10 min pour moi", min: 10, heure: 20, details: "10 minutes rien que pour toi. Téléphone dans une autre pièce. Bouger, marcher, respirer. Pas ranger." } } },
+  elan:    { 1: { videos: [["pompes-foret", "1 pompe, c'est tout"]], agenda: { titre: "Rappel du jour : fais ta pompe 💪", min: 5, heure: 19, jours: 30, details: "1 pompe. C'est tout. Sur les genoux si besoin, ça compte aussi. Si tu en as envie, fais-en plus. Si tu ne la fais pas aujourd'hui, c'est pas grave : tu ne sautes juste pas 2 jours de suite." } } }, // 19/12 : rappel quotidien à la place des cases (la personne ne revient pas sur la page)
+  lasse:   { 0: { videos: [["gainage-planche", "20 secondes de gainage"], ["coups-de-poing", "20 secondes de coups de poing droits"]], circuit: { tours: 4, etapes: [["Gainage !", 20, "effort"], ["Récupère.", 10, "repos"], ["Coups de poing !", 20, "effort"], ["Récupère.", 10, "repos"]] }, fait: "le circuit gainage + coups de poing" }, 2: { ecrit: true } }, // 19/12 : le minuteur enchaîne tout, plus besoin de compter ni de recliquer
   coach:   { 0: { coches: 3, mot: "Geste" }, 1: { ecrit: true } },
   agenda:  { 0: { agenda: { titre: "1h pour moi", min: 60, heure: 7, lendemain: true, semaines: 4, details: "Un rendez-vous avec toi-même. Traite-le comme un rendez-vous avec ton meilleur client." } } },
-  cocotte: { 0: { rounds: { n: 3, effort: 60, repos: 30 } }, 1: { ecrit: true }, 2: { ecrit: true } },
+  cocotte: { 0: { videos: [["coups-de-poing", "30 secondes de coups de poing"], ["burpees2", "30 secondes de burpees"]], circuit: { tours: 3, etapes: [["Coups de poing !", 30, "effort"], ["Récupère.", 15, "repos"], ["Burpees !", 30, "effort"], ["Récupère.", 15, "repos"]], bonus: { repos: 30, question: "Tu te sens de faire un 4ᵉ tour ?", oui: "Oui, c'est parti 🔥", non: "Je m'arrête là" } }, fait: "cocotte-minute", faitChoix: ["J'ai réussi à faire 2 tours", "J'ai réussi à faire 3 tours", "J'ai réussi à faire 4 tours"] }, 1: { ecrit: true }, 2: { ecrit: true } }, // 19/12 : 1 min, c'était trop
   cache:   { 0: { feuille: true, ecrit: true } },
   coeur:   { 0: { coches: 10, etiquettes: ["1", "2", "3", "4", "5", "5", "4", "3", "2", "1"], youtube: { url: "https://youtu.be/deBo59C_k_c", img: "videos/circuit-escalier-apercu.jpg", texte: "▶ Faire le circuit avec moi" }, encadre: "<b>Et si l'envie de lui écrire est trop forte :</b> écris-lui, mais sur papier. Tout ce que tu as sur le cœur, sans te retenir. Tu ne l'enverras pas. Ensuite, tu la gardes ou tu la déchires : c'est toi qui choisis." }, 1: { feuille: { titre: "3 choses que j'aime faire", exemples: ["J'aime aller marcher en forêt.", "J'avais oublié que j'aimais dessiner.", "J'aime écouter du jazz le dimanche matin."] }, ecrit: true }, 2: { agenda: { titre: "Promis : 15 min de marche pour moi", min: 15, heure: 18, lendemain: true, details: "Je me le suis promis. 15 minutes de marche, rien que pour moi." }, promesse: "Promis, je me le promets."  } }, // circuit en escalier : une coche par marche
-  travail: { 0: { audio: { src: "audios/profil11-respirer.mp3", texte: "🔈 Si tu préfères, respire avec ma voix :" } }, 1: { ecrit: true } }, // 17/12 : vocal de Katriya, sans coches (demandé)
-  general: { 1: { ecrit: true } }
+  travail: { 0: { audio: { src: "audios/profil11-respirer.mp3", texte: "🔈 Respire avec moi :" } }, 2: { ecrit: "J'ai laissé une trace" } }, // 21/12 : la trace passe en 3e // 17/12 : vocal de Katriya, sans coches (demandé)
+  general: { 1: { ecrit: true } },
+  get coeur_force() { return { 0: this.coeur[1] }; } // 19/12 : « plus la force » : seulement la feuille
 };
 const mmss = t => Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0");
+// 19/12 : petit dessin animé du mountain climber (profil 1, demandé par Katriya : un visuel pour comprendre le geste)
+// 19/12 : vidéo de Katriya (faite avec Media.io), en boucle et sans son, à la place du dessin animé
+// 19/12 : vidéos des mouvements (Katriya), en boucle et sans son. Extraits du calendrier de l'Avent + mountain climber (Media.io).
+const VIDEOS_MVT = {
+  "mountain-climber": ["Mountain climbers", "Katriya fait des mountain climbers : en planche sur les mains, les genoux viennent vers la poitrine l'un après l'autre", true],
+  "coups-de-poing": ["Coups de poing dans le vide", "Katriya envoie des coups de poing dans le vide, en garde", false],
+  "montees-genoux-v2": ["Montées de genoux", "Katriya fait des montées de genoux sur place, dans un parc", false],
+  "burpees2": ["Burpees", "Katriya fait un burpee en forêt : elle s'accroupit, pose les mains, saute les pieds en arrière, revient et se relève", false],
+  "squats": ["Squats", "Katriya fait des squats de profil", false],
+  "pompes-foret": ["Pompes", "Katriya fait des pompes en forêt, elle descend jusqu'au sol puis remonte", true],
+  "gainage-planche": ["Gainage", "Katriya tient la planche sur les avant-bras, de profil", true]
+};
+// liste : [[nom du fichier, légende facultative], ...] ; les vidéos larges prennent toute la ligne, les carrées vont par deux
+const videosMvt = (liste, note) => `<div class="mc-anim">${liste.map(([k, leg, note]) => { const [nom, alt, large] = VIDEOS_MVT[k];
+  return `<figure class="${large ? "large" : ""}"><video src="videos/${k}.mp4" poster="videos/${k}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="${alt}"></video><figcaption>${leg || nom}</figcaption>${note ? `<p class="petit">${note}</p>` : ""}</figure>`; }).join("")}${note ? `<p class="petit">${note}</p>` : ""}</div>`;
+const ANIM_COLONNES = `<figure class="anim-col" aria-label="Animation : une feuille, un stylo trace trois colonnes : ce que j'aimais, ce qui m'a fait partir, ce que je veux retrouver"><svg viewBox="0 0 320 230" role="img"><g class="scene"><rect x="20" y="14" width="280" height="200" rx="6" fill="#EAE8E3"/><path class="t0" d="M34 58 H286"/><path class="t1" d="M120 34 V198"/><path class="t2" d="M200 34 V198"/><path class="t3" d="M40 76 q18 -5 36 0 t36 0"/><path class="t4" d="M40 92 q14 -5 29 0 t29 0"/><path class="t5" d="M40 108 q12 -5 23 0 t23 0"/><path class="t6" d="M126 76 q18 -5 36 0 t36 0"/><path class="t7" d="M126 92 q14 -5 29 0 t29 0"/><path class="t8" d="M126 108 q12 -5 23 0 t23 0"/><path class="t9" d="M206 76 q18 -5 36 0 t36 0"/><path class="t10" d="M206 92 q14 -5 29 0 t29 0"/><path class="t11" d="M206 108 q12 -5 23 0 t23 0"/><text class="x0" x="40" y="50">J'aimais</text><text class="x1" x="126" y="50">M'a fait partir</text><text class="x2" x="206" y="50">Je veux retrouver</text><g class="stylo"><g transform="rotate(32)"><polygon points="-3,-7 3,-7 0,0" fill="#0D0D0D"/><rect x="-4" y="-50" width="8" height="43" rx="2" fill="#CD3223"/><rect x="-4" y="-56" width="8" height="8" rx="2" fill="#6B1E2E"/></g></g></g></svg></figure>`;
 function outilsHTML(o) {
   if (!o) return "";
   let h = "";
+  if (o.anim === "colonnes") h += ANIM_COLONNES; // 19/12
   // 17/12 : vidéo YouTube (non répertoriée). Aperçu hébergé chez nous : rien n'est chargé depuis YouTube avant le clic.
   if (o.audio) h += `<div class="voix-guide"><p>${o.audio.texte}</p><audio controls preload="none" src="${o.audio.src}"></audio></div>`;
   if (o.youtube) h += `<a class="yt" href="${o.youtube.url}" target="_blank" rel="noopener"><span class="yt-img"><img src="${o.youtube.img}" alt="Aperçu de la vidéo du circuit en escalier" loading="lazy"><span class="yt-play" aria-hidden="true">▶</span></span><span class="btn-outil">${o.youtube.texte}</span></a>`;
+  // 19/12 : les vidéos d'abord, le minuteur ensuite (demandé par Katriya)
+  if (o.videos) h += videosMvt(o.videos, o.noteVideos);
+  if (o.circuit) h += `<div class="outil rounds" data-circuit="${esc(JSON.stringify(o.circuit))}"><button type="button" class="btn go">▶ Lancer le minuteur : ${o.circuit.tours} tours</button><div class="ecran" hidden><span class="phase"></span><span class="temps"></span><span class="rnd"></span>${o.circuit.bonus ? `<span class="choix" hidden><button type="button" class="btn-choix oui">${o.circuit.bonus.oui}</button><button type="button" class="btn-choix non">${o.circuit.bonus.non}</button></span>` : ""}</div></div>`;
   if (o.rounds) h += `<div class="outil rounds" data-n="${o.rounds.n}" data-effort="${o.rounds.effort}" data-repos="${o.rounds.repos}"><button type="button" class="btn go">C'est parti maintenant</button><div class="ecran" hidden><span class="phase"></span><span class="temps"></span><span class="rnd"></span></div></div>`;
   // 17/12 : respiration guidée (profil 1) : un cercle qui gonfle à l'inspiration, dégonfle à l'expiration, puis une coche
   if (o.souffle) h += `<div class="outil souffle" data-in="${o.souffle.inspire}" data-out="${o.souffle.expire}" data-n="${o.souffle.n}"><button type="button" class="btn-outil go">▶ Respirer avec moi <b>${o.souffle.n} fois</b></button><div class="ecran" hidden><span class="rond"></span><span class="phase"></span><span class="temps"></span><span class="rnd"></span></div></div><div class="outil coches"><label class="ecrit"><input type="checkbox"><span>J'ai fait mes ${o.souffle.n} respirations</span></label></div>`;
@@ -1291,16 +1389,18 @@ function outilsHTML(o) {
   }
   // 16/12 : une coche pour valider qu'on a écrit à la main (verte + pop)
   if (o.promesse) h += `<div class="outil coches"><label class="ecrit"><input type="checkbox"><span>${o.promesse}</span></label></div>`;
-  if (o.ecrit) h += `<div class="outil coches"><label class="ecrit"><input type="checkbox"><span>J'ai écrit sur une feuille</span></label></div>`;
+  if (o.ecrit) h += `<div class="outil coches"><label class="ecrit"><input type="checkbox"><span>${typeof o.ecrit === "string" ? o.ecrit : "J'ai écrit sur une feuille"}</span></label></div>`;
   if (o.agenda) {
     const a = o.agenda, d = new Date(), f = x => x.getFullYear() + String(x.getMonth() + 1).padStart(2, "0") + String(x.getDate()).padStart(2, "0") + "T" + String(x.getHours()).padStart(2, "0") + String(x.getMinutes()).padStart(2, "0") + "00";
     if (a.lendemain || d.getHours() >= a.heure) d.setDate(d.getDate() + 1);
     d.setHours(a.heure, 0, 0, 0); const fin = new Date(d.getTime() + a.min * 60000);
-    const rr = a.semaines ? "RRULE:FREQ=WEEKLY;COUNT=" + a.semaines : "";
+    const rr = a.jours ? "RRULE:FREQ=DAILY;COUNT=" + a.jours : a.semaines ? "RRULE:FREQ=WEEKLY;COUNT=" + a.semaines : "";
     const g = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(a.titre) + "&dates=" + f(d) + "/" + f(fin) + "&ctz=Europe/Paris&details=" + encodeURIComponent(a.details) + (rr ? "&recur=" + encodeURIComponent(rr) : "");
     const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Katriya Gautier//questionnaire//FR", "BEGIN:VEVENT", "UID:" + Date.now() + "@katriyagautier.fr", "DTSTAMP:" + f(new Date()), "DTSTART:" + f(d), "DTEND:" + f(fin), "SUMMARY:" + a.titre, "DESCRIPTION:" + a.details.replace(/,/g, "\\,"), rr, "END:VEVENT", "END:VCALENDAR"].filter(Boolean).join("\r\n");
     h += `<div class="outil agenda"><a class="btn-outil" href="${g}" target="_blank" rel="noopener">📅 Créer « ${a.titre} » dans mon Google Agenda</a><a class="lien-ics" href="data:text/calendar;charset=utf-8,${encodeURIComponent(ics)}" download="${a.titre}.ics">Autre agenda (iPhone, Outlook…)</a></div>`;
   }
+  // 19/12 : case « C'est fait » : la date et l'heure s'affichent, et Katriya les reçoit dans la fiche Systeme.io
+  if (o.fait) h += `<div class="outil fait" data-quoi="${esc(o.fait)}">${(o.faitChoix || ["C'est fait ☑️"]).map(t => `<label><input type="checkbox" data-v="${esc(t)}"><span>${t}</span></label>`).join("")}<span class="quand"></span></div>`;
   if (o.encadre) h += `<div class="encadre">✉️ ${o.encadre}</div>`; // 17/12 : la lettre qu'on n'envoie pas (n°10)
   return h;
 }
@@ -1317,12 +1417,20 @@ const SONS_P3 = `<ul class="sons">`
 function ouvrirVocal(b) {
   if (b.classList.contains("actif")) return; // un seul choix : l'autre bouton disparaît (demande de Katriya, 17/12)
   son("doux"); // petit son doux, au clic seulement (pas au survol)
-  document.querySelectorAll(".vocal-btn").forEach(x => { x.classList.toggle("actif", x === b); x.hidden = x !== b; });
+  b.closest(".vocaux").querySelectorAll(".vocal-btn").forEach(x => { x.classList.toggle("actif", x === b); x.hidden = x !== b; }); // 21/12 : seulement les 2 boutons du conseil, pas celui de « Mon histoire »
   document.querySelectorAll(".vocal").forEach(v => { const on = v.id === "vocal-" + b.dataset.v; v.hidden = !on; const a = v.querySelector("audio"); if (on) setTimeout(() => a.play().catch(() => {}), 350); else a.pause(); });
 }
+// 19/12 : plein écran pour la vidéo du conseil (iPhone : webkitEnterFullscreen)
+document.addEventListener("click", e => {
+  const b = e.target.closest(".btn-plein"); if (!b) return;
+  const v = b.parentElement.querySelector("video"); if (!v) return;
+  try { v.currentTime = 0; v.play(); } catch (x) {}
+  if (v.requestFullscreen) v.requestFullscreen().catch(() => {}); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); else if (v.webkitRequestFullscreen) v.webkitRequestFullscreen();
+});
 function listeActions(arr, cle) {
   const o = OUTILS[cle] || {}, b = P[cle] && P[cle].porte === 3 ? BONUS_P3 : ""; // bonus pour toute la porte 3 (texte exact de Katriya, 17/12)
-  return `<ol class="actions">${arr.map((a, i) => `<li>${a}${outilsHTML(o[i])}</li>`).join("")}</ol>`
+  return `<ol class="actions">${arr.map((a, i) => `<li>${a.indexOf("{feuille}") > -1 && o[i] ? a.replace("{feuille}", outilsHTML({ feuille: o[i].feuille })) + outilsHTML(Object.assign({}, o[i], { feuille: null })) : a.replace("{anim-colonnes}", ANIM_COLONNES) + outilsHTML(o[i])}</li>`).join("")}</ol>`
+    + (P[cle] && P[cle].apresActions ? `<p class="apres-actions"><i>${P[cle].apresActions}</i></p>` : "") // 21/12 : phrase de sécurité (Katriya)
     + (b ? `<div class="bonus">${b}${SONS_P3}</div>` : "");
 }
 
@@ -1336,6 +1444,7 @@ function son(type) {
     if (type === "stop") [0, 0.25].forEach(dt => note(660, t0 + dt, 0.18, 0.35));
     if (type === "fin") { [0, 0.25, 0.5].forEach(dt => note(880, t0 + dt, 0.18, 0.35)); note(1320, t0 + 0.8, 0.9, 0.35); }
     if (type === "tic") note(1000, t0, 0.15, 0.4);
+    if (type === "gong") [[98, 3.5, 0.32], [147, 3, 0.18], [196, 2.6, 0.14], [271, 2.2, 0.1], [333, 1.8, 0.07], [452, 1.2, 0.04]].forEach(([f, d, v]) => note(f, t0, d, v)); // 19/12 : gong grave et long (question du 4e tour)
     if (type === "doux") { // clic des vocaux (profil 13) : une note ronde, basse et brève, sans attaque sèche
       const os = AC.createOscillator(), g = AC.createGain(); os.type = "sine"; os.frequency.setValueAtTime(523, t0); os.frequency.exponentialRampToValueAtTime(440, t0 + 0.25);
       g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.12, t0 + 0.03); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.3);
@@ -1387,7 +1496,34 @@ document.addEventListener("click", e => {
     ec.className = "ecran"; ph.textContent = "Prêt·e ?"; rd.textContent = "Inspire par le nez, expire par la bouche.";
     box._id = preparer(k => tp.textContent = k, () => { clearInterval(box._id); cycle(1); });
   }
-  if (box.classList.contains("rounds")) {
+  if (box.dataset.circuit) { // 19/12 : circuit guidé (lassé) : gainage, récup, coups de poing, récup, x tours
+    const C = JSON.parse(box.dataset.circuit), n = C.tours, ET = C.etapes, ec = box.querySelector(".ecran"), ph = ec.querySelector(".phase"), tp = ec.querySelector(".temps"), rd = ec.querySelector(".rnd");
+    if (box._id) { clearInterval(box._id); box._id = null; garderEcran(false); ec.hidden = true; ec.className = "ecran"; const ch0 = ec.querySelector(".choix"); if (ch0) ch0.hidden = true; b.textContent = `▶ Relancer le minuteur : ${n} tours`; return; }
+    const ch1 = ec.querySelector(".choix"); if (ch1) ch1.hidden = true;
+    ec.hidden = false; b.textContent = "Arrêter"; garderEcran(true);
+    const fini = (k) => { son("fin"); garderEcran(false); box._id = null; const ch = ec.querySelector(".choix"); if (ch) ch.hidden = true; ec.className = "ecran fini"; ph.textContent = "Terminé. Bravo !"; tp.textContent = k + " tours"; rd.textContent = box.nextElementSibling && box.nextElementSibling.classList.contains("fait") ? "Coche juste en dessous ce que tu as fait." : ""; b.textContent = `▶ Recommencer : ${n} tours`; };
+    const etape = (k, i) => {
+      if (i === ET.length) return etape(k + 1, 0);
+      if (k === n && i === ET.length - 1 && C.bonus) { // 19/12 : après le 3e tour, 20 s de récup et la question du tour bonus
+        const B = C.bonus, ch = ec.querySelector(".choix");
+        son("gong"); ec.className = "ecran repos bonus"; ph.textContent = B.question; rd.textContent = "Récupère, puis choisis."; ch.hidden = false;
+        box._oui = () => { clearInterval(box._id); ch.hidden = true; etape2(n + 1, 0); };
+        box._non = () => { clearInterval(box._id); fini(n); };
+        box._id = compteur(B.repos, r => { tp.textContent = mmss(r); }, () => { box._id = 1; });
+        return;
+      }
+      if (k === n + 1 && i === ET.length - 1) return fini(n + 1);
+      if (k === n && i === ET.length - 1) { son("fin"); garderEcran(false); box._id = null; ec.className = "ecran fini"; ph.textContent = "Terminé."; tp.textContent = "0:00"; rd.textContent = `${n} tours sur ${n}. Bravo.`; b.textContent = `▶ Recommencer : ${n} tours`; return; }
+      const [nom, duree, type] = ET[i]; son(type === "effort" ? "cloche" : "stop");
+      ec.className = "ecran " + type; ph.textContent = nom;
+      const suiv = ET[(i + 1) % ET.length][0].replace(/ !$/, "");
+      rd.textContent = (k > n ? `Tour ${k} : le tour bonus` : `Tour ${k} sur ${n}`) + (type === "repos" ? ` · Ensuite : ${suiv.toLowerCase()}` : "");
+      box._id = compteur(duree, r => { tp.textContent = mmss(r); if (r > 0 && r <= 3) son("tic"); }, () => etape(k, i + 1));
+    };
+    const etape2 = etape;
+    ec.className = "ecran repos"; rd.textContent = `Tour 1 sur ${n} · On commence par : ${ET[0][0].replace(/ !$/, "").toLowerCase()}`; ph.textContent = "Prêt·e ?";
+    box._id = preparer(k => tp.textContent = k, () => etape(1, 0));
+  } else if (box.classList.contains("rounds")) {
     const n = +box.dataset.n, E = +box.dataset.effort, R = +box.dataset.repos, ec = box.querySelector(".ecran"), ph = ec.querySelector(".phase"), tp = ec.querySelector(".temps"), rd = ec.querySelector(".rnd");
     if (box._id) { clearInterval(box._id); box._id = null; garderEcran(false); ec.hidden = true; ec.className = "ecran"; b.textContent = "C'est parti maintenant"; return; }
     ec.hidden = false; b.textContent = "Arrêter"; garderEcran(true);
@@ -1402,7 +1538,25 @@ document.addEventListener("click", e => {
     box._id = preparer(k => tp.textContent = k, () => round(1));
   }
 });
+document.addEventListener("click", e => {
+  const c = e.target.closest(".outil.rounds .btn-choix"); if (!c) return;
+  const box = c.closest(".outil");
+  if (c.classList.contains("oui") && box._oui) box._oui(); else if (box._non) box._non();
+});
 document.addEventListener("change", e => {
+  const fb = e.target.closest(".outil.fait");
+  if (fb) {
+    const q = fb.querySelector(".quand");
+    fb.querySelectorAll("input").forEach(x => { if (x !== e.target) x.checked = false; }); // un seul choix à la fois
+    if (!e.target.checked) { q.textContent = ""; return; }
+    const quoi = fb.dataset.quoi + (fb.querySelectorAll("input").length > 1 ? " : " + e.target.dataset.v : "");
+    const ici = new Date(), fr = o => ici.toLocaleString("fr-FR", Object.assign({ timeZone: "Europe/Paris" }, o));
+    const quand = fr({ day: "2-digit", month: "2-digit", year: "numeric" }) + " à " + fr({ hour: "2-digit", minute: "2-digit" }).replace(":", "h");
+    q.textContent = "Le " + quand + ". Bravo."; son("pop");
+    S.fait = (S.fait || []).filter(x => !x.quoi.startsWith(fb.dataset.quoi)).concat({ quoi, quand });
+    if (S.email) envoyer("conseil_fait");
+    return;
+  }
   const box = e.target.closest(".outil.coches"); if (!box) return;
   if (e.target.checked) son("pop");
   const v = [...box.querySelectorAll("input")].map(x => x.checked);
@@ -1415,24 +1569,29 @@ document.addEventListener("change", e => {
 // Observer ses sensations, PAS un questionnaire médical : pas d'échelle, pas d'intensité, pas de diagnostic.
 // AUCUN ENVOI pour l'instant : S.zones reste dans la page. Ne pas brancher au webhook avant
 // validation du circuit (Make + champ Systeme.io) ET des mentions RGPD (données de santé, consentement explicite).
-const ZONES = [ // 17/12 : découpage et libellés de Katriya
-  ["tete", "Tête", [[100, 38, 22]]], ["machoire", "Mâchoire", [[100, 66, 9]]],
-  ["nuque", "Nuque et cervicales", [[100, 82, 8]]], ["epaules", "Épaules et trapèzes", [[66, 100, 12], [134, 100, 12]]],
-  ["haut-dos", "Haut du dos", []], ["poitrine", "Poitrine et thorax", [[100, 128, 16]]],
-  ["ventre", "Ventre", [[100, 176, 18]]], ["bas-dos", "Bas du dos et lombaires", []],
-  ["hanches", "Bassin et hanches", [[78, 210, 11], [122, 210, 11]]], ["genoux", "Cuisses et genoux", [[85, 272, 12], [115, 272, 12]]],
-  ["mollets", "Mollets et tibias", [[85, 338, 10], [115, 338, 10]]], ["chevilles", "Chevilles et pieds", [[86, 384, 9], [114, 384, 9]]]
+const ZONES = [ // 17/12 : découpage et libellés de Katriya. 19/12 : 2 silhouettes (devant / dos) + milieu du dos
+  // points : [silhouette (0 devant, 1 dos), x, y, r, ry facultatif (ellipse)]
+  ["tete", "Tête", [[0, 100, 32, 18]]], ["machoire", "Mâchoire", [[0, 100, 55, 13, 6]]],
+  ["nuque", "Nuque et cervicales", [[1, 100, 70, 9]]], ["epaules", "Épaules et trapèzes", [[0, 66, 100, 12], [0, 134, 100, 12], [1, 70, 94, 13], [1, 130, 94, 13]]],
+  ["haut-dos", "Haut du dos", [[1, 100, 118, 17]]], ["milieu-dos", "Milieu du dos", [[1, 100, 152, 15]]], ["poitrine", "Poitrine et thorax", [[0, 100, 128, 16]]],
+  ["ventre", "Ventre", [[0, 100, 176, 18]]], ["bas-dos", "Bas du dos et lombaires", [[1, 100, 186, 15]]],
+  ["hanches", "Bassin et hanches", [[0, 78, 210, 11], [0, 122, 210, 11], [1, 85, 216, 12], [1, 115, 216, 12]]],
+  ["poignets", "Poignets", [[0, 41, 224, 9], [0, 159, 224, 9], [1, 41, 224, 9], [1, 159, 224, 9]]], ["genoux", "Cuisses et genoux", [[0, 85, 272, 12], [0, 115, 272, 12]]],
+  ["mollets", "Mollets et tibias", [[0, 85, 338, 10], [0, 115, 338, 10], [1, 85, 330, 11], [1, 115, 330, 11]]], ["chevilles", "Chevilles et pieds", [[0, 86, 384, 9], [0, 114, 384, 9], [1, 86, 384, 9], [1, 114, 384, 9]]]
 ];
 const PRECISIONS = { machoire: "serrer les dents, souvent sans s'en rendre compte" }; // 17/12 : c'est très inconscient
 function blocCorps() {
   S.zones = S.zones || [];
   const on = k => S.zones.includes(k) ? " on" : "";
-  const points = ZONES.map(([k, nom, cs]) => cs.map(([x, y, r]) => `<circle class="zone${on(k)}" data-zone="${k}" cx="${x}" cy="${y}" r="${r}" tabindex="-1"><title>${nom}</title></circle>`).join("")).join("");
-  const corps = `<svg class="silhouette" viewBox="0 0 200 410" role="img" aria-label="Silhouette d'un corps : touche une zone pour la marquer">
-    <g class="corps"><circle cx="100" cy="38" r="24"/><rect x="92" y="60" width="16" height="20" rx="6"/>
+  const forme = (k, nom, [, x, y, r, ry]) => ry
+    ? `<ellipse class="zone${on(k)}" data-zone="${k}" cx="${x}" cy="${y}" rx="${r}" ry="${ry}" tabindex="-1"><title>${nom}</title></ellipse>`
+    : `<circle class="zone${on(k)}" data-zone="${k}" cx="${x}" cy="${y}" r="${r}" tabindex="-1"><title>${nom}</title></circle>`;
+  const points = vue => ZONES.map(([k, nom, cs]) => cs.filter(c => c[0] === vue).map(c => forme(k, nom, c)).join("")).join("");
+  const dessin = `<g class="corps"><circle cx="100" cy="38" r="24"/><rect x="92" y="60" width="16" height="20" rx="6"/>
     <path d="M60 92 Q100 80 140 92 L133 206 Q100 216 67 206 Z"/>
     <path class="membre" d="M62 96 L46 160 L40 232"/><path class="membre" d="M138 96 L154 160 L160 232"/>
-    <path class="membre jambe" d="M84 206 L85 302 L86 384"/><path class="membre jambe" d="M116 206 L115 302 L114 384"/></g>${points}</svg>`;
+    <path class="membre jambe" d="M84 206 L85 302 L86 384"/><path class="membre jambe" d="M116 206 L115 302 L114 384"/></g>`;
+  const corps = `<div class="deux-corps">${["Devant", "Dos"].map((lab, v) => `<figure><svg class="silhouette" viewBox="0 0 200 410" role="img" aria-label="Silhouette, ${lab.toLowerCase()} : touche une zone pour la marquer">${dessin}${v === 1 ? `<path d="M100 92 L100 205" stroke="rgba(245,239,230,.25)" stroke-width="2" fill="none"/>` : ""}${points(v)}</svg><figcaption>${lab}</figcaption></figure>`).join("")}</div>`;
   const puces = [...ZONES, ["aucune", "Je ne sais pas / Je ne ressens pas de tension particulière"]].map(([k, nom]) => `<button type="button" class="puce${on(k)}${k === "aucune" ? " aucune" : ""}" data-zone="${k}" aria-pressed="${S.zones.includes(k)}">${nom}${PRECISIONS[k] ? `<small>(${PRECISIONS[k]})</small>` : ""}</button>`).join("");
   return `<div class="carte bloc-corps"><h3>Où ressens-tu des tensions ?</h3>
     <p class="petit">Tu peux sélectionner plusieurs zones.</p>
@@ -1460,6 +1619,7 @@ function blocSante() {
 }
 
 function blocCourbe() {
+  if (S.nantes === "non") return ""; // 21/12 : personnes loin → rien sur les 16 semaines en présentiel (Katriya : « ils n'ont pas besoin de savoir comment je travaille en présentiel »)
   const seul = [3, 4, 2.5, 2.5], avec = [3, 5, 7, 9.5];
   const W = 640, H = 300, x0 = 48, y0 = 250, haut = 210, max = 10;
   const groupe = (W - x0 - 20) / 4, bw = 30;
@@ -1840,8 +2000,10 @@ const ICONES_VIE = {
 };
 // Phrase d'accueil au-dessus des gains, pour les profils où l'on ne parle pas de ce qu'on perd.
 const ACCUEIL = {
-  perte: "Si tu es ici, c'est que tu traverses quelque chose de lourd. Prends ton temps. Il n'y a rien à prouver ici, rien à réussir. Juste un espace pour toi."
+  perte: "Si tu es ici, c'est que tu traverses quelque chose de lourd. Prends ton temps. Il n'y a rien à prouver ici, rien à réussir. Juste un espace pour toi.",
 };
+// 19/12 : la même phrase pour les 3 autres épreuves de la porte 3 (demandé par Katriya)
+ACCUEIL.coeur = ACCUEIL.travail = ACCUEIL.general = ACCUEIL.perte;
 // 18/12 : profil 14 (porte 4) : que des gains, pas de « ce que tu perds »
 GAINS.decide = {"g": [{"k": "Corps", "t": "Tu progresses à ton rythme.", "d": "1 séance de 60 minutes par semaine, rien que pour toi. Je regarde comment tu bouges, je corrige, j'adapte à ton corps. Ton souffle, ta force, ta coordination, ta souplesse : tout avance, semaine après semaine, sans forcer."}, {"k": "Tête", "t": "Tu comprends ce que tu fais.", "d": "Chaque mouvement a une raison. Je t'explique pourquoi on fait cet exercice, et ce qu'il vient nourrir. Tu ne fais plus des mouvements sans comprendre : tu sais où tu vas, et pourquoi."}, {"k": "Action", "t": "Tu deviens autonome.", "d": "Au fil des semaines, je te transmets des repères et des astuces. Le jour où tu t'entraînes seul·e, tu sais quoi faire, et comment. La machine roule toute seule."}], "p": []};
 BULLES_G.decide = ["Mon souffle tient plus longtemps qu'il y a 4 mois. Et je n'ai jamais forcé.", "Je sais enfin pourquoi je fais chaque exercice.", "Ce matin, j'ai fait ma séance seul·e. Et je savais exactement quoi faire."];
@@ -1849,6 +2011,7 @@ VIE.decide = [{"o": "Dans ton quotidien", "t": "Ton heure de sport a une vraie p
 PHRASE_EMAIL.decide = "Tu n'as pas besoin d'attendre que quelque chose n'aille plus pour décider de prendre soin de toi.";
 OUTILS.decide = {"0": {"ouiNon": true}, "1": {"ecrit": true}}; /* 18/12 : question oui/non au lieu de l'agenda (demandé par Katriya) */
 function blocGains(p) {
+  if (S.nantes === "non") return ""; // 21/12 : idem, pas les gains des 16 semaines pour les personnes loin
   const p3 = p.porte === 3;
   const G = GAINS[Object.keys(P).find(k => P[k] === p)];
   const key = Object.keys(P).find(k => P[k] === p);
@@ -1859,10 +2022,10 @@ function blocGains(p) {
   const AIDE = `<div class="bulle-aide"><span class="souris">Passe ta souris sur une ligne pour entendre ta petite voix.</span><span class="doigt">Touche une ligne pour entendre ta petite voix.</span></div>`;
   const cel = (lab, txt, cls) => `<div class="g ${cls || ""}"><div class="g-lab">${lab}</div><div class="g-txt">${txt}</div></div>`;
   const loin = `<div class="carte loin-avis"><p>Mes 16 semaines se font en présentiel uniquement, chez toi ou dans un parc, à 30 minutes maximum de Vertou, près de Nantes (44). Voici ce qu'elles changent.</p>${S.nantes === "non" ? `<p style="margin-top:8px">Toi qui habites plus loin, regarde ce que je te propose en bas de la page.</p>` : ""}</div>`;
-  const accueil = ACCUEIL[key] ? `<div class="carte accueil-doux"><p>${esc(ACCUEIL[key])}</p></div>` : "";
+  const accueil = ACCUEIL[key] ? `<div class="carte accueil-doux"><p>${esc(avecPrenom(ACCUEIL[key], "Prends ton temps."))}</p></div>` : "";
   return `${accueil}<h3>Ce que tu gagnes pendant ces 16 semaines avec moi</h3>${loin}
   <div class="gains${G.g.some(x => typeof x !== "string") ? " long" : ""}">
-    ${cel("✓ Ce qui change pour toi", liste(G.g, BULLES_G[key]), (!(G.p || []).length ? "large " : "") + "fort")}
+    ${cel("✓ Ce qui change pour toi" + ((S.prenom || "").trim() ? ", " + esc(S.prenom.trim()) : ""), liste(G.g, BULLES_G[key]), (!(G.p || []).length ? "large " : "") + "fort")}
     ${(G.p || []).length ? cel("✕ Ce que tu perds si rien ne change", liste(G.p, BULLES[key]), "perte") : ""}
     <div class="large">${AIDE}</div>
     ${VIE[key] ? cel("Et concrètement, qu'est-ce que ça change dans ta vie ?", `<ul class="vie">${VIE[key].map(x => `<li><div class="vie-tete">${ICONES_VIE[x.o] || ""}<span class="vie-o">${esc(x.o)}</span></div>${esc(x.t)}</li>`).join("")}</ul>${key === "elan" ? "" : `<div class="vie-apres"><div class="vie-tete">${ICONES_VIE.apres}<span class="vie-o">Et après les 16 semaines</span></div>Tu repars avec tes enchaînements, ta routine du matin et tes repères. Tu continues seul·e, sans attendre la motivation.</div>`}`, "large concret") : ""}
@@ -1895,7 +2058,11 @@ function repondreHeure(b, oui) {
   p.hidden = false;
 }
 function lienCalendly() {
-  return CFG.calendly + "?name=" + encodeURIComponent(S.prenom || "") + "&email=" + encodeURIComponent(S.email || "");
+  // personne loin → lien « en ligne » s'il existe un jour, et la réponse « En ligne » déjà cochée ; sinon « En présentiel »
+  const loin = S.nantes === "non";
+  const base = (loin && CFG.calendlyEnLigne) || CFG.calendly;
+  const rep = S.nantes ? "&a" + CFG.calendlyQuestionLieu + "=" + encodeURIComponent(loin ? CFG.calendlyRepEnLigne : CFG.calendlyRepPresentiel) : "";
+  return base + "?name=" + encodeURIComponent(S.prenom || "") + "&email=" + encodeURIComponent(S.email || "") + rep;
 }
 function boutonAppel(texte) {
   return `<a class="btn large reserver" href="${lienCalendly()}" target="_blank" rel="noopener">${texte || "Je veux échanger avec Katriya pendant 20 min"}</a>`;
@@ -1943,12 +2110,39 @@ function blocLoin() {
   }
   h += `<div class="carte" id="loin">
     <p class="citation">Tu n'habites pas à Nantes et alentours ?</p>
-    <p>Mes accompagnements de 16 semaines sont en présentiel uniquement, pour garder la qualité de la séance et le vrai contact. Chez toi ou dans un parc, à 30 minutes maximum de Vertou, près de Nantes (44).</p>
-    <div class="carte-vertou">
-      <iframe src="https://maps.google.com/maps?q=Vertou%2C%2044120&amp;z=10&amp;output=embed&amp;hl=fr" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte : Vertou, près de Nantes (44)"></iframe>
+    <p class="bonne-nouvelle"><b>La bonne nouvelle :</b> en 2027, j'ouvre 3 places pour du coaching en ligne ! Je t'explique tout juste en dessous.</p>
+  </div>`;
+  // 21/12 : coaching en ligne, 3 places fin janvier. Version animée (frise, néons, son), comme la page d'aperçu validée
+  h += `<div class="carte ol" id="distance">
+    <button class="ol-son" id="olSon" type="button" aria-pressed="true" title="Couper la mélodie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="ol-ondes" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" opacity="1"/></svg><span>Son ON</span></button>
+    <p class="citation ol-titre ol-revele">Fin janvier, j'ouvre 3 places pour un accompagnement en ligne.</p>
+    <div class="ol-accroche ol-revele"><p class="ol-doux">Je ne vais pas te surveiller pendant que tu fais du sport.</p><p><span class="ol-promesse">Je vais t'apprendre à te comprendre.</span></p></div>
+    <p class="ol-intro">3 mois et demi, en quatre temps :</p>
+    <div class="ol-frise ol-revele">
+      <div class="ol-etapes">
+        <div class="ol-etape" tabindex="0" role="button" data-n="0" aria-label="Je te rencontre : 1 échange"><span class="ol-nom">Je te<br>rencontre</span><span class="ol-duree">1 échange</span></div>
+        <div class="ol-etape ol-chaud" tabindex="0" role="button" data-n="1" aria-label="On pose ton cadre : 1er mois"><span class="ol-nom">On pose<br>ton cadre</span><span class="ol-duree">1er mois</span></div>
+        <div class="ol-etape" tabindex="0" role="button" data-n="2" aria-label="Tu avances, je veille : 2e et 3e mois"><span class="ol-nom">Tu avances,<br>je veille</span><span class="ol-duree">2e et 3e mois</span></div>
+        <div class="ol-etape" tabindex="0" role="button" data-n="3" aria-label="À toi de jouer : ½ mois"><span class="ol-nom">À toi<br>de jouer</span><span class="ol-duree">½ mois</span></div>
+        <div class="ol-piste" aria-hidden="true"><div class="ol-rail"></div><div class="ol-rempli"></div></div>
+      </div>
+      <div class="ol-fil" aria-hidden="true"><div class="ol-pointilles"></div><p>Et tout du long, je suis là : tes vidéos, WhatsApp.</p></div>
+      <div class="ol-legende" aria-hidden="true"><span><i class="l-visio"></i>Visio</span><span><i class="l-bilan"></i><b>Bilan</b></span><span><i class="l-fil ol-pointilles"></i>Suivi continu</span></div>
     </div>
-    <p class="petit" style="text-align:center;margin:6px 0 14px">Vertou, près de Nantes (44) - Je me déplace à 30 min autour.</p>
-    <p>Si tu habites plus loin, tu peux <a href="https://www.instagram.com/katriya.coachsportive/" target="_blank" rel="noopener">me suivre sur Instagram</a> pour les contenus. Et si tu passes dans le coin un jour, on en reparle.</p>
+    <div class="ol-piliers">
+      <div class="ol-pilier"><b>Ta vie fait partie du programme</b>Ton énergie, ton sommeil, ton stress, tes contraintes : je pars de là. Ton programme n'est pas figé. Si ta semaine bouge, il bouge avec elle.</div>
+      <div class="ol-pilier"><b>Tu comprends ce que tu fais</b>Chaque exercice a son pourquoi, expliqué simplement. Peu à peu, tu apprends à écouter tes besoins et à ajuster par toi-même.</div>
+      <div class="ol-pilier"><b>Tu n'es jamais livré·e à toi-même</b>Les visios s'espacent, moi je ne m'éloigne pas. Tu m'envoies tes vidéos, je te réponds en vocal. Et on garde le lien sur WhatsApp, du premier échange au bilan final.</div>
+    </div>
+    <p class="citation ol-revele">Le but, ce n'est pas que tu dépendes de moi, mais que tu développes tes propres repères.</p>
+    <div class="dist-fin ol-revele">
+      <p class="ol-places"><b>3 places. Pas 4.</b> Quand elles sont prises, je ferme.</p>
+      <p>Tu ne me contactes pas pour réfléchir encore. Tu me contactes parce que tu as décidé de commencer.</p>
+      <p>Premier pas : on échange en visio, je t'écoute, et je te dis par quoi tu dois commencer.</p>
+      ${OFFRE_ACTIVE ? "" : `<p><a class="btn large reserver ol-cta" href="${lienCalendly()}" target="_blank" rel="noopener">Je veux commencer, Katriya</a></p>`}
+      <p class="dist-petit">Places sous candidature. Je sélectionne les personnes que j'accompagne, pour garder la qualité du suivi et être sûre que ça te correspond vraiment.</p>
+      <p class="dist-petit">Tu hésites encore ? <a href="https://www.instagram.com/katriya.coachsportive/" target="_blank" rel="noopener">Écris-moi sur Instagram</a>.</p>
+    </div>
   </div>`;
   return h;
 }
@@ -1962,22 +2156,37 @@ function blocCoinRouge() {
   </div>`;
 }
 
+// 19/12 : glisse le prénom après un morceau de phrase (« Prends ton temps, Marie. »)
+// 19/12 : {debut} = « Marie, tu… » ou « Tu… » ; {prenom} = « …, Marie ? » ou « … ? »
+function avecPrenomFinal(x) {
+  const pr = esc((S.prenom || "").trim());
+  return x.replace(/\{debut\}(.)/, (m, c) => pr ? pr + ", " + c : c.toUpperCase()).replace(/,? ?\{prenom\}/, () => pr ? ", " + pr : "");
+}
+function avecPrenom(txt, morceau) {
+  const pr = (S.prenom || "").trim(); if (!pr) return txt;
+  return txt.replace(morceau, morceau.replace(/([.,])$/, "") + ", " + pr + morceau.slice(-1));
+}
 // Texte de Katriya avant le bouton d'appel (18/12)
 function texteEchange() {
   return `<p class="citation" style="margin-top:22px">Avec moi, tu arrives comme tu es. Je ne juge pas. Je prends le temps de comprendre où tu en es.</p>
-    <p>Si tu le souhaites, on peut prendre 20 minutes pour échanger.</p>
-    <p>Tu me racontes ce que tu traverses, ce que tu aimerais voir changer. Je t'explique comment je travaille et on regarde ensemble si mon accompagnement peut correspondre à tes besoins.</p>
+    <p>${esc(avecPrenom("Si tu le souhaites, on peut prendre 20 minutes pour échanger.", "Si tu le souhaites,"))}</p>
+    <p>Tu me racontes ${S.profil === "decide" ? "où tu en es" : "ce que tu traverses"}, ce que tu aimerais voir changer. Je t'explique comment je travaille et on regarde ensemble si mon accompagnement peut correspondre à tes besoins.</p>
     <p style="margin-bottom:14px">Pas de pression, pas d'engagement. Juste un premier échange.</p>`;
 }
 
+// 19/12 : photo au regard doux, pour « D'abord d'être écouté·e » (Katriya : une coach qui sourit, c'est rageant quand on est triste)
+const PORTRAIT_DOUX = () => `<figure class="photo-k portrait-k"><img src="photos/katriya-regard-doux2.jpg" alt="Katriya Gautier, assise sur un canapé, le regard doux, en noir et blanc" loading="lazy" width="650" height="650"></figure>`;
 const PORTRAIT_K = () => `<figure class="photo-k portrait-k"><img src="photos/portrait-katriya.jpg" alt="Katriya Gautier, souriante, en garde dans une salle de boxe thaï" loading="lazy" width="650" height="860"><figcaption>Photo : <a href="https://www.instagram.com/tiffy.jeenno/" target="_blank" rel="noopener">@tiffy.jeenno</a> · <a href="https://unrealgymthailand.com/muay-thai" target="_blank" rel="noopener">imuaythai Unreal</a>, Sukhumvit 24, Bangkok</figcaption></figure>`;
 function blocCTA(principal) {
   // principal = true : bouton final ; false : premier bouton
   // 18/12 : portrait de Katriya juste avant le cadeau / le bouton final (la touche humaine)
-  if (principal) return PORTRAIT_K() + blocCTA2(principal);
+  // 21/12 : porte 3 (cœur brisé, travail, perte, ce que tu traverses) → jamais la photo où Katriya sourit, toujours le regard doux (Katriya)
+  if (principal) return (P[S.profil] && P[S.profil].porte === 3 ? PORTRAIT_DOUX() : PORTRAIT_K()) + blocCTA2(principal);
   return blocCTA2(principal);
 }
 function blocCTA2(principal) {
+  // 21/12 : profil 14 loin : 20 min en visio avant la carte en ligne (validé par Katriya ; pas pendant l'offre de Noël)
+  if (S.nantes === "non" && principal && S.profil === "decide" && !OFFRE_ACTIVE) return `<p>${esc(avecPrenom("Si tu le souhaites, on peut prendre 20 minutes en visio.", "Si tu le souhaites,"))}</p>` + paras(["Tu me racontes où tu en es, et ce que tu aimerais voir changer. Je t'explique comment je travaille et on regarde ensemble si mon accompagnement en ligne peut correspondre à tes besoins.", "Pas de pression, pas d'engagement, pas de séance imposée. Juste un premier échange."]) + boutonAppel("Je veux échanger avec Katriya") + blocLoin() + blocCoinRouge();
   if (S.nantes === "non") return principal ? blocLoin() + blocCoinRouge() : "";
   // Pendant l'offre de Noël : aucun bouton d'appel de 20 min, ni en haut ni sous le cadeau (ça ferait trop réfléchir avant l'achat, décidé le 14/12).
   // L'appel a lieu après l'achat : Katriya contacte la personne pour organiser la 1re séance.
@@ -2011,7 +2220,7 @@ function soinP3(court) { // court : la carte au-dessus parle déjà du médecin 
 
 function enteteResultat(p) {
   const sec = S.second && S.porte !== 3 ? P[S.second] : null; // porte 3 : le 2e poids est pour Katriya, pas affiché
-  let h = `<h1>${esc(S.prenom)}, voilà ce que tu m'as dit.</h1>`;
+  let h = S.revu ? `<h1>Ton résultat, à relire quand tu veux.</h1>` : `<h1>${esc(S.prenom)}, voilà ce que tu m'as dit.</h1>`; // 21/12 : page rouverte depuis l'email (pas de prénom dans le lien)
   if (!p.general) h += `<p class="choisi">Tu as choisi : « ${esc(p.choix)} »</p>`;
   if (!p.general) {
     const echelle = `<div class="echelle"><span>un peu</span><span>beaucoup</span></div>`;
@@ -2020,6 +2229,7 @@ function enteteResultat(p) {
       <div class="nom">${esc(p.nom)}</div>`;
     if (p.cle) h += `<div class="cle">${esc(p.cle)}</div>`;
     const emb = EMBLEMES[S.profil] ? EMBLEMES[S.profil].svg() : "";
+    if (S.porte === 3) { h += `</div>`; return h; } // 19/12 : porte 3, ni jauge ni liste des catégories (on ne compare pas une épreuve)
     h += `<div class="jauge-wrap${emb ? " avec-embleme" : ""}"><div class="jauge"><i style="width:100%"></i></div>${emb}</div>${echelle}`;
     if (sec) h += `<div class="lab" style="margin-top:18px">Avec un peu de la catégorie</div><div class="nom2">${esc(sec.nom)}</div>
       <div class="jauge"><i style="width:35%"></i></div>${echelle}`;
@@ -2038,6 +2248,15 @@ function blocSecondaire() {
     <p><b>${esc(s.cle)}</b></p><p>Une action en plus : ${s.actions[0]}</p></div>`;
 }
 
+// 21/12 : personnes loin → le mot « séance » fait penser au présentiel : tournures validées par Katriya (programme, cadre, exercice)
+const SEANCE_LOIN = [
+  // Celui qui se cache, conseil 3 : texte de Katriya (21/12)
+  ["<b>Si c'est encore trop tôt :</b> une séance avec moi, en privé. Pas de public, juste toi et quelqu'un qui est là pour toi.", "<b>Si tu ne sais pas par où commencer,</b> commence petit. Chez toi, sans public, sans regard sur toi. Ensemble, on ajuste ton programme, entièrement adapté à qui tu es, à ton rythme, à ta vie. Mais si tu ne le sens pas, c'est okay. Je respecte, je ne te force pas."],
+  // Le passionné mal accompagné : texte de Katriya (21/12, « ça faisait trop générique »)
+  ["Avec un accompagnement individuel, chaque séance est construite autour de toi : tes objectifs, ton niveau, tes sensations et ta progression.", "Même à distance, tu n'es pas un numéro.</p><p>Ton programme est construit autour de toi : tes objectifs, ton niveau, tes sensations, ta progression. Tu m'envoies tes vidéos, je les regarde, je te réponds en vocal. Tu peux poser tes questions. Je te vois, toi."],
+  ["On adaptera la séance à ton énergie", "On adaptera ton programme à ton énergie"],
+];
+const adapterLoin = h => S.nantes !== "non" ? h : SEANCE_LOIN.reduce((x, [a, b]) => x.split(a).join(b).split(a.replace(/'/g, "&#39;")).join(b.replace(/'/g, "&#39;")), h);
 function rendreResultat() {
   const p = P[S.profil];
   const t = typeResultat();
@@ -2045,63 +2264,86 @@ function rendreResultat() {
 
   /* ----- Porte 3 ----- */
   if (p.porte === 3) {
-    h += paras(p.portrait) + paras(p.general ? BLOC_P3.slice(0, 2) : BLOC_P3);
+    // 19/12 : « plus la force » → aucune proposition (Katriya) : on retire les paragraphes marqués {offre}
+    const portP3 = p.portraitHtml ? p.portraitHtml.filter(x => !((t === "force" || S.nantes === "non") && x.startsWith("{offre}"))).map(x => x.replace("{offre}", "")) : null;
+    h += (portP3 ? portP3.map(x => `<p>${avecPrenomFinal(x)}</p>`).join("") : p.portrait.map(x => `<p>${avecPrenomFinal(esc(x))}</p>`).join("")) + (B3 => (t === "force" ? B3.slice(1, 2) : p.general ? B3.slice(0, 2) : B3).map(x => `<p>${x === BLOC_P3_LOIN[0] ? `<b>${esc(x)}</b>` : esc(x)}</p>`).join(""))(S.nantes === "non" ? BLOC_P3_LOIN : BLOC_P3); // 19/12 : « plus la force » → seulement « On ne cache pas une émotion… » (validé par Katriya)
     if (p.apresBloc) h += `<p>${esc(p.apresBloc)}</p>`;
-    h += `<h3>3 petites choses, à ton rythme</h3>` + listeActions(p.actions, S.profil) + blocCorps() + blocSante();
-    if (t === "avancer" && p.general) {
+    // 19/12 : « plus la force » → une seule chose douce, facultative, à la place des 3 conseils (validé par Katriya ; texte à revoir par elle)
+    const forceN = FORCE_CONSEIL[S.profil]; // cœur cassé : la feuille « 3 choses que j'aime faire » (Katriya : « ça recentre la personne »)
+    if (t === "force") h += `<h3>Une seule chose, si tu peux</h3>` + (forceN !== undefined ? listeActions([p.actions[forceN]], S.profil + "_force") : `<ol class="actions"><li>${UNE_CHOSE_DOUCE}</li></ol>`) + (S.profil === "coeur" ? "" : blocCorps()) + blocSante();
+    else h += `<h3>3 petites choses, à ton rythme</h3>` + listeActions(p.actions, S.profil) + (S.profil === "coeur" ? "" : blocCorps()) + blocSante(); // 19/12 : pas de silhouette pour le cœur cassé (Katriya : « on a mal au cœur, point »)
+    if (t === "avancer" && p.general && S.nantes === "non") { // 21/12 : Ce que tu traverses, loin : validé par Katriya (à distance + 20 min en visio, pas pendant l'offre de Noël)
       h += `<p class="citation">Avec moi, tu arrives comme tu es. Je ne juge pas : je regarde, et j'écoute.</p>`;
-      h += `<p>${esc(PORTE_OUVERTE[0])}</p><p>Je ne suis ni psy, ni médecin, ni un proche. Je parle comme toi, sans grands mots. Ici, tu n'es pas observé·e : on fait les choses côte à côte.</p>`;
+      h += `<p>Je ne suis ni psy, ni médecin, ni un proche. Je parle comme toi, sans grands mots. À distance, tu n'es pas observé·e : tu n'as pas besoin de faire semblant d'aller bien, ni de protéger qui que ce soit.</p>`;
+      h += `<p>Si tu es déjà suivi·e par un·e psy, c'est parfait : lui ou elle s'occupe de la tête, moi du cadre et du mouvement.</p>`;
+      h += carteHistoire(p) + PORTRAIT_DOUX();
+      if (!OFFRE_ACTIVE) h += `<p>${esc(avecPrenom("Si tu le souhaites, on peut prendre 20 minutes en visio.", "Si tu le souhaites,"))}</p>` + paras(["Tu me racontes seulement ce que tu as envie de partager, et ce que tu aimerais voir changer. Je t'explique comment je travaille et on regarde ensemble si mon accompagnement en ligne peut correspondre à tes besoins.", "Pas de pression, pas d'engagement, pas de séance imposée. Juste un premier échange."]) + boutonAppel("Je veux échanger avec Katriya");
+      h += blocLoin() + blocCoinRouge();
+    } else if (t === "avancer" && p.general) {
+      h += `<p class="citation">Avec moi, tu arrives comme tu es. Je ne juge pas : je regarde, et j'écoute.</p>`;
+      h += `${S.nantes === "non" ? "" : `<p>${esc(PORTE_OUVERTE[0])}</p>`}<p>Je ne suis ni psy, ni médecin, ni un proche. Je parle comme toi, sans grands mots. Ici, tu n'es pas observé·e : on fait les choses côte à côte.</p>`;
       h += `<p>Si tu es déjà suivi·e par un·e psy, c'est parfait : lui ou elle s'occupe de la tête, moi du corps.</p>`;
-      h += `<p>Ce qui se passe en séance reste en séance.</p>`;
+      if (S.nantes !== "non") h += `<p>Ce qui se passe en séance reste en séance.</p>`;
       h += carteHistoire(p) + blocGains(p) + blocConfort() + blocCTA(true);
     } else if (t === "avancer") {
-      h += `<p>${esc(p.finalite)}</p>` + blocGains(p) + blocPreuve(p) + paras(PORTE_OUVERTE);
+      if (S.nantes === "non" && p.finLoin) { // 21/12 : Le travail qui s'arrête, loin : texte de Katriya + 20 min en visio (pas pendant l'offre de Noël, comme pour Nantes)
+        h += carteHistoire(p) + paras(p.finLoin) + PORTRAIT_DOUX();
+        if (!OFFRE_ACTIVE) h += `<p>${esc(avecPrenom("Si tu le souhaites, on peut prendre 20 minutes en visio.", "Si tu le souhaites,"))}</p>` + paras(p.echangeLoin) + boutonAppel("Je veux échanger avec Katriya");
+        h += blocLoin() + blocCoinRouge();
+      } else {
+      h += (S.nantes === "non" ? "" : `<p>${esc(p.finalite)}</p>`) + blocGains(p) + blocPreuve(p) + paras(S.nantes === "non" ? PORTE_OUVERTE.slice(1) : PORTE_OUVERTE);
       h += `<p>Si tu es déjà suivi·e par un·e psy, c'est parfait : lui ou elle s'occupe de la tête, moi du corps.</p>`;
-      h += `<p>Tu n'as pas à faire ton premier pas seul·e. On peut commencer par une séance découverte, ensemble, à ton rythme. On en parle pendant l'appel.</p>`;
+      if (S.nantes !== "non") h += `<p>Tu n'as pas à faire ton premier pas seul·e. On peut commencer par une séance découverte, ensemble, à ton rythme. On en parle pendant l'appel.</p>`;
       h += blocConfort() + blocCTA(true);
+      }
     } else if (t === "ecoute") {
       h += `<div class="carte"><p>C'est un vrai choix, et il est courageux. Ton médecin peut t'orienter vers un·e psy. Et tu peux aussi faire les deux, quand tu te sentiras prêt·e : ma porte est ouverte.</p></div>`;
       /* Être écouté·e : d'abord le téléphone, même pendant l'offre de Noël, décidé le 18/12 */
       /* et l'offre de Noël en dessous, pour qu'elle puisse en profiter aussi (18/12) */
-      h += PORTRAIT_K(); // 18/12 : le portrait aussi ici (demandé par Katriya)
-      h += S.nantes === "non" ? blocLoin() : texteEchange() + boutonAppel() + (OFFRE_ACTIVE ? `<div style="margin-top:22px">${blocOffreNantes()}</div>` : "");
-      h += `<p class="citation" style="margin-top:26px">${esc(NOTE_POSITIVE)}</p>`;
+      // 19/12 : photo au regard doux à gauche, le texte à droite (Katriya) ; l'un sous l'autre sur petit écran
+      h += S.nantes === "non" ? PORTRAIT_DOUX() + blocLoin() : `<div class="duo-doux">${PORTRAIT_DOUX()}<div>${texteEchange()}</div></div>` + boutonAppel();
+      // 19/12 : et aussi le programme, pour qu'elle voie ce qu'il peut lui apporter, surtout dans la tête, en passant par le corps (Katriya)
+      if (S.nantes !== "non") h += `<div class="sep"></div><p>${esc(p.finalite)}</p>` + blocGains(p) + (OFFRE_ACTIVE ? `<div style="margin-top:22px">${blocOffreNantes()}</div>` : "");
+      h += `<p class="citation" style="margin-top:26px">${esc(notePositive())}</p>`;
     } else {
       h += `<div class="carte"><p>Ce que tu vis est lourd, et tu n'as pas à le porter seul·e. Parles-en à ton médecin : il peut t'orienter vers un·e psy. Et si un jour tu n'as plus envie de vivre, appelle le <a href="tel:3114">3114</a> : c'est gratuit, anonyme, 24 h/24. (Je sais ce que c'est, de ne pas vouloir en parler à ses proches, par peur de les inquiéter. C'est justement pour ça que ce numéro existe : quelqu'un t'écoute, sans te connaître, sans s'inquiéter pour toi. Et ça fait du bien d'être compris·e.)</p>
         <p>Le jour où tu sentiras l'envie revenir, même un peu, ma porte sera ouverte.</p></div>`;
-      h += `<p class="citation">${esc(NOTE_POSITIVE)}</p>`;
+      h += `<p class="citation">${esc(notePositive())}</p>`;
     }
     if (t === "avancer" && S.vivre !== "deja") h += blocEnergie(); // 19/12 : pas dans « écoute » ni « force »
     // pas de doublon : « ecoute » → seulement le 3114 ; dernier cas → la carte dit déjà tout
     if (t === "ecoute") h += soinP3(true); else if (t !== "ecoute" && h.indexOf('tel:3114') === -1) h += soinP3();
-    app.innerHTML = h; brancherBoutons(); return;
+    app.innerHTML = adapterLoin(h); brancherBoutons(); return;
   }
 
   /* ----- Portes 1 et 2 ----- */
-  h += paras(p.portrait);
+  const portLoin = p.portraitLoinHtml; // 21/12 : nouveau portrait de Celui qui a déjà décidé, pour tout le monde (Katriya)
+  h += portLoin ? portLoin.map(x => `<p>${x}</p>`).join("") : p.portraitHtml ? p.portraitHtml.map(x => `<p>${avecPrenomFinal(x)}</p>`).join("") : paras(p.portrait.map(x => avecPrenom(x, "Ta tête ne s'arrête jamais."))); // 19/12 : prénom (demandé par Katriya)
   // 19/12 : « 3 choses à faire dès ce soir » remplacé par la question de l'heure (texte de Katriya). Profil 14 : sa 1re action était déjà cette question.
   const sansHeure = S.profil === "decide";
   const acts = sansHeure ? p.actions.slice(1) : p.actions;
-  h += blocHeure(acts.length) + `<h3>Mes conseils pour toi</h3>` + listeActions(acts, sansHeure ? "decide_sansheure" : S.profil) + blocSecondaire() + blocCorps() + blocSante();
+  const corpsAvant = S.profil === "cocotte" || S.profil === "cerveau"; // 19/12 : la silhouette juste après le portrait, avant les conseils (Katriya)
+  if (corpsAvant) h += blocCorps();
+  h += blocHeure(acts.length) + `<h3>Mes conseils pour toi</h3>` + listeActions(acts, sansHeure ? "decide_sansheure" : S.profil) + blocSecondaire() + (corpsAvant ? "" : blocCorps()) + blocSante();
 
   if (t === "book") {
     h += blocCTA(false);
-    h += `<div class="sep"></div><p>${esc(p.finalite)}</p>` + (S.profil === "decide" || S.profil === "lasse" ? `<figure class="photo-k"><img src="photos/paos.jpg" alt="Katriya en plein coup de genou aux paos, dans un camp de boxe thaï en Thaïlande" loading="lazy" width="1013" height="760"><figcaption>Aux paos avec le coach Kru Nu à Pattaya au <a href="https://www.siamfightmag.com/en/petchrungruang-gym-2/" target="_blank" rel="noopener">Petchrungruang gym</a> (petchrungruang muaythai) · <a href="https://www.instagram.com/petchroungruanggym/" target="_blank" rel="noopener">@petchroungruanggym</a></figcaption></figure>` : "") + blocCourbe() + blocGains(p) + blocPreuve(p) + blocConfort() + blocCTA(true);
+    h += `<div class="sep"></div>` + (S.nantes === "non" && S.profil !== "decide" ? "" : p.finaliteParas ? p.finaliteParas.map(x => `<p>${avecPrenomFinal(x)}</p>`).join("") : `<p>${esc(p.finalite)}</p>`) + (S.profil === "decide" || S.profil === "lasse" ? `<figure class="photo-k"><img src="photos/paos.jpg" alt="Katriya en plein coup de genou aux paos, dans un camp de boxe thaï en Thaïlande" loading="lazy" width="1013" height="760"><figcaption>Aux paos avec le coach Kru Nu à Pattaya au <a href="https://www.siamfightmag.com/en/petchrungruang-gym-2/" target="_blank" rel="noopener">Petchrungruang gym</a> (petchrungruang muaythai) · <a href="https://www.instagram.com/petchroungruanggym/" target="_blank" rel="noopener">@petchroungruanggym</a></figcaption></figure>` : "") + blocCourbe() + blocGains(p) + blocPreuve(p) + blocConfort() + blocCTA(true);
   } else if (t === "energie") {
     h += `<div class="carte" id="plustard"><p>Ce n'est peut-être pas le moment, et c'est OK.</p>
       ${S.porte === 4 ? "<p>Tu sais où me trouver quand ça le sera. Et si tu veux en parler quand même : 20 minutes au téléphone, sans engagement.</p>" : `<p><b>Mais si tu es épuisé·e et que tu en as marre de cette situation, c'est justement le bon moment pour en parler.</b> 20 minutes au téléphone, sans engagement : tu me racontes, et on voit ensemble.</p>`}
       ${boutonAppel()}
       <p class="petit" style="margin:16px 0 8px">Ou, si tu préfères, je t'écris dans 3 mois, simplement pour prendre de tes nouvelles.</p>
       <button class="btn large ghost" id="btnPT">Recontacte-moi dans 3 mois</button></div>
-      <p class="citation">${esc(NOTE_POSITIVE)}</p>`;
+      <p class="citation">${esc(notePositive())}</p>`;
   } else if (t === "rare") {
     h += `<div class="carte"><p>Merci pour ta franchise. En 4 séances, on ne fait pas de miracle : pour progresser vraiment, il faut de la régularité. Le jour où tu pourras t'engager sur une séance par semaine pendant au moins 3 mois, ma porte est ouverte.</p></div>
-      <p class="citation">${esc(NOTE_POSITIVE)}</p>`;
+      <p class="citation">${esc(notePositive())}</p>`;
   }
   if (S.vivre !== "deja") h += blocEnergie(); // 19/12 : bloc énergie Nutripure, tout à la fin
   // Porte 3 : soinP3() le dit déjà. Portes 1 et 2 : rappel doux si « Ça m'est déjà arrivé ».
   if (S.vivre === "deja") h += `<p class="soin">Tu m'as dit qu'il t'est déjà arrivé de ne plus avoir envie de vivre. Si un jour ça revient, tu n'as pas à rester seul·e avec ça : appelle le <a href="tel:3114">3114</a>. C'est gratuit, anonyme, 24h/24, 7j/7. En cas d'urgence vitale : 15 ou 112.</p>`;
-  app.innerHTML = h; brancherBoutons();
+  app.innerHTML = adapterLoin(h); brancherBoutons();
 }
 
 // 16/12 : onglet « intercalaire » collé au bord droit, pendant l'offre de Noël. Il ouvre un petit volet avec l'offre.
@@ -2143,7 +2385,7 @@ function blocEnergie() {
   if (!NUTRI_ACTIF) return "";
   return `<div class="carte energie" id="energie">
     <div class="energie-tete"><img src="katriya.jpg?v=2" alt="Katriya" width="52" height="52"><p class="citation">Une dernière question avant de partir.</p></div>
-    <p style="margin-bottom:4px">En ce moment, qu'est-ce que tu ressens ?</p>
+    <p style="margin-bottom:4px">En ce moment, qu'est-ce que tu ressens${(S.prenom || "").trim() ? ", " + esc(S.prenom.trim()) : ""} ?</p>
     <p class="petit" style="margin-top:0">Coche une ou plusieurs réponses.</p>
     <div class="mieux">${["Je me sens fatigué·e, en baisse d'énergie","Je dors mal","J'ai du mal à me concentrer"].map(x => `<button type="button" class="btn ghost" data-mieux="${x}">${x}</button>`).join("")}<button type="button" class="btn ghost forme" data-mieux="forme">Je me sens en forme</button></div>
     <button type="button" class="btn reserver voir-reco">Voir ma recommandation</button>
@@ -2159,13 +2401,15 @@ function blocEnergie() {
       <p class="pour-toi" data-pour="omega" hidden></p>
       <p>Ça fait plus de 10 ans que je consomme ça, surtout depuis que j'ai rencontré la boxe thaï. J'ai 35 ans, je continue toujours, et je ne me suis jamais sentie aussi en forme de ma vie.</p>
       <p>Ce ne sont pas des produits miracles. Ça ne remplace ni une bonne alimentation, ni le sommeil, ni la récupération. Et toujours sur l'avis d'un <span class="rouge-txt">médecin</span>, bien entendu.</p>
-      <p>Si tu ne sais pas par où commencer, je te recommande le Pack les Incontournables de Nutripure. Tu sais que je suis exigeante, je privilégie toujours la qualité à la quantité.</p>
+      <p>Si tu ne sais pas par où commencer, <b>je te recommande le Pack les Incontournables</b> de Nutripure. Tu sais que je suis exigeante, je privilégie toujours la qualité à la quantité.</p>
       <p>Je te le dis franchement : j'ai un partenariat avec Nutripure, et un code. Mais surtout, je prenais ces compléments bien avant.</p>
-      <p>Avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %." : "-5 % sur ta première commande."} Le code s'applique une fois ton compte créé.</p>
+      <p>Avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande <span style='color:#CD3223;font-weight:600'>jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %.</span>" : "-5 % sur ta première commande."} Le code s'applique une fois ton compte créé.</p>
       <p><button type="button" class="btn ghost copier-code">Copier mon code</button></p>
       <p><a class="btn reserver voir-pack" href="https://www.nutripure.fr/fr/sante/29-pack-incontournables.html" target="_blank" rel="noopener">Voir le pack que je prends</a></p>
       <p>C'est l'occasion de rebooster ton énergie pour préparer le printemps.</p>
       <p><b>Les compléments, c'est le carburant. Mais le moteur, c'est ce que tu fais de ton corps chaque semaine.</b></p>
+      <p style="margin-top:22px">${OFFRE_ACTIVE ? "Et si tu veux aller plus loin, mon cadeau de Noël t'attend juste au-dessus." : "Et si tu veux qu'on en parle, de ton énergie, de ton corps, de ce que tu vis en ce moment :"}</p>
+      ${OFFRE_ACTIVE ? `<p><a class="btn reserver voir-pack" href="#${S.nantes === "non" ? "visio" : "cadeau-noel"}">🎁 Voir mon cadeau</a></p>` : `<p><a class="btn reserver voir-pack" href="${lienCalendly()}" target="_blank" rel="noopener">Réserver mon appel de 20 minutes</a></p>`}
       <p class="mention" style="margin-top:20px">Collaboration commerciale avec Nutripure</p>
     </div></div>
     <div class="energie-non" hidden>
@@ -2174,7 +2418,7 @@ function blocEnergie() {
       <p>La seule question à te poser, c'est : est-ce que tu veux entretenir ce que tu as ? Parce que l'énergie, ça se protège avant de la perdre, pas après.</p>
       <p>Moi, même en forme, je continue le magnésium le soir pour la récupération, les oméga 3 parce que je ne mange pas assez de poissons gras, et les multivitamines en hiver quand les apports baissent. Pas pour aller mieux. Pour rester comme je suis.</p>
       ${VITAMINE_D}
-      <p>Si un jour tu sens une baisse, tu sauras où me trouver. Et si tu veux entretenir dès maintenant, c'est le même <a href="https://www.nutripure.fr/fr/sante/29-pack-incontournables.html" target="_blank" rel="noopener">pack</a>, avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %." : "-5 % sur ta première commande."}</p>
+      <p>Si un jour tu sens une baisse, tu sauras où me trouver. Et si tu veux entretenir dès maintenant, c'est le même <a href="https://www.nutripure.fr/fr/sante/29-pack-incontournables.html" target="_blank" rel="noopener">pack</a>, avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande <span style='color:#CD3223;font-weight:600'>jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %.</span>" : "-5 % sur ta première commande."}</p>
       <p><button type="button" class="btn ghost copier-code">Copier mon code</button></p>
       <p class="mention">Partenariat commercial avec Nutripure. Demande conseil à un professionnel de santé avant de commencer, surtout si tu suis un traitement ou si tu as un problème de santé.</p>
     </div>
@@ -2214,7 +2458,83 @@ function brancherEnergie() {
   }));
 }
 
+// 21/12 : carte « coaching en ligne » animée (frise au vrai rythme, apparitions, mélodie muette par défaut)
+function animerDistance() {
+  const c = document.getElementById("distance"); if (!c || c.dataset.ok) return; c.dataset.ok = 1;
+  const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const piste = c.querySelector(".ol-piste"), X = d => 16 + d / 105 * 80;
+  [{ x: 8, k: "depart" }, ...[7, 14, 21].map(d => ({ x: X(d), d, k: "visio" })), { x: X(28), d: 28, k: "bilan", t: "Bilan" },
+   ...[38, 48].map(d => ({ x: X(d), d, k: "visio" })), { x: X(62), d: 62, k: "bilan", t: "Bilan" }, { x: X(76), d: 76, k: "visio" },
+   { x: X(105), d: 105, k: "bilan final", t: "Bilan final" }].forEach(p => {
+    const el = document.createElement("div");
+    el.className = "ol-point " + p.k; el.style.left = p.x + "%"; el.dataset.d = p.d === undefined ? "" : p.d;
+    el.style.transitionDelay = ((p.x - 8) / 88 * 1.8).toFixed(2) + "s";
+    if (p.t) el.innerHTML = `<span class="ol-etiq">${p.t}</span>`;
+    piste.appendChild(el);
+  });
+  const etapes = [...c.querySelectorAll(".ol-etape")], bornes = [16, 37.3, 80, 100];
+  // 21/12 : sur téléphone, les colonnes n'ont pas les mêmes proportions : on recale chaque point sur les vraies colonnes
+  const recaler = () => {
+    const P0 = piste.getBoundingClientRect(); if (!P0.width) return;
+    const r = etapes.map(e => e.getBoundingClientRect());
+    const pc = x => (x - P0.left) / P0.width * 100;
+    const b1 = (r[1].right + r[2].left) / 2, b2 = (r[2].right + r[3].left) / 2;
+    const pos = d => d <= 28 ? r[1].left + d / 28 * (b1 - r[1].left) : d <= 84 ? b1 + (d - 28) / 56 * (b2 - b1) : b2 + (d - 84) / 21 * (r[3].right - b2) * .8;
+    piste.querySelectorAll(".ol-point").forEach(el => { el.style.left = pc(el.dataset.d === "" ? (r[0].left + r[0].right) / 2 : pos(+el.dataset.d)) + "%"; });
+  };
+  recaler(); addEventListener("resize", recaler);
+  const vu = el => {
+    el.classList.add("vu");
+    if (el.classList.contains("ol-frise")) etapes.forEach((e, i) => setTimeout(() => e.classList.add("allume"), calme ? 0 : (bornes[i] - 8) / 88 * 1800));
+    if (el.classList.contains("ol-piliers")) [...el.children].forEach((p, i) => setTimeout(() => p.classList.add("vu"), calme ? 0 : i * 150));
+  };
+  const cibles = c.querySelectorAll(".ol-revele,.ol-piliers");
+  if (!("IntersectionObserver" in window) || calme) cibles.forEach(vu);
+  else { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { vu(e.target); io.unobserve(e.target); } }), { threshold: .3 }); cibles.forEach(el => io.observe(el)); }
+  // Mélodie : do, ré, mi, puis sol + do aigu. Le bouton final rejoue « À toi de jouer ».
+  const NOTES = [[261.63], [293.66], [329.63], [392.00, 523.25]];
+  let actif = true, dernier = 0; // 21/12 : son ON par défaut (Katriya)
+  const jouer = n => {
+    if (!actif) return;
+    const t0 = performance.now(); if (t0 - dernier < 120) return; dernier = t0;
+    try {
+      AUDIO = AUDIO || new (window.AudioContext || window.webkitAudioContext)();
+      if (AUDIO.state === "suspended") AUDIO.resume();
+      const now = AUDIO.currentTime, duree = n === 3 ? 1.1 : .55;
+      NOTES[n].forEach((f, i) => {
+        const o = AUDIO.createOscillator(), g = AUDIO.createGain(), fl = AUDIO.createBiquadFilter();
+        o.type = i ? "triangle" : "sine"; o.frequency.value = f; fl.type = "lowpass"; fl.frequency.value = 1400;
+        const d = now + i * .09, pic = i ? .05 : .08;
+        g.gain.setValueAtTime(.0001, d); g.gain.exponentialRampToValueAtTime(pic, d + .03); g.gain.exponentialRampToValueAtTime(.0001, d + duree);
+        o.connect(fl).connect(g).connect(AUDIO.destination); o.start(d); o.stop(d + duree + .05);
+      });
+    } catch (e) {}
+  };
+  const btn = c.querySelector("#olSon");
+  btn.addEventListener("click", () => {
+    actif = !actif; btn.setAttribute("aria-pressed", actif);
+    btn.querySelector("span").textContent = actif ? "Son ON" : "Son OFF";
+    btn.querySelector(".ol-ondes").setAttribute("opacity", actif ? "1" : ".25");
+    if (actif) jouer(0);
+  });
+  etapes.forEach(e => ["mouseenter", "click", "focus"].forEach(ev => e.addEventListener(ev, () => jouer(+e.dataset.n))));
+  const cta = c.querySelector(".ol-cta");
+  if (cta) ["mouseenter", "focus"].forEach(ev => cta.addEventListener(ev, () => jouer(3)));
+}
+
+// 21/12 : style néon pour tous les profils (validé par Katriya). Porte 3 : plus calme, en bleu marine.
+function animerResultat() {
+  const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.body.classList.add("res-neon");
+  const cibles = [...document.querySelectorAll("#app .carte:not(.energie):not(.noel), #app .photo-k")];
+  const vu = el => el.classList.add("neon-vu");
+  if (calme || !("IntersectionObserver" in window)) return cibles.forEach(vu);
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { vu(e.target); io.unobserve(e.target); } }), { threshold: .15 });
+  cibles.forEach(el => { el.classList.add("neon-pret"); io.observe(el); });
+}
 function brancherBoutons() {
+  animerResultat();
+  animerDistance();
   ongletCadeau();
   brancherEnergie();
   document.querySelectorAll(".a-bulle").forEach(li => li.addEventListener("click", () => {
@@ -2289,6 +2609,7 @@ function brancherBoutons() {
   }
   document.querySelectorAll(".a-bulle").forEach(li => li.addEventListener("mouseenter", () => {
     if (!matchMedia("(hover:hover)").matches) return;
+    if (li.closest(".g.perte") && P[S.profil] && P[S.profil].porte === 3) return; // 19/12 cœur cassé, 21/12 toute la porte 3 : aucun son au survol des pertes (« trop bruyant », Katriya)
     if (li.closest(".g.perte") && EMBLEMES[S.profil]) EMBLEMES[S.profil].son(0.6); // cœur cassé, travail : le son de l'emblème sur les croix
     else cliquetis(li.closest(".g.fort") ? 3800 : 1900);
   }));
@@ -2336,11 +2657,30 @@ function brancherBoutons() {
   if (pt) pt.onclick = () => { envoyer("plus_tard"); remplacer("plustard", `<p class="ok">C'est noté, ${esc(S.prenom)}. Je t'écris dans 3 mois. D'ici là, prends soin de toi.</p>`); };
 }
 
-rendre();
+// 21/12 : « Revoir mon résultat » (demande de Marie). Le lien ne contient que le profil et les choix du questionnaire :
+// ni prénom, ni email, ni santé, ni zones, ni réponse sur l'envie de vivre.
+const CLES_LIEN = ["porte", "profil", "second", "flamme", "nantes", "engagement", "duree", "gants", "essaye"];
+function lienResultat() {
+  const o = {}; CLES_LIEN.forEach(k => { if (S[k] !== undefined && S[k] !== "") o[k] = S[k]; });
+  const r = btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  return location.origin + location.pathname + "?r=" + r;
+}
+function ouvrirRevu() {
+  const r = params.get("r"); if (!r) return false;
+  try {
+    const o = JSON.parse(decodeURIComponent(escape(atob(r.replace(/-/g, "+").replace(/_/g, "/")))));
+    if (!o.profil || !P[o.profil]) return false;
+    CLES_LIEN.forEach(k => { if (o[k] !== undefined) S[k] = o[k]; });
+    S.porte = P[S.profil].porte; S.prenom = ""; S.email = ""; S.revu = true;
+    document.body.classList.add("revu");
+    rendreResultat(); return true;
+  } catch (e) { return false; }
+}
 // Pied de page : la ligne 3114 n'apparaît que pour la Porte 3
 // … sauf si la page parle déjà du 3114 (résultat) : pas de doublon (demande de Katriya, 17/12)
 new MutationObserver(() => { document.body.classList.toggle("porte3", S.porte === 3); document.body.classList.toggle("deja3114", !!document.querySelector('#app a[href="tel:3114"]')); })
   .observe(document.getElementById("app"), { childList: true });
+if (!ouvrirRevu()) rendre(); // 21/12 : après l'observateur, pour que la porte 3 soit bien en bleu
 </script>
 </body>
 </html>
