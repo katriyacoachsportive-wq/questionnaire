@@ -2695,16 +2695,35 @@ function brancherBoutons() {
 // 21/12 : « Revoir mon résultat » (demande de Marie). Le lien ne contient que le profil et les choix du questionnaire :
 // ni prénom, ni email, ni santé, ni réponse sur l'envie de vivre. Les zones du corps seulement si la case dédiée est cochée (Katriya, 21/12).
 const CLES_LIEN = ["porte", "profil", "second", "flamme", "nantes", "engagement", "duree", "gants", "essaye"];
+// 22/12 : lien court. Systeme.io coupe tout champ à 255 caractères : l'ancien lien (JSON complet) était coupé et rouvrait la 1re question.
+// Format : valeurs de CLES_LIEN séparées par « | », puis les zones (1 caractère chacune = position dans ZONES, en base 36).
+// Ne jamais changer l'ordre de CLES_LIEN ni de ZONES (seulement ajouter une zone à la fin), sinon les liens déjà envoyés sont faussés.
 function lienResultat() {
-  const o = {}; CLES_LIEN.forEach(k => { if (S[k] !== undefined && S[k] !== "") o[k] = S[k]; });
-  if (S.consentZones && (S.zones || []).length) o.zones = S.zones;
-  const r = btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const zones = S.consentZones ? (S.zones || []).map(z => ZONES.findIndex(x => x[0] === z)).filter(i => i >= 0).map(i => i.toString(36)).join("") : "";
+  const r = btoa([...CLES_LIEN.map(k => Array.isArray(S[k]) ? S[k].join(",") : (S[k] ?? "")), zones].join("|")).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
   return location.origin + location.pathname + "?r=" + r;
+}
+function lireLien(r) {
+  let b = r.replace(/[^A-Za-z0-9_-]/g, "").replace(/-/g, "+").replace(/_/g, "/");
+  if (b.length % 4 === 1) b = b.slice(0, -1);
+  const t = atob(b), o = {};
+  if (t[0] !== "{") {
+    const v = t.split("|");
+    CLES_LIEN.forEach((k, i) => { if (v[i]) o[k] = k === "essaye" ? v[i].split(",") : v[i]; });
+    o.zones = [...(v[CLES_LIEN.length] || "")].map(c => (ZONES[parseInt(c, 36)] || [])[0]).filter(Boolean);
+    return o;
+  }
+  // Liens envoyés avant le 22/12 : on relit tout ce qui est arrivé entier, même si la fin a été coupée
+  CLES_LIEN.concat("zones").forEach(k => {
+    const liste = t.match(new RegExp('"' + k + '":\\[([^\\]]*)')), seul = t.match(new RegExp('"' + k + '":(?:"([^"]*)"|(\\d+))'));
+    if (liste) o[k] = [...liste[1].matchAll(/"([^"]*)"/g)].map(m => m[1]); else if (seul) o[k] = seul[1] ?? seul[2];
+  });
+  return o;
 }
 function ouvrirRevu() {
   const r = params.get("r"); if (!r) return false;
   try {
-    const o = JSON.parse(decodeURIComponent(escape(atob(r.replace(/-/g, "+").replace(/_/g, "/")))));
+    const o = lireLien(r);
     if (!o.profil || !P[o.profil]) return false;
     CLES_LIEN.forEach(k => { if (o[k] !== undefined) S[k] = o[k]; });
     if (Array.isArray(o.zones)) S.zones = o.zones.filter(z => ZONES.some(x => x[0] === z));
