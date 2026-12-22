@@ -2399,10 +2399,17 @@ function remplacer(id, html) { const el = document.getElementById(id); if (el) e
 const NUTRI_10 = MAINTENANT <= new Date("2027-01-15T23:59:59+01:00"); // 19/12 : -10 % jusqu'au 15/01, puis -5 % (le bloc reste)
 const NUTRI_ACTIF = true;
 // 19/12 : vitamine D, texte de Katriya, avant Nutripure dans les deux réponses
+// 22/12 : prise de sang élargie au fer et à la B12 (Katriya). Le fer : jamais sans manque confirmé par la prise de sang.
+const PRISE_SANG = `<ul style="margin:0 0 14px;padding-left:20px;line-height:1.7"><li>ta <b>vitamine D</b> ;</li><li>ton <b>fer</b> (la ferritine, ce sont tes réserves) ;</li><li>ta <b>vitamine B12</b>, surtout si tu es végétarien·ne ou vegan.</li></ul>`;
+// 22/12 : pays ensoleillés (Katriya)
+const SOLEIL = `<p><b>Tu vis au soleil, en Martinique ou en Thaïlande par exemple ?</b> Ne néglige pas ta vitamine D pour autant. Même là-bas, on peut en manquer : on passe du temps à l'intérieur, on se protège du soleil (et il faut continuer), et une peau foncée en fabrique moins vite. Fais vérifier, toi aussi.</p>`;
 const VITAMINE_D = `<div class="vit-d">
         <p><b>D'abord, un truc que je recommande fortement, et ce n'est pas chez Nutripure.</b></p>
-        <p>Fais vérifier ta vitamine D avec une prise de sang, en en parlant à ton <span class="rouge-txt">médecin</span>. La vitamine D contribue au fonctionnement normal du système immunitaire, des muscles et des os. Et en décembre, je connais trop de gens en carence, preuves du laboratoire à l'appui.</p>
-        <p>Si tu es en carence, je préfère que tu prennes l'ampoule en pharmacie, sur ordonnance. Elle est beaucoup plus dosée que ce qu'on trouve en complément, et c'est ton <span class="rouge-txt">médecin</span> qui décidera de la dose.</p>
+        <p>Fais une prise de sang. Tu en parles à ton <span class="rouge-txt">médecin</span> généraliste, et tu lui demandes s'il peut vérifier :</p>
+        ${PRISE_SANG}
+        <p>La vitamine D contribue au fonctionnement normal du système immunitaire, des muscles et des os. Et en décembre, je connais trop de gens en carence, preuves du laboratoire à l'appui.</p>
+        ${SOLEIL}
+        <p>Si tu es en carence en vitamine D, je préfère que tu prennes l'ampoule en pharmacie, sur ordonnance. Elle est beaucoup plus dosée que ce qu'on trouve en complément, et c'est ton <span class="rouge-txt">médecin</span> qui décidera de la dose.</p>
         <p>Ce n'est pas une obligation, c'est une forte recommandation. Et si ton taux est bon, tant mieux, tu n'as pas besoin d'ampoule.</p>
       </div>`;
 function blocEnergie() {
@@ -2417,15 +2424,19 @@ function blocEnergie() {
       <h3>Mes recommandations personnelles</h3>
       <p class="miroir" hidden></p>
       <p>Bon, je te dis ce que moi je fais.</p>
-      <p>Déjà, un truc important : <b>fais vérifier ta vitamine D.</b> Une prise de sang, tu en parles à ton <span class="rouge-txt">médecin</span>. En décembre, je connais trop de gens en carence, avec les résultats du labo à l'appui. Et si tu es en carence, prends l'ampoule en pharmacie, sur ordonnance. Elle est beaucoup plus dosée. Je préfère ça, plutôt que tu achètes un complément. Si ton taux est bon, tant mieux, tu n'as besoin de rien. Ce n'est pas une obligation, c'est une forte recommandation.</p>
+      <p>Déjà, un truc important : <b>fais une prise de sang.</b> Tu en parles à ton <span class="rouge-txt">médecin</span> généraliste, et tu lui demandes s'il peut vérifier :</p>
+      ${PRISE_SANG}
+      <p><b>La vitamine D :</b> en décembre, je connais trop de gens en carence, avec les résultats du labo à l'appui. Et si tu es en carence, prends l'ampoule en pharmacie, sur ordonnance. Elle est beaucoup plus dosée. Je préfère ça, plutôt que tu achètes un complément. Si ton taux est bon, tant mieux, tu n'as besoin de rien. Ce n'est pas une obligation, c'est une forte recommandation.</p>
+      ${SOLEIL}
+      <p><b>Le fer, jamais au hasard.</b> Si ta prise de sang montre que tu en manques, demande à ton <span class="rouge-txt">médecin</span> si un complément suffit, ou s'il te faut un traitement. S'il est d'accord pour un complément, voici <a href="https://www.nutripure.fr/fr/sante/139-bisglycinate-de-fer.html" target="_blank" rel="noopener"><b>le fer que je te conseille</b></a>. Si ton taux est bon, n'en prends pas.</p>
       <p>Après, moi, au quotidien, je prends du <b>magnésium</b>. Le stress, le sport, ça en consomme beaucoup, et ça m'aide pour la fatigue et les nerfs.</p>
       <p class="pour-toi" data-pour="mag" hidden></p>
-      <p>L'hiver, je prends aussi des <b>multivitamines</b>. Moins de soleil, moins de fruits frais, on le sent.</p>
+      <p>L'hiver, je prends aussi des <a href="https://www.nutripure.fr/fr/sante/1-multi-vitamines-mineraux.html" target="_blank" rel="noopener"><b>multivitamines</b></a>. Moins de soleil, moins de fruits frais, on le sent.</p>
       <p>Et des <b>oméga 3</b>, parce que je ne mange pas assez de poisson. C'est cher, et les gros poissons comme le thon, ils concentrent du mercure. En gélule, c'est plus simple pour moi.</p>
       <p class="pour-toi" data-pour="omega" hidden></p>
       <p>Ça fait plus de 10 ans que je consomme ça, surtout depuis que j'ai rencontré la boxe thaï. J'ai 35 ans, je continue toujours, et je ne me suis jamais sentie aussi en forme de ma vie.</p>
       <p>Ce ne sont pas des produits miracles. Ça ne remplace ni une bonne alimentation, ni le sommeil, ni la récupération. Et toujours sur l'avis d'un <span class="rouge-txt">médecin</span>, bien entendu.</p>
-      <p>Si tu ne sais pas par où commencer, <b>je te recommande le Pack les Incontournables</b> de Nutripure. Tu sais que je suis exigeante, je privilégie toujours la qualité à la quantité.</p>
+      <p>Si tu ne sais pas par où commencer, <b>je te recommande le <a href="https://www.nutripure.fr/fr/sante/29-pack-incontournables.html" target="_blank" rel="noopener">Pack les Incontournables</a></b> de Nutripure. Tu sais que je suis exigeante, je privilégie toujours la qualité à la quantité.</p>
       <p>Je te le dis franchement : j'ai un partenariat avec Nutripure, et un code. Mais surtout, je prenais ces compléments bien avant.</p>
       <p>Avec le code <b>KATRIYA44</b>, ${NUTRI_10 ? "-10 % sur ta première commande <span style='color:#CD3223;font-weight:600'>jusqu'au 15 janvier 2027. Après le 15 janvier, la réduction passe à 5 %.</span>" : "-5 % sur ta première commande."} Le code s'applique une fois ton compte créé.</p>
       <p><button type="button" class="btn ghost copier-code">Copier mon code</button></p>
